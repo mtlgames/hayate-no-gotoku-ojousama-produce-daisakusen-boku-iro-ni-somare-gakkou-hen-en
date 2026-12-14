@@ -4,7 +4,7 @@
 {"id": "2634:0142", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2634:0150", "box": "dialogue", "jp": "僕は綾崎ハヤテ１６歳。", "en": "I'm Hayate Ayasaki, 16 years old.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2634:0172", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2634:0180", "box": "dialogue", "jp": "ハヤテのごとく！　の原作で、@n借金を背負いながらもなんとか@n執事になった元主人公です。", "en": "I'm the former protagonist of the original Hayate the Combat Butler, who somehow became a butler while saddled with debt.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2634:0180", "box": "dialogue", "jp": "ハヤテのごとく！　の原作で、@n借金を背負いながらもなんとか@n執事になった元主人公です。", "en": "I'm Hayate the Combat Butler's former protagonist! I became a butler, debt and all.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2634:01E2", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2634:01F0", "box": "dialogue", "jp": "ナギお嬢様に拾って頂いて、今も三千院家で執事をしています。@n幸せです。", "en": "Nagi-ojousama took me in, and I still serve the Sanzenin family as a butler. I'm happy.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2634:0242", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},

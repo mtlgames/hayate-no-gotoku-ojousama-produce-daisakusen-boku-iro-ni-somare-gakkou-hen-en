@@ -24,7 +24,7 @@
 {"id": "2609:05BC", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2609:05D0", "box": "dialogue", "jp": "後で相手するから。@nおとなしくしててよね。", "en": "I'll deal with you later. So sit tight, okay?", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2609:062F", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2609:0643", "box": "dialogue", "jp": "そろそろ、@n「酒とお金とギャンブル一代！」@nの秘密を教えてやるかー。", "en": "Time I told you the secret of \"Booze, Cash, Gambling: My Life!!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2609:0643", "box": "dialogue", "jp": "そろそろ、@n「酒とお金とギャンブル一代！」@nの秘密を教えてやるかー。", "en": "Time I told you the secret of \"Booze, Cash, Gambling: My Life!!\"", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2609:069F", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2609:06B3", "box": "dialogue", "jp": "あの技のコツは、@n極貧体験なのよ！", "en": "The trick to that move is knowing what it's like to be flat broke!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2609:06F3", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

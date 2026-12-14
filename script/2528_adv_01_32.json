@@ -96,7 +96,7 @@
 {"id": "2528:1267", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2528:1275", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2528:129F", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2528:12B5", "box": "dialogue", "jp": "そ、そういうわけですから@nこれからも私の話はちゃ～んと@n聞いてくださいね。", "en": "S-so that's how it is, so from now on, listen to what I say verrry carefully, okay?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2528:12B5", "box": "dialogue", "jp": "そ、そういうわけですから@nこれからも私の話はちゃ～んと@n聞いてくださいね。", "en": "S-so from now on, please listen very carefully to what I say, all right?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2528:131B", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2528:1331", "box": "dialogue", "jp": "約束ですよ？", "en": "It's a promise, all right?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2528:136E", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

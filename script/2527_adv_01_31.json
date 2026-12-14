@@ -140,7 +140,7 @@
 {"id": "2527:1B60", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2527:1B76", "box": "dialogue", "jp": "私の苦手な事とか…。", "en": "Things I'm bad at...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2527:1BC4", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2527:1BDA", "box": "dialogue", "jp": "あ、言っておきますけど@n私は別に気にしているわけじゃ@nないですからね？", "en": "Ah, just so you know, it's not like I'm worried about it or anything, okay?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2527:1BDA", "box": "dialogue", "jp": "あ、言っておきますけど@n私は別に気にしているわけじゃ@nないですからね？", "en": "Oh, but please don't think I'm particularly worried about it, all right?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2527:1C51", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2527:1C67", "box": "dialogue", "jp": "家庭菜園場のお世話ですか？", "en": "Tending the garden?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2527:1C95", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

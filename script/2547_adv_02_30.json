@@ -90,7 +90,7 @@
 {"id": "2547:13CB", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2547:13E3", "box": "dialogue", "jp": "とくに小動物とかって、@n可愛らしすぎて、もう……。", "en": "Especially small animals. They're just too adorable, and I...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2547:1455", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2547:146D", "box": "dialogue", "jp": "どうにもならないって言うか、@nどうにでもしてって言うか。", "en": "It's like I'm helpless, or like \"do whatever you want with me.\"", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2547:146D", "box": "dialogue", "jp": "どうにもならないって言うか、@nどうにでもしてって言うか。", "en": "I'm helpless around them! I'm practically putty in their paws!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2547:14D5", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2547:14ED", "box": "dialogue", "jp": "とっ……とにかく、@n可愛いものが好きなのと、@n可愛い服を着るのとは違うから。", "en": "A-anyway, liking cute things and wearing cute clothes are two different things.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2547:156C", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

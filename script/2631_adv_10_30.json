@@ -60,7 +60,7 @@
 {"id": "2631:0C0D", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2631:0C2B", "box": "dialogue", "jp": "けど、何ですか？", "en": "But what?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2631:0C5B", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2631:0C79", "box": "dialogue", "jp": "真ん中に星が付くのは@nマジカル☆デストロイ@nだけでもう十分…？", "en": "You think Magical★Destroy is enough names with stars in the middle already...?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2631:0C79", "box": "dialogue", "jp": "真ん中に星が付くのは@nマジカル☆デストロイ@nだけでもう十分…？", "en": "We already have Magical★Destroy. Isn't one name with a star in it enough...?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2631:0CD7", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2631:0CF5", "box": "dialogue", "jp": "な、なるほど……。", "en": "I-I see...", "speaker": "Hermione", "max": 30, "same": "2613:0720", "speaker_jp": "ハーマイオニー"},
 {"id": "2631:0D2F", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

@@ -252,5 +252,5 @@
 {"id": "2621:33CF", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2621:33ED", "box": "dialogue", "jp": "はははははは……", "en": "Ahahahahaha...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2621:342F", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2621:344D", "box": "dialogue", "jp": "…………はあ。", "en": "......Sigh.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
+{"id": "2621:344D", "box": "dialogue", "jp": "…………はあ。", "en": "......\\*Sigh\\*", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
 ]

@@ -26,7 +26,7 @@
 {"id": "2502:0669", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2502:0675", "box": "dialogue", "jp": "…………。", "en": "............", "speaker": "Nagi", "max": 30, "same": "2487:09D2", "speaker_jp": "ナギ"},
 {"id": "2502:069D", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2502:06A9", "box": "dialogue", "jp": "おまえ、これからも私の…", "en": "Will you keep on being my...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2502:06A9", "box": "dialogue", "jp": "おまえ、これからも私の…", "en": "Will you stay with me...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2502:06DF", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2502:06EB", "box": "dialogue", "jp": "執事でいてくれるか？", "en": "...butler from now on?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"}
+{"id": "2502:06EB", "box": "dialogue", "jp": "執事でいてくれるか？", "en": "...as my butler?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"}
 ]

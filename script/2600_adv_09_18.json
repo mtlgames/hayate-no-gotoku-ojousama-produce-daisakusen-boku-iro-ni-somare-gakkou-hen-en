@@ -110,7 +110,7 @@
 {"id": "2600:1791", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2600:179D", "box": "dialogue", "jp": "相手が悪かったのよ！@n明日は良いことある！@n負け犬にも明日は来る！", "en": "You just had the wrong opponent! Tomorrow'll be better! Even losers get a tomorrow!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2600:17F3", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2600:1815", "box": "dialogue", "jp": "あ、ありがとうございます。@nでも、@nすごく悪意も感じるけど…。", "en": "Th-thank you. But I also sense a lot of malice in that...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2600:1815", "box": "dialogue", "jp": "あ、ありがとうございます。@nでも、@nすごく悪意も感じるけど…。", "en": "Th-thank you. Though I get the feeling you're being really mean...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2600:1890", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2600:18B2", "box": "dialogue", "jp": "桂先生に勝っちゃった…。", "en": "I beat Katsura-sensei...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2600:18F0", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

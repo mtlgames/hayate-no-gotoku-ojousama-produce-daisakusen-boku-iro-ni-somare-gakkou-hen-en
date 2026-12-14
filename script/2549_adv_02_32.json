@@ -6,7 +6,7 @@
 {"id": "2549:028E", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2549:02A6", "box": "dialogue", "jp": "え？@n……魔法？", "en": "Huh? ...Magic?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2549:02D4", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2549:02EC", "box": "dialogue", "jp": "あら、@n言うわね。", "en": "My, aren't you the smooth talker.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2549:02EC", "box": "dialogue", "jp": "あら、@n言うわね。", "en": "Oh, you're pretty smooth, aren't you?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2549:031E", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2549:0336", "box": "dialogue", "jp": "でも、本当にそうかも、@n私……。", "en": "But maybe I really am under your spell... I...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2549:037E", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

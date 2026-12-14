@@ -42,7 +42,7 @@
 {"id": "2567:094B", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2567:096D", "box": "dialogue", "jp": "必殺技としては、あまりにも@n迫力が足りなくないかな？", "en": "Doesn't it sound kinda weak for a special move?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2567:09B3", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2567:09C5", "box": "dialogue", "jp": "こう、技の名前を叫んだ時にも@n相手に笑われちゃうのが@nオチのような気が……。", "en": "I've got a feeling that when I shout the move's name, my opponent's just gonna laugh at me...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2567:09C5", "box": "dialogue", "jp": "こう、技の名前を叫んだ時にも@n相手に笑われちゃうのが@nオチのような気が……。", "en": "I bet if I yell that out, my opponent's just gonna laugh at me...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2567:0A29", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2567:0A3B", "box": "dialogue", "jp": "もっとこう、迫力のある@n「普通剣半月切り！」@nみたいな感じで……。", "en": "Something with more punch, like \"Normal Sword: Half-Moon Slash!\" or something...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2567:0A9D", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

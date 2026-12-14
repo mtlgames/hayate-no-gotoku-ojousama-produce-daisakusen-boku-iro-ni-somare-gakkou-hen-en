@@ -72,7 +72,7 @@
 {"id": "2500:0C29", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2500:0C45", "box": "dialogue", "jp": "局地戦用ナパーム弾を喰らわせて消し炭にしてやる！", "en": "I'll hit you with tactical napalm and burn you to cinders!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2500:0C81", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2500:0C9D", "box": "dialogue", "jp": "時が来ればって…@n今大人っぽくなれなきゃ@n意味が無いじゃないか！", "en": "\"When the time comes\"... There's no point unless I can look grown-up now!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2500:0C9D", "box": "dialogue", "jp": "時が来ればって…@n今大人っぽくなれなきゃ@n意味が無いじゃないか！", "en": "In due time?! What's the point if I can't look grown-up NOW?!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2500:0CFB", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2500:0D1F", "box": "dialogue", "jp": "……えっ？", "en": "...Huh?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2500:0D3B", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

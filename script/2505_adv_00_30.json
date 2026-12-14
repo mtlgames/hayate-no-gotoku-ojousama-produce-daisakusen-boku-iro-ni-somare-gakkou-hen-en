@@ -48,7 +48,7 @@
 {"id": "2505:0B6E", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2505:0B82", "box": "dialogue", "jp": "「私の右手が輝き叫ぶ！@n唸れ、必殺の…！」", "en": "\"My right hand glows and cries out! Roar, my deadly...!\"", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:0BC4", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2505:0BD8", "box": "dialogue", "jp": "とか言ってもキャラ違いだろう？@nそんなスポ根キャラじゃないし。", "en": "That'd be totally out of character for me, wouldn't it? I'm not some hot-blooded sports anime hero.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2505:0BD8", "box": "dialogue", "jp": "とか言ってもキャラ違いだろう？@nそんなスポ根キャラじゃないし。", "en": "Me? Say that?! I'm no hot-blooded sports anime hero!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:0C2E", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2505:0C52", "box": "dialogue", "jp": "…ん？@nそれはスポーツじゃない？", "en": "...Hm? That's not a sport?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:0C98", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

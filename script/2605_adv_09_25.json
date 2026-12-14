@@ -42,7 +42,7 @@
 {"id": "2605:07AB", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2605:07C7", "box": "dialogue", "jp": "ギブ・ミー・マネェェェェィ！", "en": "Give. Me. Moneyyyyy!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2605:07F5", "box": "speaker", "jp": "伝説の樹", "en": "Legendary Tree", "max": 14},
-{"id": "2605:0805", "box": "dialogue", "jp": "そんなお願いは聞けへんな。@n金っちゅうのは@n楽して手に入るもんちゃうで？", "en": "Can't grant a wish like that. Money ain't somethin' ya get the easy way, y'know?", "speaker": "Legendary Tree", "max": 30, "speaker_jp": "伝説の樹"},
+{"id": "2605:0805", "box": "dialogue", "jp": "そんなお願いは聞けへんな。@n金っちゅうのは@n楽して手に入るもんちゃうで？", "en": "No deal! You wanna make money, you gotta earn it, y'know?", "speaker": "Legendary Tree", "max": 30, "speaker_jp": "伝説の樹"},
 {"id": "2605:0865", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2605:0889", "box": "dialogue", "jp": "え？　ちょ…！！", "en": "Huh? Wai...!!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2605:08B7", "box": "speaker", "jp": "伝説の樹", "en": "Legendary Tree", "max": 14},

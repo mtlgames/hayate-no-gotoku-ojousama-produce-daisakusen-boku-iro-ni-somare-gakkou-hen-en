@@ -6,7 +6,7 @@
 {"id": "2529:020E", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2529:0226", "box": "dialogue", "jp": "ありがとう。", "en": "Thanks.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2529:0298", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2529:02B0", "box": "dialogue", "jp": "……え？@nホットココアなんて、@n意外と味覚が子供ですって？", "en": "......Huh? Hot cocoa? I have surprisingly childish taste, you say?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2529:02B0", "box": "dialogue", "jp": "……え？@nホットココアなんて、@n意外と味覚が子供ですって？", "en": "...Huh? You think my tastes are childish just because I like hot cocoa?!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2529:0328", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2529:0340", "box": "dialogue", "jp": "なによ！@nカカオポリフェノールは、@n体にいいんだから！", "en": "Excuse me?! Cacao polyphenols are good for your health, you know!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2529:038E", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

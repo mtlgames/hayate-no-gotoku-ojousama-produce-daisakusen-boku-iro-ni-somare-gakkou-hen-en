@@ -94,5 +94,5 @@
 {"id": "2521:0ED9", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2521:0EE7", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2521:0F43", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2521:0F51", "box": "dialogue", "jp": "ありがとう……@nあなたに逢えてよかった、です。", "en": "Thank you... I'm glad I met you.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"}
+{"id": "2521:0F51", "box": "dialogue", "jp": "ありがとう……@nあなたに逢えてよかった、です。", "en": "Thank you... I'm so glad I met you, I really am.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"}
 ]

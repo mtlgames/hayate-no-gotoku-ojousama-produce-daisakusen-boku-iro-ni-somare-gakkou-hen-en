@@ -124,7 +124,7 @@
 {"id": "2599:18FA", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2599:190C", "box": "dialogue", "jp": "じゃぁ、大宇宙の@n副会長にしてしてー♪", "en": "Then make me vice president of the whole universe, pleeease~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2599:194A", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2599:1956", "box": "dialogue", "jp": "え～？　ほいじゃ～…、@n火星あたりに@n銅像にして置いたげる。", "en": "Eh~? Well then~... I'll make you a bronze statue and stick you somewhere around Mars.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2599:1956", "box": "dialogue", "jp": "え～？　ほいじゃ～…、@n火星あたりに@n銅像にして置いたげる。", "en": "Eh~? Well then~... I'll turn you into a bronze statue and stick you on Mars.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2599:19B2", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2599:19C4", "box": "dialogue", "jp": "それはもしかすると@n死んじゃうんじゃないかなぁ…。", "en": "Wouldn't that maybe kinda kill me...?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2599:1A25", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

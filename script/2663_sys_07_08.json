@@ -274,7 +274,7 @@
 {"id": "2663:3A56", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2663:3A68", "box": "dialogue", "jp": "うーん、@n悪くはない感じかな。@nそれほどいいわけでもないけど。", "en": "Hmm, not bad, I guess. Not all that great either, though.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2663:3AB2", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2663:3ABC", "box": "dialogue", "jp": "…えーとつまり、普通、と♪", "en": "...So, in other words, ordinary♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2663:3ABC", "box": "dialogue", "jp": "…えーとつまり、普通、と♪", "en": "...So, in other words, ORDINARY♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2663:3AF6", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2663:3B18", "box": "dialogue", "jp": "何で強調するかわからないけど、@n…その通り！", "en": "I don't know why you're stressing that, but... exactly!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2663:3B56", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

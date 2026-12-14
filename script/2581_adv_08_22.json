@@ -61,6 +61,6 @@
 {"id": "2581:0C28", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2581:0C32", "box": "dialogue", "jp": "ふっふっふ～。@n残念ながら、部外秘です♪", "en": "Fufufu~. Sorry, that's top secret♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2581:0C66", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2581:0C70", "box": "dialogue", "jp": "ドーナツ軍曹役の人が、@nぜーんぶ燃やしちゃった♪", "en": "Whoever played Sergeant Donut burned the whole lot♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2581:0C70", "box": "dialogue", "jp": "ドーナツ軍曹役の人が、@nぜーんぶ燃やしちゃった♪", "en": "The person who played Sergeant Donut burned all the evidence♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2581:0CF8", "box": "narration", "jp": "@jお嬢様は@n{style3}いいんちょさんは最強だ～{close}@nをマスターした！", "en": "@j-ojousama mastered {style3}Class Rep Is Tops~{close}!", "max": 30}
 ]

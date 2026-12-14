@@ -30,7 +30,7 @@
 {"id": "2511:06CD", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
 {"id": "2511:06E1", "box": "dialogue", "jp": "そもそもコンテストなんて@nメンドイもんに@n１０回も出る事自体、", "en": "I mean, putting up with all this contest nonsense ten whole times?", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2511:073F", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
-{"id": "2511:0753", "box": "dialogue", "jp": "奇跡やからな…あいつの場合。", "en": "that's a miracle in itself... knowing her.", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
+{"id": "2511:0753", "box": "dialogue", "jp": "奇跡やからな…あいつの場合。", "en": "That's a miracle in itself... knowing her.", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2511:077B", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2511:0789", "box": "dialogue", "jp": "ええ、そうなんですよ。", "en": "Yes, it really is.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2511:07B7", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

@@ -38,7 +38,7 @@
 {"id": "2541:087E", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2541:089E", "box": "dialogue", "jp": "どんな誕生日もきっと@n幸せな誕生日、なのよね。", "en": "...any birthday is sure to be a happy birthday, isn't it?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2541:08D8", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2541:08F8", "box": "dialogue", "jp": "……何の話かって？@nそうね、今日は本当に、@n最高の誕生日なのにね。", "en": "...What am I talking about? Good question. Here I am getting all sentimental on the best birthday I've ever had.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2541:08F8", "box": "dialogue", "jp": "……何の話かって？@nそうね、今日は本当に、@n最高の誕生日なのにね。", "en": "...What am I talking about? ...Yeah. And on the best birthday I've ever had, too...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2541:0963", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2541:097B", "box": "dialogue", "jp": "……えっと。", "en": "...Um.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2541:09A9", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

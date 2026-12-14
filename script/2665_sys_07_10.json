@@ -92,7 +92,7 @@
 {"id": "2665:193C", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2665:1952", "box": "dialogue", "jp": "勝負に勝つには、@nまず敵を知る事。", "en": "To win a match, first know your enemy.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2665:1980", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2665:1996", "box": "dialogue", "jp": "敵を知り、@n己を知らば百戦危うからずと@n孫子も言っています！", "en": "As Sun Tzu said, know your enemy and know yourself, and you need not fear a hundred battles!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2665:1996", "box": "dialogue", "jp": "敵を知り、@n己を知らば百戦危うからずと@n孫子も言っています！", "en": "As Sun Tzu said, know your foe and yourself, and you needn't fear a hundred battles!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2665:19DE", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2665:19F4", "box": "dialogue", "jp": "明日は、@n僕が勝たせてもらいますよ！", "en": "Tomorrow, the win is mine!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2665:1AB8", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},

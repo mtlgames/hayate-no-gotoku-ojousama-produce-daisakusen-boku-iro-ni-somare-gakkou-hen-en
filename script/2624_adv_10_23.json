@@ -31,7 +31,7 @@
 {"id": "2624:06FA", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2624:0718", "box": "dialogue", "jp": "え……？", "en": "Huh...?", "speaker": "Hermione", "max": 30, "same": "2614:079B", "speaker_jp": "ハーマイオニー"},
 {"id": "2624:0744", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2624:0762", "box": "dialogue", "jp": "ど、どうしてと@nいわれましても……。", "en": "W-well, since you ask why...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2624:0762", "box": "dialogue", "jp": "ど、どうしてと@nいわれましても……。", "en": "H-how come, you ask...?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2624:079A", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2624:07B8", "box": "dialogue", "jp": "他にお礼の方法が@n思いつかなかったんです……。", "en": "I just couldn't think of any other way to thank you...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2624:07FE", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

@@ -30,7 +30,7 @@
 {"id": "2577:08CA", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2577:08D4", "box": "dialogue", "jp": "ふっふっふ～！@n最後だから、@n私の本気を見せてあげよう♪", "en": "Fufufu~!@nIt's our last match, so@nnow I'm getting serious♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2577:092C", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
-{"id": "2577:0940", "box": "dialogue", "jp": "今までのも@n十分本気と違うんか？", "en": "Weren't ya plenty serious already?", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
+{"id": "2577:0940", "box": "dialogue", "jp": "今までのも@n十分本気と違うんか？", "en": "Weren't you plenty serious already?", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2577:096C", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2577:0976", "box": "dialogue", "jp": "ほえ？@n…それじゃあ、@n本気と書いてマジと読む、で♪", "en": "Huh? ...Then this time it's spelled \"serious\" and pronounced \"for reals\"♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2577:09C2", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},

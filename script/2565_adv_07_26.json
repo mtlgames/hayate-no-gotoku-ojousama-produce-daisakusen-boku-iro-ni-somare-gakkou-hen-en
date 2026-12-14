@@ -16,7 +16,7 @@
 {"id": "2565:03D9", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2565:03EB", "box": "dialogue", "jp": "……痛たたたたたっ、@n舌噛んじゃった……。", "en": "...Ow-ow-ow-ow-ow, I bit my tongue...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2565:042D", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2565:0437", "box": "dialogue", "jp": "（だっ、だめよ。@n　こんなに緊張してちゃダメ。@n　落ち着くのよ、私っ！）", "en": "(N-no, this won't do. I can't be this nervous. Calm down, me!)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2565:0437", "box": "dialogue", "jp": "（だっ、だめよ。@n　こんなに緊張してちゃダメ。@n　落ち着くのよ、私っ！）", "en": "(N-no, I can't get this nervous. Calm down, Ayumu!)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2565:049F", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2565:04A9", "box": "dialogue", "jp": "（私はコンテストで優勝した@n　立派なお嬢様なんだから。@n　自信をもって……）", "en": "(I'm a proper ojousama who won the contest. Have some confidence...)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2565:0553", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

@@ -212,7 +212,7 @@
 {"id": "2661:3832", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2661:3842", "box": "dialogue", "jp": "なっ！　違っ……、@nう…　ち、違わないけど。", "en": "Wh-! I'm not... Ugh... I-I mean, I am, but...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2661:388C", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2661:389E", "box": "dialogue", "jp": "ふふふ、ついに正体を現したな、怪人・ヒナちゃん！@n正義は必ず勝つのだよ！", "en": "Hehehe, at last you show your true form, Mysterious Villain Hina-chan! Justice always wins, y'know!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2661:389E", "box": "dialogue", "jp": "ふふふ、ついに正体を現したな、怪人・ヒナちゃん！@n正義は必ず勝つのだよ！", "en": "Hehehe! Unmasked at last, Mysterious Villain Hina-chan! Justice always wins!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2661:3916", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2661:392E", "box": "dialogue", "jp": "ちょっと！@n勝手にひとを怪人扱いして、@n立ち去らないでよ！", "en": "Hey! Don't go calling me a villain and then just run off!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2661:3984", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

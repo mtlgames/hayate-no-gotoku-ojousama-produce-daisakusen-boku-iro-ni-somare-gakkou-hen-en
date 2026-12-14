@@ -178,7 +178,7 @@
 {"id": "2580:21C7", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2580:21D1", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Izumi", "max": 30, "same": "2572:0155", "speaker_jp": "泉"},
 {"id": "2580:21F3", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2580:2205", "box": "dialogue", "jp": "…そんなに疲れてるなら？@nお姫様ダッコでも…？", "en": "...If I'm that tired? Then maybe a princess carry...?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2580:2205", "box": "dialogue", "jp": "…そんなに疲れてるなら？@nお姫様ダッコでも…？", "en": "...If I'm that tired, you'll carry me like a princess...?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2580:2247", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2580:2269", "box": "dialogue", "jp": "…いや、あの！@n大丈夫だから！", "en": "...N-no, um! I'm fine!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2580:22C1", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

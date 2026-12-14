@@ -16,7 +16,7 @@
 {"id": "2601:06A3", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2601:06AF", "box": "dialogue", "jp": "ちょっとぉ！？@nメイドさんのくせに@nめっちゃ凄いじゃないのよー！", "en": "Hey, what?! You're crazy good for a maid!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2601:070F", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2601:0725", "box": "dialogue", "jp": "フフ。でも、それ以上に先生は@n凄かったんですよ。@n…後はよろしくお願いします。", "en": "Heh. But you were even better, Sensei. ...I leave the rest to you.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2601:0725", "box": "dialogue", "jp": "フフ。でも、それ以上に先生は@n凄かったんですよ。@n…後はよろしくお願いします。", "en": "Hehe. But you were even better, Sensei. ...I leave the rest to you.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2601:0796", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2601:07A2", "box": "dialogue", "jp": "うあっ…くそっ…くそおお！@nなんかもう、すっげー@n悔しいじゃないのよおお！", "en": "Ugh... dammit... DAMMIIIT!@nWhy does losing hurt so much?!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2601:0804", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

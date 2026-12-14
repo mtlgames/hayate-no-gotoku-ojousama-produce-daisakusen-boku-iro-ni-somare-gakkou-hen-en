@@ -36,7 +36,7 @@
 {"id": "2490:074F", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2490:075B", "box": "dialogue", "jp": "と、友達だけじゃなくて、@n執事との信頼関係とかも@n色々と学んだし……。", "en": "about f-friendship, and what@nit means to trust my butler...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2490:07AD", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2490:07B9", "box": "dialogue", "jp": "今はこのコンテストに出て@nよかったと思います。", "en": "Now I think I'm glad I entered this contest.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2490:07B9", "box": "dialogue", "jp": "今はこのコンテストに出て@nよかったと思います。", "en": "I'm glad I entered the contest after all.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2490:0807", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2490:081B", "box": "dialogue", "jp": "………そう、@nよかったわね。", "en": "......I see. Good for you.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2490:0843", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

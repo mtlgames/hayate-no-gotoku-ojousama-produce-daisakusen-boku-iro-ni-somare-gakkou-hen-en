@@ -18,7 +18,7 @@
 {"id": "2608:0502", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2608:0516", "box": "dialogue", "jp": "今、どーもアンタの顔@n見る気しないのよ。", "en": "I just don't feel like looking at your face right now.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2608:054A", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2608:055E", "box": "dialogue", "jp": "ペットはおとなしく、@nお座りでもしてて。", "en": "Pets should behave and sit, or something.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2608:055E", "box": "dialogue", "jp": "ペットはおとなしく、@nお座りでもしてて。", "en": "Be a good little pet and sit. Stay.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2608:05BB", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2608:05CF", "box": "dialogue", "jp": "ほら、@n酒とお金とギャンブル一代！@nってアピールあるじゃない。", "en": "Y'know my appeal, \"Booze, Cash, Gambling: My Life!!\"?", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2608:0625", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

@@ -2,7 +2,7 @@
 {"id": "2560:0153", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2560:016D", "box": "dialogue", "jp": "……ふぅ。@nなんだか退屈だわ……。", "en": "...Hmph. How dreadfully boring...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2560:01BD", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2560:01CF", "box": "dialogue", "jp": "喉が渇いたわね。@n君、済まないけれど@n紅茶を煎れてくださいますかな？", "en": "I'm rather parched. You there, if you'd be so kind, would you brew me some tea, I do declare?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2560:01CF", "box": "dialogue", "jp": "喉が渇いたわね。@n君、済まないけれど@n紅茶を煎れてくださいますかな？", "en": "I'm rather parched. You there, would you brew me some tea, I do declare?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2560:0241", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2560:0253", "box": "dialogue", "jp": "……あら、もう準備してあるの。気が利くですのね。", "en": "...Oh my, you've already prepared it. How thoughtful of you, most indeedly.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2560:02B9", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

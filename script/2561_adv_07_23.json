@@ -12,7 +12,7 @@
 {"id": "2561:033B", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2561:035D", "box": "dialogue", "jp": "カップルで入場すると@nいろいろタダで乗れたり@nプレゼントもらえるのよ。", "en": "If you go in as a couple, you get to ride lots of stuff free and get presents.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2561:03CD", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2561:03DF", "box": "dialogue", "jp": "か、カップルっていってもねっ、本当につきあってなくても@n男女ペアならいいわけだし……。", "en": "A-and when I say couple, they don't actually have to be dating. Any boy-girl pair is fine...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2561:03DF", "box": "dialogue", "jp": "か、カップルっていってもねっ、本当につきあってなくても@n男女ペアならいいわけだし……。", "en": "A-and by couple, I just mean a boy and a girl. They don't have to be dating...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2561:0459", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2561:0473", "box": "dialogue", "jp": "だ、だからね、@n君に一緒に行ってもらえたら@nいいかな～、なんて……。", "en": "S-so, I thought, if you'd go with me, that'd be nice~ or something...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2561:04CF", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

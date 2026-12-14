@@ -45,7 +45,7 @@
 {"id": "2583:0928", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2583:0942", "box": "dialogue", "jp": "少なくとも、@nウソじゃないんだけどな～？", "en": "At least, it's not a lie, y'know~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2583:0976", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2583:0990", "box": "dialogue", "jp": "（仮）でも執事なんだし、@nお嬢様のゆーことは、", "en": "Even if you're just filling in, you're still a butler, so when your ojousama says something...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2583:0990", "box": "dialogue", "jp": "（仮）でも執事なんだし、@nお嬢様のゆーことは、", "en": "Even a temporary butler's a butler, so when your ojousama says something...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2583:09CA", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2583:09E4", "box": "dialogue", "jp": "素直に聞いたほうが@nいいと思うよ～？", "en": "you oughta just take it at face value~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2583:0A20", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

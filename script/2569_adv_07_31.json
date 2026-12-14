@@ -28,7 +28,7 @@
 {"id": "2569:065C", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2569:066E", "box": "dialogue", "jp": "ひ、一人でできるから@n放っておいてくれないかな？", "en": "I-I can do it on my own, so could you just leave me be?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2569:06CA", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2569:06DC", "box": "dialogue", "jp": "……やっぱり、私の可愛らしさを精一杯利用した技が@n効果的じゃないかな？", "en": "...I think a move that makes the most of my cuteness would be the most effective, don't you?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2569:06DC", "box": "dialogue", "jp": "……やっぱり、私の可愛らしさを精一杯利用した技が@n効果的じゃないかな？", "en": "I bet a move that makes the most of my cuteness would work best, right?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2569:0742", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2569:0754", "box": "dialogue", "jp": "スマイルスペシャルっ！@n頼むとタダで笑ってくれるよっ！……とか。", "en": "\"Smile Special! Just ask and you get a smile, free of charge!\" ...Or something.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2569:07AC", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
