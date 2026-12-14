@@ -1,8 +1,9 @@
 # Status
 
-- **Phase:** 4. Extract. Phase 3 passed 2026-12-14. The setup build is still the original YHQJ image.
+- **Phase:** 5. Engine spike and marker build. Phase 4 passed 2026-12-14. The setup build is still the original YHQJ image.
+- **Extraction:** `python -X utf8 tools/extract.py --check` exited 0 on 32,926 records across 197 scripts, ARM9 and six banner fields. `python -X utf8 tools/extract.py` generated the local JSON in `work/extract/`. See [coverage and exclusions](re/text.md#extraction-audit).
 - **Identity:** `python -X utf8 tools/check_rom.py` confirmed the pinned SHA-1. `python -X utf8 tools/ndsrom.py rom/hayate.nds` printed `identical` and exited 0. The in-memory comparison covers the full image, including FAT layout and trailing padding. `tests/test_identity.py` runs it on clones with a dump.
 - **Done:** Setup, recon and the [debug tool](re/debug.md). `python -X utf8 tools/debug_check.py` exited 0 with 273/273 scenes including 174 adv/sys scripts, all six minigames, ten venues, 18 move families, win, loss, credits and the ending. Each has a cold-boot state and proof shot in `work/states/`. No player save or edited save was needed. The viewer accepts the 31,054 HuneX records and 1,859 ARM9 candidates from [recon](re/README.md). A five-ID viewer sample passed textcover. `python -X utf8 tools/check.py` passed three tests.
-- **Next:** Set the phase 4 check in docs/status.json, then verify byte-exact decoding and re-encoding of every extracted string. Use a repo command that runs under cmd.exe. Regenerate states after rebuilding.
+- **Next:** Set the phase 5 check to a cmd.exe-compatible width gate. Build markers from `work/extract/`, skip data, check ARM9 references before relocation, and measure boxes in the emulator. Regenerate states after rebuilding.
 - **Open bugs:** None reported. The state check covers listed entry points. It does not test a live wireless exchange, every story branch or every frame of the [graphics inventory](re/graphics.md). Verify those text contexts, especially contest substitutions, credits pairings and hardware widths in the marker tour. Preserve the extra STAY_DAMAGE literal.
 - **Waiting on the user:** Nothing blocking. GUI keyboard input was not checked by hand. Headless touch input works. The local SHA-1 is pinned in `rom.sha1`, with no independent No-Intro comparison.

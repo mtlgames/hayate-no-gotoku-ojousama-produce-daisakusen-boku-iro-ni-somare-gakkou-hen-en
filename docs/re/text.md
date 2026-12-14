@@ -1,6 +1,16 @@
 # Script, menu text and fonts
 
-All numbers describing addresses, opcodes or bytes are hex. Counts and NitroFS IDs are decimal. Ranges exclude the end. The phase check reads the original, validates all known label operands and decodes then encodes the literal bodies. Phase 4 still needs a complete file round trip and a coverage audit.
+All numbers describing addresses, opcodes or bytes are hex. Counts and NitroFS IDs are decimal. Ranges exclude the end.
+
+## Extraction audit
+
+**Verified** by `python -X utf8 tools/extract.py --check` on the pinned dump. The check writes JSON in a temporary directory, reads it back, reconstructs each framed record and compares complete files including unchanged gaps. Omit `--check` to generate `work/extract/` locally (`--out` changes the destination, `--lang` defaults to `en`). Existing files are verified without rewriting. IDs use original file-relative offsets as in the viewer, banner offsets relative to the icon banner. `max` is a payload byte ceiling, not a window measurement. ARM9 `slots` are decimal ARM9 offsets, not ROM offsets.
+
+- All 31,054 VM records including the extra STAY_DAMAGE variant round trip. The 21 files without display records produce empty lists. No other nonempty framed literal or two-kana run survived masking those records. Elsewhere in NitroFS, five-kana runs or the CP932 names Hayate, Nagi and Maria matched only graphics/model/animation data (RGCN, BMD0, BCA0).
+- 1,866 physical ARM9 records. Two recon candidates overlap: +103001 inside +102FE8 matches instructions at +1AB0C and +1ABD0, and +129020 inside +12900C matches a packed word at +FD7DC. Keep both out of the pointer writer. The unaligned scan flags 13 further matches across word boundaries, listed in `menus()`. Treat these as data pending marker proof. The only uncovered two-kana run is the descending numeric sequence at +1A84A. The independent NUL-terminated SJIS scan covers the keyboard and both main pools, excluding the intervening numeric/resource tables from +11C770 to +124CA0.
+- Nine ASCII targets supplement recon: five printf templates, two CHILD identifiers, an English title and `unknown`. The templates, identifiers and ten keyboard maps have `status: data`; preserve them outside translation batches. Coordinate keyboard changes with the input code and art. Six separate UTF-16LE banner fields round trip with padding.
+
+These static scans do not prove that every pointer-like word is safe to rewrite or catch glyphs assembled at runtime. Confirm references and residual Japanese during the marker tour.
 
 ## IKA SEQ SYSTEM v3.1, HuneX 2007
 
