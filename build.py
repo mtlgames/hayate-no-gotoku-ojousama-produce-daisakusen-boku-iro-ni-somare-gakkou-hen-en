@@ -31,6 +31,8 @@ def build(orig_bytes, mode="english"):
         apply(rom)
         import gfx
         gfx.apply(rom)  # redrawn graphics text under gfx/out/
+        import gfx_tex
+        gfx_tex.apply(rom)  # TEX0 model textures under gfx/out/tex/
     return ndsrom.save(rom, orig_bytes)
 
 

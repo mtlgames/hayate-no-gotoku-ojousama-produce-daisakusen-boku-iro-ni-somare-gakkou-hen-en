@@ -82,8 +82,8 @@ def palette_for(pals, name):
     pal = pals.get(name + "_pl") or max(pals.values(), key=lambda p: len(p.colors))
     cols = [tuple(c) for c in pal.colors]
     flat = []
-    for r, g, b in cols[:256]:
-        flat += [r, g, b]
+    for c in cols[:256]:
+        flat += [int(v) * 255 // 31 for v in c[:3]]  # BGR555 channels are 0-31
     return pal, flat + [0] * (768 - len(flat))
 
 
@@ -112,6 +112,8 @@ def export(rom, fid, name, out):
 
 
 def read_rows():
+    if not TSV.exists():
+        return {}
     with open(TSV, encoding="utf8", newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
     images = {}

@@ -565,6 +565,8 @@ def apply(rom):
     """build.py: import every drawn image under gfx/out/."""
     changed, bg = {}, {}
     for npy in sorted((GFX / "out").glob("*/*.npy")):
+        if npy.parent.name == "tex":  # TEX0 model textures: tools/gfx_tex.py imports those
+            continue
         ncgr, part = npy.stem.split("_", 1)
         ncgr = int(ncgr)
         t = changed.setdefault(ncgr, tiles(rom.files[ncgr]))
