@@ -414,8 +414,8 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 939	s958	17,35,5,79	Katsunori Okita	Silkscreen-Regular.ttf	8	226	-	-	-	c	1	90	-	0
 927	s959	81,72,11,49		Silkscreen-Regular.ttf	8	226	-	-	239	c	1	90	-	0
 927	s959	59,0,11,192		Silkscreen-Regular.ttf	8	226	-	-	239	c	1	90	-	0
-927	s959	82,37,9,119	Production / Copyright	Silkscreen-Regular.ttf	8	226	-	-	-	c	1	90	-	2
-927	s959	60,22,9,148	Konami Digital Entertainment\nCo., Ltd.	Silkscreen-Regular.ttf	8	226	-	-	-	c	1	90	-	2
+927	s959	81,37,5,119	Production / Copyright	Silkscreen-Regular.ttf	8	226	-	-	-	c	1	90	-	0
+927	s959	57,22,13,148	Konami Digital Entertainment\nCo., Ltd.	Silkscreen-Regular.ttf	8	226	-	-	-	c	1	90	-	-1
 942	s960	107,13,9,107		Silkscreen-Regular.ttf	8	226	-	-	239	c	1	90	-	0
 942	s960	86,26,11,50		Silkscreen-Regular.ttf	8	226	-	-	239	c	1	90	-	0
 942	s960	86,115,11,50		Silkscreen-Regular.ttf	8	226	-	-	239	c	1	90	-	0
@@ -448,3 +448,19 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 935	s961	65,26,5,63	Taikan Anime	Silkscreen-Regular.ttf	8	226	-	-	-	c	1	90	-	0
 935	s961	49,26,5,34	Kusara	Silkscreen-Regular.ttf	8	226	-	-	-	c	1	90	-	0
 935	s961	25,26,5,52	Hunex Inc.	Silkscreen-Regular.ttf	8	226	-	-	-	c	1	90	-	0
+964	c0	0,0,16,128	Our bet on the earth   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	0.95	90	-	0
+964	c1	0,0,16,128	Like a piercing gale   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	0.95	90	-	0
+964	c2	0,0,16,72	Fate wins   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	1.0	90	-	0
+964	c3	0,0,16,104	to crouch down   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	1.0	90	-	0
+964	c4	0,0,16,72	is dull   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	1.0	90	-	0
+964	c5	0,0,16,128	That's so uncool!   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	1.0	90	-	0
+964	c6	0,0,16,104	A lie turned true   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	0.95	90	-	0
+964	c7	0,0,16,152	Regret is self-made rust   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	0.9	90	-	0
+964	c8	0,0,16,104	You can do it!   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	1.0	90	-	0
+964	c9	0,0,16,152	Swallowed by big ripples   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	0.95	90	-	0
+964	c10	0,0,16,120	Let waves carry you   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	0.9	90	-	0
+964	c11	0,0,16,64	Illusion   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	1.0	90	-	0
+964	c12	0,0,16,72	Vain hopes   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	0.95	90	-	0
+964	c13	0,0,16,160	Believe and you'll reach it!   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	0.9	90	-	0
+964	c14	0,0,16,128	Kick the earth, run!   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	1.0	90	-	0
+964	c15	0,0,16,128	Like a dancing wind   	MochiyPopOne-Regular.ttf	10	255	245	243	0	c	1.0	90	-	0

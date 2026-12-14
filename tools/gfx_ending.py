@@ -92,6 +92,31 @@ def segments(idx):
     return out, up
 
 
+_draw_rows = gfx.draw_rows
+
+
+def _one_row_per_tile(rom, ncgr, part, rows):
+    """Some pages (923 s957) hold solid black tiles in palette row 10 (175) beside the row-14 black (239). A tile can
+    only use one palette row, so a block the lettering or the clear rect touched that mixes them becomes all row 14."""
+    img, a = _draw_rows(rom, ncgr, part, rows)
+    a = a.copy()
+    h, w = a.shape
+    for y in range(0, h, 8):
+        for x in range(0, w, 8):
+            blk = a[y:y+8, x:x+8]
+            if (blk // 16 != 14).any() and (blk == 175).any() and not (blk == 175).all():
+                blk[blk == 175] = 239
+    img = gfx.Image.fromarray((a % 256).astype(np.uint8), "P")
+    img.putpalette(_draw_rows_pal(rom, ncgr, part))
+    return img, a
+
+
+def _draw_rows_pal(rom, ncgr, part):
+    return gfx.render(rom, ncgr, part)[0].getpalette()
+
+
+gfx.draw_rows = _one_row_per_tile
+
 INK, BG = 14 * 16 + 2, 14 * 16 + 15
 L, R, C = "l", "r", "c"
 # screen -> (left column start, right column start, items). An item is (segment index | (u0, v0, u1, v1), text[, align]);
@@ -140,7 +165,7 @@ ENGLISH = {
     956: (None, None, [(0, "Supervision"), (1, "Weekly Shonen Sunday\nEditorial Dept.")]),
     957: (None, None, [(0, "Production Manager"), (1, "Tomomi Osawa"), (2, "Director"), (3, "Daisuke Iwasaki"), (4, "Chief Director"), (5, "Takuro Eika")]),
     958: (None, None, [(0, "Assistant Producer"), (1, "Shin Murato"), (2, "Producer"), (3, "Hideki Hayakawa"), (4, "Executive Producer"), (5, "Katsunori Okita")]),
-    959: (None, None, [(0, "Production / Copyright", C), (1, "Konami Digital Entertainment\nCo., Ltd.", C)]),
+    959: (None, None, [(0, "Production / Copyright", "s"), (1, "Konami Digital Entertainment\nCo., Ltd.", "s")]),
     961: (None, None, [(0, "Animation Planet"), (1, "Studio Gash"), (2, "Taikan Anime"), (3, "Kusara"), (4, "Hunex Inc.")]),
 }
 ENGLISH[960] = (20, 110, [((13, 12, 119, 20), "Event Graphics"), (1, "Yuzo Hirata"), (2, "Shoko Nishigaki", R), (3, "Nozomu Fujii"), (4, "Nozomi Goto", R), (5, "Takashi Igari"), (6, "Miyuki Mizumaki", R),
@@ -182,7 +207,7 @@ def tsv_rows(rom):
                 tv1 = tv0 + span - 1
             m = gfx.text_mask(row)
             length, height = m.shape  # rotated: rows run along the text
-            if align == C:
+            if align in (C, "s"):  # "s": centred along the line, but snapped into whole tile rows like L/R
                 start = (u0 + u1 + 1 - length) // 2
             if start + length > 192:
                 raise SystemExit(f"{screen}: '{text}' is {length}px at {start}: past the page edge")

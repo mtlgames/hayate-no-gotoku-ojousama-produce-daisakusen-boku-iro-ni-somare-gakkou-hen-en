@@ -1,0 +1,5 @@
+ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
+1054	s1055	138,102,8,37	 	Silkscreen-Regular.ttf	8	0	-	-	ink:11,38,49,54,60,72,73,80,89,90,98,109,112,121,125,131,138,142,155,162,172:d1	c	1	90	-	0
+1054	s1055	138,102,8,37	TACHIBANA	pix3x5	8	11	-	-	-	c	1	90	-	0
+1054	s1055	185,102,8,36	 	Silkscreen-Regular.ttf	8	0	-	-	ink:11,38,49,54,60,72,73,80,89,90,98,109,112,121,125,131,138,142,155,162,172:d1	c	1	90	-	0
+1054	s1055	185,102,8,36	TACHIBANA	pix3x5	8	11	-	-	-	c	1	90	-	0

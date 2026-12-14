@@ -1,0 +1,82 @@
+ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
+227	s228	8,6,56,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+227	s228	160,6,16,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+227	s228	177,6,23,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+227	s228	47,14,9,135	Pink Face Command	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+227	s228	47,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+227	s228	31,14,9,143	Green Face Command	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+227	s228	31,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+227	s228	15,14,9,135	Blue Face Command	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+227	s228	15,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+227	s228	181,41,16,110	Produce	PressStart2P-Regular.ttf	16	14	-	-	-	c	1	90	-	0
+227	s228	162,28,10,135	Raising Your Lady	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+229	s230	8,6,56,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+229	s230	160,6,16,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+229	s230	177,6,23,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+229	s230	47,14,9,119	Equipped Videos	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+229	s230	47,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+229	s230	31,14,9,103	Rented Videos	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+229	s230	31,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+229	s230	181,57,16,78	Setup	PressStart2P-Regular.ttf	16	14	-	-	-	c	1	90	-	0
+229	s230	162,44,10,103	About Appeals	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+231	s232	8,6,56,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+231	s232	160,6,16,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+231	s232	177,6,23,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+231	s232	47,14,9,86	Left Screen	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+231	s232	47,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+231	s232	31,14,9,95	Right Screen	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+231	s232	31,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+231	s232	181,49,16,94	Status	PressStart2P-Regular.ttf	16	14	-	-	-	c	1	90	-	0
+231	s232	162,17,10,158	Your Lady's Strength	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+233	s234	8,6,56,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+233	s234	160,6,16,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+233	s234	177,6,23,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+233	s234	47,14,9,71	Classroom	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+233	s234	47,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+233	s234	31,14,9,71	Courtyard	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+233	s234	31,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+233	s234	15,14,9,79	Auditorium	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+233	s234	15,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+233	s234	181,21,16,150	Hakuo Academy	Silkscreen-Regular.ttf	16	14	-	-	-	c	1	90	-	0
+233	s234	162,22,10,147	Scouting Rivals & Your Lady	Silkscreen-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	8,6,77,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+235	s236	160,6,16,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+235	s236	177,6,23,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+235	s236	71,14,10,110	Tsundere Video	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	71,160,10,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	59,14,10,94	Lively Video	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	59,160,10,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	47,14,10,94	Lovely Video	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	47,160,10,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	35,14,10,79	Cool Video	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	35,160,10,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	23,14,10,71	Moe Video	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	23,160,10,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	11,14,10,95	Mystic Video	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	11,160,10,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+235	s236	181,24,16,144	Tachibana Rentals	Silkscreen-Regular.ttf	16	14	-	-	-	c	0.78	90	-	0
+235	s236	162,16,10,159	About Renting Videos	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+237	s238	8,6,56,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+237	s238	160,6,16,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+237	s238	177,6,23,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+237	s238	47,14,9,55	Rival A	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+237	s238	47,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+237	s238	31,14,9,55	Rival B	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+237	s238	31,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+237	s238	15,14,9,55	Rival C	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+237	s238	15,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+237	s238	181,14,16,165	Ojousama Contest	Silkscreen-Regular.ttf	16	14	-	-	-	c	0.9	90	-	0
+237	s238	162,40,10,111	About Contests	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+239	s240	8,6,56,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+239	s240	160,6,16,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+239	s240	177,6,23,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+239	s240	47,14,9,63	▶To Town	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+239	s240	47,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+239	s240	31,14,9,71	▶Town Map	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+239	s240	31,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+239	s240	181,31,16,130	Contest Prep	Silkscreen-Regular.ttf	16	14	-	-	-	c	1	90	-	0
+239	s240	162,40,10,111	About the Town	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+233	s234	105,35,12,21	Room	Silkscreen-Regular.ttf	8	82	-	-	94	c	1	90	-	0
+233	s234	105,99,12,21	Yard	Silkscreen-Regular.ttf	8	98	-	-	110	c	1	90	-	0
+233	s234	105,163,12,21	Hall	Silkscreen-Regular.ttf	8	114	-	-	126	c	1	90	-	0
+239	s240	108,41,14,42	Go	PressStart2P-Regular.ttf	16	69	-	-	79	c	1	90	-	0

@@ -701,3 +701,31 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 802	s804	84,1,11,88	 	MochiyPopOne-Regular.ttf	8	0	-	-	25	c	1	90	-	0
 802	s804	95,1,16,88	 	MochiyPopOne-Regular.ttf	8	0	-	-	16	c	1	90	-	0
 802	s804	89,1,21,88	Current Fans	MochiyPopOne-Regular.ttf	10	21	31	-	-	c	0.95	90	-	0
+702	s714	41,8,14,50		MochiyPopOne-Regular.ttf	10	0	-	-	ink:49,50,51,54	c	1	90	-	0
+702	s714	41,8,14,36	Lovely	MochiyPopOne-Regular.ttf	9	49	-	-	-	c	1	90	-	0
+702	s714	65,8,14,50		MochiyPopOne-Regular.ttf	10	0	-	-	ink:33,34,35,38	c	1	90	-	0
+702	s714	65,8,14,32	Lively	MochiyPopOne-Regular.ttf	9	33	-	-	-	c	1	90	-	0
+702	s714	89,8,14,50		MochiyPopOne-Regular.ttf	10	0	-	-	ink:17,18,19,22	c	1	90	-	0
+702	s714	89,8,14,54	Tsundere	MochiyPopOne-Regular.ttf	9	17	-	-	-	c	1	90	-	0
+702	s714	41,100,14,42		MochiyPopOne-Regular.ttf	10	0	-	-	ink:97,98,99,102	c	1	90	-	0
+702	s714	41,104,14,37	Mystic	MochiyPopOne-Regular.ttf	9	97	-	-	-	c	1	90	-	0
+702	s714	65,100,14,42		MochiyPopOne-Regular.ttf	10	0	-	-	ink:81,82,83,86	c	1	90	-	0
+702	s714	65,104,14,22	Moe	MochiyPopOne-Regular.ttf	9	81	-	-	-	c	1	90	-	0
+702	s714	89,100,14,42		MochiyPopOne-Regular.ttf	10	0	-	-	ink:65,66,67,70	c	1	90	-	0
+702	s714	89,104,14,25	Cool	MochiyPopOne-Regular.ttf	9	65	-	-	-	c	1	90	-	0
+702	s715	153,8,14,50		MochiyPopOne-Regular.ttf	10	0	-	-	ink:49,50,51,54	c	1	90	-	0
+702	s715	153,8,14,36	Lovely	MochiyPopOne-Regular.ttf	9	49	-	-	-	c	1	90	-	0
+702	s715	177,8,14,50		MochiyPopOne-Regular.ttf	10	0	-	-	ink:33,34,35,38	c	1	90	-	0
+702	s715	177,8,14,32	Lively	MochiyPopOne-Regular.ttf	9	33	-	-	-	c	1	90	-	0
+702	s715	201,8,14,50		MochiyPopOne-Regular.ttf	10	0	-	-	ink:17,18,19,22	c	1	90	-	0
+702	s715	201,8,14,54	Tsundere	MochiyPopOne-Regular.ttf	9	17	-	-	-	c	1	90	-	0
+702	s715	153,100,14,42		MochiyPopOne-Regular.ttf	10	0	-	-	ink:97,98,99,102	c	1	90	-	0
+702	s715	153,104,14,37	Mystic	MochiyPopOne-Regular.ttf	9	97	-	-	-	c	1	90	-	0
+702	s715	177,100,14,42		MochiyPopOne-Regular.ttf	10	0	-	-	ink:81,82,83,86	c	1	90	-	0
+702	s715	177,104,14,22	Moe	MochiyPopOne-Regular.ttf	9	81	-	-	-	c	1	90	-	0
+702	s715	201,100,14,42		MochiyPopOne-Regular.ttf	10	0	-	-	ink:65,66,67,70	c	1	90	-	0
+702	s715	201,104,14,25	Cool	MochiyPopOne-Regular.ttf	9	65	-	-	-	c	1	90	-	0
+791	s792	226,119,9,69	CONTEST	Silkscreen-Bold.ttf	8	6	-	-	15	c	1	90	-	0
+791	s792	233,11,13,27	NAME	Silkscreen-Bold.ttf	8	15	-	-	6	c	1	90	-	0
+651	c23	9,30,11,54	 	MochiyPopOne-Regular.ttf	8	127	-	-	127	c	1	90	-	0
+791	s794	222,82,9,88	CONTEST	Silkscreen-Bold.ttf	8	70	-	-	79	c	1	90	-	0

@@ -1,0 +1,12 @@
+ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
+326	s328	177,4,53,11	H\nA\nK\nU\nO	Silkscreen-Regular.ttf	8	166	-	-	7	c	1	90	-	2
+338	s340	244,69,7,54		Silkscreen-Regular.ttf	8	0	-	-	ink:3,5,15,16,26,30,34,36,37,40,41,45,51,52,56,59,67,72,77,83,94,102,111,113,116,121,124,129,134,137,138,147,152,157,164,168,169,170,177,184,197,207:d1	c	1	90	-	0
+338	s340	244,71,7,74	VIDEO RENTAL	Silkscreen-Regular.ttf	8	59	-	-	-	c	1	90	-	0
+338	s340	226,83,14,62		Silkscreen-Regular.ttf	8	0	-	-	ink:14,22,32,38,44,46,54,55,61,71,76,96,114,126,146,147,148,159,161,164,169,172,177,182,184,186,197,205,206:d1	c	1	90	-	0
+338	s340	226,83,14,62	TACHIBANA	Silkscreen-Bold.ttf	8	38	-	-	-	c	1	90	-	0
+338	s340	161,90,11,58		Silkscreen-Regular.ttf	8	0	-	-	ink:19,22,31,32,38,44,46,54,57,61,71,76,96,113,114,126,146,147,159,161,163,172,182,206:d1	c	1	90	-	0
+338	s340	161,90,11,58	TACHIBANA	Silkscreen-Bold.ttf	8	38	-	-	-	c	1	90	-	0
+341	s343	168,67,6,22	1D	Silkscreen-Regular.ttf	8	89	-	-	206	c	1	90	-	0
+341	s343	168,91,6,21	2D	Silkscreen-Regular.ttf	8	89	-	-	206	c	1	90	-	0
+341	s343	168,114,6,18	3D	Silkscreen-Regular.ttf	8	89	-	-	206	c	1	90	-	0
+341	s343	141,41,8,24	VHS	Silkscreen-Regular.ttf	8	52	-	-	206	c	1	90	-	0

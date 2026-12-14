@@ -242,3 +242,10 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1063	c21	12,7,5,66	 	MochiyPopOne-Regular.ttf	8	0	-	-	170	c	1	90	-	0
 1063	c21	17,7,1,66	 	MochiyPopOne-Regular.ttf	8	0	-	-	165	c	1	90	-	0
 1063	c21	2,7,16,66	Arcade	MochiyPopOne-Regular.ttf	10	163	175	-	-	c	1	90	-	0
+1060	s1061	214,146,16,46		MochiyPopOne-Regular.ttf	10	31	-	-	31	c	1	90	-	0
+1099	s1105	95,39,12,12	Mo	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
+1099	s1105	95,63,12,14	Tu	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
+1100	s1106	95,39,12,12	Mo	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
+1100	s1106	95,63,12,14	Tu	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
+1101	s1107	95,39,12,12	Mo	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
+1101	s1107	95,63,12,14	Tu	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0

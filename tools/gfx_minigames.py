@@ -13,5 +13,28 @@ for _n, _p in {976: "game0", 978: "game0", 980: "game1", 984: "game1", 986: "gam
                1011: "game4", 1013: "game4", 1015: "game5", 1019: "game5", 1021: "game5"}.items():
     gfx.PALETTES[_n] = f"Bg/{_p}.NCLR"
 
+# Plate repairs applied to the exported art before any row draws (PNG coordinates): (ncgr, part) -> list of
+# (x, y, w, h, src_y): every row of the rect takes the pixels of row src_y (the plate profile beside a label that
+# overhangs it), so the lettering is drawn on an intact plate.  Rows using fill "ink:" bypass this (gfx_plate).
+REPAIRS = {
+    (1022, "s1024"): [(95, 12, 27, 84, 100)],
+}
+_render = gfx.render
+
+
+def _render_repaired(rom, ncgr, part):
+    img, idx, extra = _render(rom, ncgr, part)
+    for x, y, w, h, src in REPAIRS.get((ncgr, part), ()):
+        for yy in range(y, y + h):
+            idx[yy, x:x + w] = idx[src, x:x + w]
+        pal = img.getpalette()
+        img = gfx.Image.fromarray((idx % 256).astype("uint8"), "P")
+        img.putpalette(pal)
+    return img, idx, extra
+
+
+gfx.render = _render_repaired
+gfx_plate._orig_render = _render_repaired  # gfx_plate restores its own copy after every ink: row
+
 if __name__ == "__main__":
     sys.exit(gfx.main(sys.argv[1:]))

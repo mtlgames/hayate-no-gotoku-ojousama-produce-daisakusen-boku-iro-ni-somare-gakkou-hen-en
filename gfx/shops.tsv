@@ -53,3 +53,78 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1286	c51	5,12,14,48	Episode 7	MochiyPopOne-Regular.ttf	11	231	-	-	225	c	0.62	90	-	0
 1286	c52	5,12,14,48	Episode 8	MochiyPopOne-Regular.ttf	11	231	-	-	225	c	0.62	90	-	0
 1286	c53	5,12,14,48	Finale	MochiyPopOne-Regular.ttf	11	231	-	-	225	c	0.62	90	-	0
+1275	s1276	186,11,12,60	Tsundere	MochiyPopOne-Regular.ttf	10	146	-	-	152	l	1	90	-	0
+1275	s1276	170,11,12,60	Lively	MochiyPopOne-Regular.ttf	10	145	-	-	151	l	1	90	-	0
+1275	s1276	154,11,12,60	Lovely	MochiyPopOne-Regular.ttf	10	159	-	-	150	l	1	90	-	0
+1275	s1276	138,11,12,60	Cool	MochiyPopOne-Regular.ttf	10	175	-	-	166	l	1	90	-	0
+1275	s1276	122,11,12,60	Moe	MochiyPopOne-Regular.ttf	10	162	-	-	168	l	1	90	-	0
+1275	s1276	106,11,12,60	Mystic	MochiyPopOne-Regular.ttf	10	161	-	-	167	l	1	90	-	0
+1275	s1276	43,9,16,44	Details	MochiyPopOne-Regular.ttf	10	31	-	-	22	c	0.9	90	-	0
+1277	s1278	219,96,16,96		MochiyPopOne-Regular.ttf	10	46	-	-	46	c	1	90	-	0
+1277	s1279	219,96,16,96		MochiyPopOne-Regular.ttf	10	46	-	-	46	c	1	90	-	0
+1277	s1279	111,8,16,44	Details	MochiyPopOne-Regular.ttf	10	31	-	-	22	c	0.9	90	-	0
+1277	s1279	150,4,19,182	Rent this video?	MochiyPopOne-Regular.ttf	13	79	78	-	72	c	1	90	-	0
+1317	s1318	219,92,16,100		MochiyPopOne-Regular.ttf	10	79	-	-	79	c	1	90	-	0
+1319	s1321	219,92,16,100		MochiyPopOne-Regular.ttf	10	79	-	-	79	c	1	90	-	0
+1319	s1322	219,92,16,100		MochiyPopOne-Regular.ttf	10	79	-	-	79	c	1	90	-	0
+1317	s1318	63,8,16,44	Details	MochiyPopOne-Regular.ttf	10	46	-	-	37	c	0.9	90	-	0
+1319	s1321	63,8,16,44	Details	MochiyPopOne-Regular.ttf	10	46	-	-	37	c	0.9	90	-	0
+1319	s1322	167,132,13,42	Owned	MochiyPopOne-Regular.ttf	10	49	-	-	59	c	1	90	-	0
+1319	s1322	92,51,11,17		MochiyPopOne-Regular.ttf	10	46	-	-	53	c	1	90	-	0
+1281	c0	0,10,32,92	The Ojousama\nAce	MochiyPopOne-Regular.ttf	12	18	143	28	0	c	0.85	90	-	0
+1282	c0	0,16,32,78	Afternoon\nOjousama	MochiyPopOne-Regular.ttf	12	12	143	34	0	c	0.85	90	-	0
+1284	c0	0,2,32,106	Ojousama?\nMaid Corps	MochiyPopOne-Regular.ttf	12	18	143	31	0	c	0.9	90	-	0
+1285	c0	0,0,32,114	The Strangest\nLegend	MochiyPopOne-Regular.ttf	12	43	143	64	0	c	0.9	90	-	0
+1280	c0	0,0,32,114	Ojousama Rangers\nTsunBuster	MochiyPopOne-Regular.ttf	12	44	143	39	0	c	0.75	90	-	0
+1275	s1276	72,8,16,64	Appeal Skill	MochiyPopOne-Regular.ttf	10	94	-	-	88	c	0.82	90	-	0
+1319	s1322	128,32,16,128	How many to buy?	MochiyPopOne-Regular.ttf	12	85	95	-	88	c	0.88	90	-	0
+1275	s1276	200,8,16,40	Stats	MochiyPopOne-Regular.ttf	10	127	-	-	117	c	0.9	90	-	0
+1317	s1320	219,92,16,100		MochiyPopOne-Regular.ttf	10	79	-	-	79	c	1	90	-	0
+1317	s1320	113,12,12,39	Details	MochiyPopOne-Regular.ttf	10	63	-	-	53	c	0.8	90	-	0
+1317	s1320	152,24,23,144	Buy this item?	MochiyPopOne-Regular.ttf	13	85	95	-	88	c	1	90	-	0
+1293	c23	8,7,20,34	Back	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
+1293	c24	6,7,20,34	Back	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
+1293	c25	8,7,20,34	Back	MochiyPopOne-Regular.ttf	11	24	17	28	0	c	1	90	-	0
+1293	c26	8,7,19,34	Rent	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
+1293	c27	6,7,19,34	Rent	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
+1293	c28	8,7,19,34	Rent	MochiyPopOne-Regular.ttf	11	24	17	28	0	c	1	90	-	0
+1293	c29	7,7,19,34	No	MochiyPopOne-Regular.ttf	12	8	1	12	0	c	1.55	90	-	0
+1293	c30	5,7,19,34	No	MochiyPopOne-Regular.ttf	12	8	1	12	0	c	1.55	90	-	0
+1293	c31	7,7,19,34	No	MochiyPopOne-Regular.ttf	12	24	17	28	0	c	1.55	90	-	0
+1293	c32	8,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
+1293	c33	6,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
+1293	c34	8,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	24	17	28	0	c	1	90	-	0
+1323	c23	8,7,20,34	Back	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
+1323	c24	6,7,20,34	Back	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
+1323	c25	8,7,20,34	Back	MochiyPopOne-Regular.ttf	11	24	17	28	0	c	1	90	-	0
+1323	c26	8,7,19,34	Buy	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
+1323	c27	6,7,20,34	Buy	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
+1323	c28	8,7,19,34	Buy	MochiyPopOne-Regular.ttf	11	24	17	28	0	c	1	90	-	0
+1323	c29	7,7,19,34	No	MochiyPopOne-Regular.ttf	12	8	1	12	0	c	1.55	90	-	0
+1323	c30	5,7,19,34	No	MochiyPopOne-Regular.ttf	12	8	1	12	0	c	1.55	90	-	0
+1323	c31	7,7,19,34	No	MochiyPopOne-Regular.ttf	12	24	17	28	0	c	1.55	90	-	0
+1323	c32	8,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
+1323	c33	6,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
+1323	c34	8,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	24	17	28	0	c	1	90	-	0
+1323	c35	8,6,20,36	OK	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1.35	90	-	0
+1323	c36	6,6,20,36	OK	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1.35	90	-	0
+1323	c37	8,6,20,36	OK	MochiyPopOne-Regular.ttf	11	24	17	28	0	c	1.35	90	-	0
+1293	c58	0,0,16,48	Tsundere	MochiyPopOne-Regular.ttf	9	33	38	47	0	c	0.75	90	-	0
+1293	c59	0,0,16,24	Lively	MochiyPopOne-Regular.ttf	8	33	45	-	0	c	0.6	90	-	0
+1293	c60	0,0,16,32	Lovely	MochiyPopOne-Regular.ttf	8	49	56	-	0	c	0.7	90	-	0
+1293	c61	0,0,16,40	Cool	MochiyPopOne-Regular.ttf	9	49	62	63	0	c	1	90	-	0
+1293	c62	0,0,16,24	Moe	MochiyPopOne-Regular.ttf	9	65	71	-	0	c	0.85	90	-	0
+1293	c63	0,0,16,40	Mystic	MochiyPopOne-Regular.ttf	9	65	77	79	0	c	0.92	90	-	0
+1293	c64	9,8,6,35		MochiyPopOne-Regular.ttf	8	95	-	-	81	c	1	90	-	0
+1323	c59	0,0,16,40	Other	MochiyPopOne-Regular.ttf	9	79	69	65	0	c	1	90	-	0
+1323	c60	0,0,16,48	Items	MochiyPopOne-Regular.ttf	9	63	55	52	0	c	1	90	-	0
+1323	c57	4,3,1,1		Silkscreen-Regular.ttf	8	63	-	-	55	c	1	90	-	0
+1323	c58	4,3,1,1		Silkscreen-Regular.ttf	8	63	-	-	50	c	1	90	-	0
+1323	c49	10,10,1,1		Silkscreen-Regular.ttf	8	49	-	-	60	c	0.8	90	-	0
+1323	c50	10,10,1,1		Silkscreen-Regular.ttf	8	63	-	-	60	c	0.8	90	-	0
+1323	c51	10,10,1,1		Silkscreen-Regular.ttf	8	57	-	-	56	c	0.8	90	-	0
+1323	c52	10,10,1,1		Silkscreen-Regular.ttf	8	61	-	-	56	c	0.8	90	-	0
+1323	c53	10,10,1,1		Silkscreen-Regular.ttf	8	70	-	-	75	c	0.8	90	-	0
+1323	c54	10,10,1,1		Silkscreen-Regular.ttf	8	78	-	-	75	c	0.8	90	-	0
+1323	c55	10,10,1,1		Silkscreen-Regular.ttf	8	49	-	-	60	c	0.62	90	-	0
+1323	c56	10,10,1,1		Silkscreen-Regular.ttf	8	63	-	-	60	c	0.62	90	-	0

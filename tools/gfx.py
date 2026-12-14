@@ -192,7 +192,9 @@ def text_mask(r):
     f = font(r["font"], r["size"])
     lines = r["text"].replace("\\n", "\n").split("\n")
     lh = max(f.getbbox("Ag")[3], 1) + int(r.get("leading") or 0)
-    width = int(max(f.getlength(line) for line in lines)) + 8
+    # Pad by an even amount well past any glyph overhang (the old +8 clipped the last glyph of long lines);
+    # the mask is cropped to its ink below, and an even pad keeps the sub-pixel x of every line unchanged.
+    width = int(max(f.getlength(line) for line in lines)) + 8 + 2 * int(float(r["size"]))
     mask = Image.new("L", (width, lh * len(lines) + 8), 0)
     d = ImageDraw.Draw(mask)
     d.fontmode = "1"

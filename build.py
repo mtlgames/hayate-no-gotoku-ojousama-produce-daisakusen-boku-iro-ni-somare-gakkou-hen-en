@@ -29,6 +29,7 @@ def build(orig_bytes, mode="english"):
     elif mode == "english":
         from english import apply
         apply(rom)
+        import gfx_vtr  # noqa: F401  (wraps gfx.apply: installs the repacked vtr NCERs, gfx/out/vtr/*.ncer)
         import gfx
         gfx.apply(rom)  # redrawn graphics text under gfx/out/
         import gfx_tex

@@ -5,7 +5,7 @@
 1. `batches.py check`: every shipped English line passes (widths, codes, glossary).
 2. Story pass: `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts` (every chapter ok/fixed, current).
 3. Graphics: every survey row in docs/re/graphics.md (`| BG|OBJ | ids | ... |`) has one of its file ids in a
-   gfx/*.tsv (ncgr column, or an `sNNNN` screen part), or a line in gfx/kept.tsv: `ids<TAB>reason`, with the ids
+   gfx/*.tsv (ncgr column, or an `sNNNN` screen part) or a drawn gfx/out/<group>/NNNN_*.npy, or a line in gfx/kept.tsv: `ids<TAB>reason`, with the ids
    exactly as the survey row writes them.
 """
 import csv
@@ -43,6 +43,11 @@ def graphics():
                 m = re.match(r"s(\d+)$", r.get("part") or "")
                 if m:
                     drawn.add(int(m.group(1)))
+    # Images a group generator draws from code (tools/gfx_vtr.py TITLES) have no tsv row: count the drawn files too.
+    for npy in (ROOT / "gfx/out").glob("*/*.npy"):
+        head = npy.stem.split("_", 1)[0]
+        if head.isdigit():
+            drawn.add(int(head))
     kept = {}
     k = ROOT / "gfx/kept.tsv"
     if k.exists():

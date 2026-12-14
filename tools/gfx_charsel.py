@@ -1,0 +1,50 @@
+"""Character-select graphics: tools/gfx_save.py (badge tails: fill "ink:0:band<idx>:<xr>") plus
+
+  fill "ink:0:edge"  OBJ 560 c11: repaint the wave edge of the profile plate under the heading in the rect.
+                     The Japanese heading hid the edge, so it is rebuilt as a smooth arc through the points
+                     read from the visible stretches (above and below the heading): white 111 on the left,
+                     a 5 px stripe (108 97 104 104 102), transparent beyond.
+
+OBJ 578 (config / restore defaults) uses palette PALETTES[578] set below.
+
+    python -X utf8 tools/gfx_charsel.py draw|check charsel
+"""
+import sys
+from pathlib import Path
+
+import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gfx  # noqa: E402
+import gfx_plate  # noqa: E402
+import gfx_save  # noqa: E402,F401  (band fill)
+
+EDGE_PTS = [(0, 28), (6, 31), (12, 34), (20, 36), (45, 36), (65, 35), (78, 35), (84, 33), (90, 30), (96, 29)]
+STRIPE = [108, 97, 104, 104, 102]
+
+_erase = gfx_plate.erase
+
+
+def erase(a, rect, spec):
+    if not spec.endswith(":edge"):
+        return _erase(a, rect, spec)
+    x, y, w, h = map(int, rect.split(","))
+    a = a.copy()
+    ys = [p[0] for p in EDGE_PTS]
+    xs = [p[1] for p in EDGE_PTS]
+    for yy in range(y, y + h):
+        xe = int(round(np.interp(yy, ys, xs)))
+        for xx in range(x, x + w):
+            if xx <= xe - 5:
+                a[yy, xx] = 111
+            elif xx <= xe:
+                a[yy, xx] = STRIPE[xx - (xe - 4)]
+            else:
+                a[yy, xx] = 0
+    return a
+
+
+gfx_plate.erase = erase
+
+if __name__ == "__main__":
+    sys.exit(gfx.main(sys.argv[1:]))

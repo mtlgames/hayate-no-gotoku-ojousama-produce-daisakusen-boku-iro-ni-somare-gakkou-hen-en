@@ -1,0 +1,7 @@
+# Survey rows (docs/re/graphics.md) kept as they are, whole row: ids exactly as the survey writes them<TAB>reason.
+# Merged from the graphics agents' work/gfx/kept_<group>.tsv (2026-12-14). Phase 8 cold-boot shots re-check these.
+433,435,438,463,465,468,488,1439,1441,1444,1471,1491,1494,1496,1499,1501,1519,1529,1539,1544,1546	cg_env: event CG art with no legible Japanese at native size (book spines, blurred magazine cover, tiny vending labels; NOTE BOOKS already English)
+371,386,400,411,549,555,683,687,689,695,749,751,759,761,764,766,768,777,779,781	crests_env: no Japanese lettering (crowns, ribbons, stage art, church interiors, unreadable watermark rim; STADIUM already English)
+871	setup: tilted ゴゴゴ rumble SFX tiled as a pale overlay, no wording (eff_bg_014 has no NCLR stem match)
+56,62,78,81,116,164	tex: costume emblems and patterns with no readable wording
+1955,1958,1960,1969,1971	tex: in-world effect props (pseudo-script slip, glyphless magic circle, decorative talisman seal, numeral ring, 酒 flask seal)
