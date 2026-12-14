@@ -7,7 +7,9 @@ After cloning: `git config core.hooksPath tools/hooks`.
 - Build:    `python -X utf8 build.py`        -> build/hayate_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='adv_00_02'" --frames 900 --sheet` (use name and frames from `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- States:   `python -X utf8 tools/debug_check.py` (runs `scene_states.py regen` and the viewer; see `docs/re/debug.md`)
+- Viewer:   `python -X utf8 tools/view_strings.py 2487:012E arm:101108 2487:0142` (IDs from `--list`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
