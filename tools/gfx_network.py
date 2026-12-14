@@ -19,6 +19,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gfx  # noqa: E402
+import gfx_plate  # noqa: E402  (fill "ink:a,b,c[:dN]" erases lettering and inpaints; palette-row remap of BG art)
 
 PALETTES = {
     227: "Bg/adv_tut_s.NCLR", 229: "Bg/adv_tut_s.NCLR", 231: "Bg/adv_tut_s.NCLR", 233: "Bg/adv_tut_s.NCLR",
@@ -78,7 +79,9 @@ def draw_rows(rom, ncgr, part, rows):
             # 'under' and 'cN:row' as in gfx.py: delegate by drawing a text-less row.
             _, a = _orig(rom, ncgr, part, [dict(r, text="", fill="-", rect="0,0,1,1")])
         x, y, w, h = map(int, r["rect"].split(","))
-        if r["fill"] in ("ey", "ex", "ep"):
+        if str(r["fill"]).startswith("ink:"):
+            a = gfx_plate.erase(a, r["rect"], r["fill"])
+        elif r["fill"] in ("ey", "ex", "ep"):
             _fill(a, x, y, w, h, r["fill"])
         elif r["fill"] == "auto":
             border = np.concatenate([a[y, x:x+w], a[y+h-1, x:x+w], a[y:y+h, x], a[y:y+h, x+w-1]])
@@ -104,6 +107,8 @@ def draw_rows(rom, ncgr, part, rows):
                         sub[mm] = o
         sub = a[oy:oy + gh, ox:ox + gw]
         sub[m[:sub.shape[0], :sub.shape[1]]] = int(r["ink"])
+    if not part.startswith("c"):
+        a = gfx_plate.remap_rows(rom, ncgr, part, a)
     out = Image.fromarray((a % 256).astype(np.uint8), "P")
     out.putpalette(img.getpalette())
     return out, a
