@@ -48,7 +48,7 @@
 {"id": "2632:0AB3", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2632:0AD1", "box": "dialogue", "jp": "……あ、すいません……。", "en": "......Ah, sorry...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2632:0AFD", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2632:0B1B", "box": "dialogue", "jp": "思わず、@n素の自分が出てしまいました…。", "en": "I slipped back into my old habits without thinking...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2632:0B1B", "box": "dialogue", "jp": "思わず、@n素の自分が出てしまいました…。", "en": "I let my true self show without thinking...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2632:0B63", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2632:0B81", "box": "dialogue", "jp": "こんなのじゃ、ダメですね……。", "en": "That won't do at all...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2632:0C59", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

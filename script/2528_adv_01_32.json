@@ -216,5 +216,5 @@
 {"id": "2528:2700", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2528:270E", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2528:272C", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2528:2742", "box": "dialogue", "jp": "私が、ピチピチだという事を。", "en": "That I'm still in the bloom of youth.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"}
+{"id": "2528:2742", "box": "dialogue", "jp": "私が、ピチピチだという事を。", "en": "That I'm young and fresh.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"}
 ]

@@ -25,7 +25,7 @@
 {"id": "2581:0553", "box": "dialogue", "jp": "ちなみに、@nメインヒロインなのだ～♪", "en": "And by the way, I'm the main heroine~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2581:0597", "box": "choice", "jp": "意味不明スね…", "en": "That makes no sense...", "max": 24},
 {"id": "2581:05AF", "box": "choice", "jp": "見たかったなー", "en": "Wish I'd seen it", "max": 24},
-{"id": "2581:05C7", "box": "choice", "jp": "呼んでくださいよ！！", "en": "Should've invited me!!", "max": 24},
+{"id": "2581:05C7", "box": "choice", "jp": "呼んでくださいよ！！", "en": "You should've called me!", "max": 24},
 {"id": "2581:0651", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2581:066B", "box": "dialogue", "jp": "えぇ～、@nそーかな～？", "en": "Ehh~, you think so~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2581:068D", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

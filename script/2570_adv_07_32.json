@@ -6,7 +6,7 @@
 {"id": "2570:0252", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2570:0264", "box": "dialogue", "jp": "えへへ～っ、@n最近いいことばっかり@n続くのよね。", "en": "Ehehe~ Lately it's been nothing but good things.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2570:02B2", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2570:02C4", "box": "dialogue", "jp": "予告のじゃんけんには連勝するし野生のハムスターに@n出会っちゃうし！", "en": "`I keep winning at rock-paper-scissors during the next-episode preview, and I even ran into a wild hamster!`", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2570:02C4", "box": "dialogue", "jp": "予告のじゃんけんには連勝するし野生のハムスターに@n出会っちゃうし！", "en": "I keep winning the preview's rock-paper-scissors game! I even saw a wild hamster!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2570:031E", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2570:0330", "box": "dialogue", "jp": "ラッキーすぎて@n怖いくらいよ。", "en": "I'm so lucky it's almost scary.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2570:0362", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

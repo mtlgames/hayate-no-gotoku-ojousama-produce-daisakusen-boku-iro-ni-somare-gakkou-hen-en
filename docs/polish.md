@@ -1357,3 +1357,107 @@ Minor review notes; tick each when fixed or waived.
 - [x] 2658:21FBC - Izumi reacts to a middling result - So halfway is unnatural even for her airy delivery - Whoa, sooo so-so~. (superseded by a review fix)
 - [x] 2658:225C6 - Izumi finds the result underwhelming - Kinda halfway repeats the awkward literalism - Kinda blah, huh~? (applied)
 - [x] 2658:2C333 - Hermione hopes his success reflects well on the butler - Save your face reads like a physical rescue - How's that! Did I make you look good, too? (superseded by a review fix)
+- [ ] 2634:0180 - Hayate introduces himself as the indebted former protagonist - The lengthy relative clause buries the joke that sets up 2634:02AC and exceeds the dialogue box. - I'm Hayate the Combat Butler's former protagonist! I became a butler, debt and all.
+- [ ] 2678:0302 - Thorough preparation is essential to winning - Switching to keeping yourself in top form muddles whose condition the preceding explanations concern. - To win contests, make sure your young lady stays in top form!
+- [ ] 2683:1FB4 - Only one Unique Appeal is available initially - The wording sounds like a repetition of the once-per-contest restriction at 2683:1F2F. - You start out with just one Unique Appeal!
+- [ ] 2683:2798 - Hayate sleeps in and discovers it's evening - The explanatory ending slows the sudden realization that delivers the punchline. - It's nice to sleep in once in a while, isn't it? ...Wait, it's evening already?!
+- [ ] 2490:07B9 - Nagi admits she's glad she entered - The double hedge weakens the conclusion of her unusually sincere reflection - I'm glad I entered the contest after all.
+- [ ] 2491:09AC - Sakuya exaggerates her surprise with a triple spin - The long, formal setup slows her comic delivery - You, entering a contest like this? I could do a triple axel and still not believe it!
+- [ ] 2491:161E - Hayate frantically insists everything is wrong - The switch to a rhetorical question loses his flustered repetition and runs long - Y-you've got it all wrong! What have you got wrong? Well... everything!
+- [ ] 2494:0781 - Maria gently observes how much Nagi hates losing - Such a sore loser sounds unusually cutting and misses the recurring wording of Nagi's denial - ...You really do hate losing, don't you?
+- [ ] 2494:0D28 - Sakuya promises a different result next time - Her comeback sounds identical to Hinagiku's and Isumi's - Just you wait, Nagi. Next time's mine!
+- [ ] 2496:1CB3 - Yukiji boasts that she's literally hungry - The extended punchline exceeds three rows - Hungry for victory? I'm just hungry! Can't even afford bean sprouts! Beat THAT!
+- [ ] 2499:0377 - The rival seduces Senpai with her grown-up charm - The wordy introduction weakens Nagi's breathless manga pitch and exceeds the dialogue limit - She uses her grown-up charm to lure Sanzunokawa-senpai! What now, Senpai?!
+- [ ] 2500:0C9D - Nagi repeats the Tree's promise - The quoted wording differs from the Tree's actual line at 2500:0A91 - In due time?! What's the point if I can't look grown-up NOW?!
+- [ ] 2500:0FEB - Nagi recalls the appeal of the grown-up rival - The clinical phrasing weakens the emotional callback to her manga pitch - Because you... like women with that grown-up charm... don't you...?
+- [ ] 2502:06A9 - Nagi begins her apparent confession - Keep on being makes the eventual butler reveal too predictable - Will you stay with me...
+- [ ] 2502:06EB - Nagi finally asks him to remain her butler - The redundant from now on softens the reveal - ...as my butler?
+- [ ] 2503:07EF - Nagi objects to her cooking being literally deadly - Special move loses the wordplay behind the lethal cooking gag - Idiot! I didn't mean a LITERAL killer move!
+- [ ] 2505:0BD8 - Nagi rejects the hot-blooded sports hero persona - The lengthy explanation slows the setup for the player's correction and exceeds the dialogue limit - Me? Say that?! I'm no hot-blooded sports anime hero!
+- [ ] 2511:0753 - Entering ten times is a miracle for Nagi - Lowercase opening breaks the punchline after Sakuya's rhetorical question - That's a miracle in itself... knowing her.
+- [ ] 2513:0852 - Sakuya boasts of needle-threading precision in her comedy - The cumbersome straight-man jab wording slows the comeback - You bet! My comebacks are so precise I could thread a needle with one!
+- [ ] 2515:04DC - Nagi sulks in silence - Twelve dots exceed the style reference's deliberate pause - ......
+- [ ] 2517:140F - Maria teases Wataru for being such a boy - The literal wording sounds like confirmation of his gender rather than affectionate teasing - Hehe... You're such a boy. I can't wait to see how far you'll go.
+- [ ] 2517:1B0A - Maria credits her victory to being free of greed - Stray backticks surround the dialogue - It seems being free of greed has its rewards.
+- [ ] 2517:1B82 - Maria catches herself telling Yukiji to give up instead of reforming - Repeating gave up softens the verbal slip - Katsura-sensei, perhaps it's time to give up... I mean, turn over a new leaf.
+- [ ] 2517:27E3 - Maria quietly acknowledges their shared effort - Stray backticks and redundant phrasing distract from the tender pause - We've worked so hard to get here, haven't we? Both of us...
+- [ ] 2517:2FC3 - Maria decides being watched matters more than winning - Opening with No risks sounding like an answer to her preceding question about whether she won - Actually... Just knowing you were there watching me is enough.
+- [ ] 2519:042B - Maria teases him about expecting chocolate so easily - The expanded sweetness pun runs past the dialogue limit and slows the setup for her surprise. - You thought you'd get my chocolate that easily? My, am I really that sweet?
+- [ ] 2520:067D - The butler emphatically prefers her usual maid uniform - Dropping the emphatic second affirmation weakens Maria's immediate joke about his excessive enthusiasm. - The usual uniform! Yes!!
+- [ ] 2521:0F51 - Maria thanks him and hesitantly admits she's glad they met - The smooth delivery loses her little stumble back into polite speech at the emotional climax. - Thank you... I'm so glad I met you, I really am.
+- [ ] 2527:1BDA - Maria denies being concerned about her weaknesses - The casual tsundere phrasing sounds more like Hinagiku than Maria's courteous defensiveness. - Oh, but please don't think I'm particularly worried about it, all right?
+- [ ] 2528:12B5 - Flustered Maria insists he listen carefully from now on - The repeated so and exaggerated verrry make her sound unusually childish. - S-so from now on, please listen very carefully to what I say, all right?
+- [ ] 2529:02B0 - Surprised to be called childish over hot cocoa - The stiff phrasing weakens Hinagiku's indignant comeback - ...Huh? You think my tastes are childish just because I like hot cocoa?!
+- [ ] 2536:1C7E - Hayate fears being stuck in this form forever - Outfit makes the curse sound like a wardrobe problem - ...At this rate, I'll be stuck like this forever... Ugh...
+- [ ] 2537:0932 - Sakuya reacts in disbelief to losing - What'd you say implies someone spoke before her reaction - Wh... WHAT?!
+- [ ] 2537:1E59 - Hinagiku considers victory expected of the Student Council President - The long explanation blunts her proud dismissal and exceeds the box limit - Of course I'm happy! But as Hakuo Academy's Student Council President, I should win!
+- [ ] 2538:0A44 - Maria compliments Hinagiku's dashing performance - Wonderful loses the echo of Maria's earlier manly teasing and the other girls calling Hinagiku cool - Oh, hardly. You were quite dashing yourself, Hinagiku-san.
+- [ ] 2538:3495 - The butler protests that Hinagiku should pinch her own cheek - The awkward repetition slows the punchline - Huh? I should've pinched my OWN cheek?
+- [ ] 2541:08F8 - Hinagiku trails off despite having the best birthday - Explicitly calling herself sentimental overexplains the wistful pause - ...What am I talking about? ...Yeah. And on the best birthday I've ever had, too...
+- [ ] 2545:0B17 - The more you protest, the more you like it - Stray closing quotation mark interrupts the teasing exchange - The more you protest, the more you like it?
+- [ ] 2547:0D7E - That's Hakuo for you - Stray backticks around dialogue - Well, that's Hakuo Academy for you.
+- [ ] 2547:1174 - The whole academy is visible at once - Stray backticks around dialogue - You can see all of Hakuo Academy at a glance.
+- [ ] 2547:146D - Cute animals leave her completely defenseless - The literal phrasing makes her delighted surrender sound awkward - I'm helpless around them! I'm practically putty in their paws!
+- [ ] 2548:07BB - President's Command affects bystanders - Stray backticks around dialogue - I've noticed my "President's Command" sweeps up everyone around me, too.
+- [ ] 2549:02EC - Hinagiku acknowledges the butler's clever flirting - My, aren't you the smooth talker sounds more like Maria's teasing register - Oh, you're pretty smooth, aren't you?
+- [ ] 2549:1184 - She offers personal, hands-on instruction - Stray backticks distract from the double entendre - I'll give you some very thorough, hands-on instruction...
+- [ ] 2550:06F5 - Commercial-style website gag - Stray backticks and an overlong setup blunt the correction - W-well, let's not stand here. For more, visit my website... I mean, my house!
+- [ ] 2553:0699 - Twelve-thousand-year anime reference - Stray backticks interrupt Nagi's taunt - A mere Hamster, beat an ojousama? You're ten thousand and two thousand years too early!
+- [ ] 2553:07DB - Recognition depends on Ayumu herself - Stray backticks and stiff phrasing weaken her sudden sincerity - Getting credit for my hard work is up to me. The other girls have nothing to do with it.
+- [ ] 2553:08CB - Ayumu thinks Maria's level is an attainable minimum - Stray backticks and awkward phrasing obscure the setup for Nagi's disbelief - Yeah... Maybe even I could at least reach Maria-san's level...
+- [ ] 2553:094B - Nagi incredulously repeats Ayumu's qualification - Stray backticks and emphasis on the verb weaken the echo of her absurdly modest goal - At least... Maria's level?
+- [ ] 2554:06D0 - Ayumu spots Maria's murderous aura - Stray backticks and the explicit explanation give away the reference before the punchline - (That aura I just saw behind her... Was that the Satsui no Hado?!)
+- [ ] 2555:048C - Nagi mocks the commoner among socialites - Stray backticks surround the entire taunt - Still here, commoner? Aren't you embarrassed to be surrounded by high society?
+- [ ] 2560:01CF - Ayumu requests tea in her fake-posh register - Her signature verbal flourish runs onto a fourth row - I'm rather parched. You there, would you brew me some tea, I do declare?
+- [ ] 2561:03DF - Ayumu hastily denies that being a couple means dating - The final reassurance exceeds the box - A-and by couple, I just mean a boy and a girl. They don't have to be dating...
+- [ ] 2561:0ED9 - Ayumu awkwardly introduces her Valentine's gift - The formal school terminology sounds unlike her and exceeds the box - S-so, um, as a thank-you, sort of... We had home ec today at school, and...
+- [ ] 2563:053D - Ayumu accidentally risks spending her wish on a request to wait - Repeating the exact phrase she retracts in 2563:05AB would sharpen the joke - W-w-w-wait a sec! I just wish you'd wait a sec!
+- [ ] 2565:0437 - Ayumu tells herself to calm down before confessing - The awkward self-address misses an opportunity to echo 2562:088A - (N-no, I can't get this nervous. Calm down, Ayumu!)
+- [ ] 2567:09C5 - Ayumu imagines her opponent laughing at her move - The self-deprecating punchline overruns the box - I bet if I yell that out, my opponent's just gonna laugh at me...
+- [ ] 2569:06DC - Ayumu proposes exploiting her cuteness - The unnecessarily formal phrasing exceeds the box - I bet a move that makes the most of my cuteness would work best, right?
+- [ ] 2570:09B7 - The butler proposes modifying her beloved bike - Tune up suggests routine maintenance, which Ayumu already practices herself, making her later refusal less clear - ...Huh? You wanna soup up my mountain bike?
+- [ ] 2577:0940 - Sakuya questions whether Izumi was already serious - The dialect spelling drifts from Sakuya's established comic patter - Weren't you plenty serious already?
+- [ ] 2578:190D - Izumi wonders how old Yukiji will be in ten years - Switching to her present age weakens the ten-year setup and Yukiji's hurried escape - ...And how old will you be, Katsura-chan...?
+- [ ] 2580:2205 - The butler offers to carry Izumi like a princess - The vague phrasing obscures who makes the offer and weakens the callback to 2578:2721 - ...If I'm that tired, you'll carry me like a princess...?
+- [ ] 2581:0C70 - The actor playing Sergeant Donut burned everything - Whoever suggests Izumi doesn't know the identity she just deliberately withheld. - The person who played Sergeant Donut burned all the evidence♪
+- [ ] 2583:0990 - Even a temporary butler is a butler - Filling in loses the callback to the player's temporary appointment. - Even a temporary butler's a butler, so when your ojousama says something...
+- [ ] 2590:09CB - Speaking as Class Rep Red - The generic you're clashes with my friends in the following line. - After all, as "Class Rep Red,"
+- [ ] 2590:15CA - She can't recall getting angry - Ever makes her earlier recollection of the discarded submarine sound contradictory. - Hmm, I can't remember the last time I got really mad,
+- [ ] 2593:0459 - Hermione blames Yukiji for bringing everyone into space - Stranded prematurely establishes the predicament he raises as a possibility at 2593:0901 - They're saying you're the one who got us way out here in space, Katsura-sensei!!
+- [ ] 2598:0852 - Hinagiku challenges Yukiji's prediction of getting rich - The vague reference to a different future dulls her competitive comeback - I see... That's not how I see this ending, Sis!
+- [ ] 2599:1956 - Yukiji proposes turning Izumi into a bronze statue - Make you a bronze statue can mean a gift, weakening Izumi's immediate fear of dying - Eh~? Well then~... I'll turn you into a bronze statue and stick you on Mars.
+- [ ] 2600:1815 - Ayumu suspects Yukiji's encouragement is malicious - Sense a lot of malice sounds unusually formal for her conversational voice - Th-thank you. Though I get the feeling you're being really mean...
+- [ ] 2601:0725 - Maria graciously acknowledges Yukiji's superior performance - Heh sounds dismissive during a sincere concession - Hehe. But you were even better, Sensei. ...I leave the rest to you.
+- [ ] 2603:0507 - Valentine's chocolate - The choice drops the possessive used in Yukiji's reply at 2603:094D - Valentine's chocolate...
+- [ ] 2605:0805 - The Tree switches to Kansai merchant patter - The generic rural drawl weakens Yukiji's fake Osaka merchant jab at 2605:09D3 - No deal! You wanna make money, you gotta earn it, y'know?
+- [ ] 2608:055E - Ordering her pet to sit - The impersonal phrasing softens Yukiji's dismissive treatment of her butler - Be a good little pet and sit. Stay.
+- [ ] 2609:0643 - Revealing the secret of her appeal - Missing closing quotation mark on the move introduced at 2608:05CF - Time I told you the secret of "Booze, Cash, Gambling: My Life!!"
+- [ ] 2611:03D8 - Shouting the final Hoi - The spelling changes from the game's name and championship title - HOOOOOIII!!
+- [ ] 2612:11CA - Trying to be considerate but failing to anticipate needs - The near-synonyms obscure the contrast in her affectionate list of shortcomings - You try so hard to be helpful, but you still miss every hint~!
+- [ ] 2612:1A7D - Rejecting labels like moe and sex appeal - Erotic sounds clinical beside her earlier boasts about being sexy and weakens the callback - "Moe~," "sexy~"... I'm not the kind of woman
+- [ ] 2614:09AB - Isumi quotes Sakuya on seizing destiny - Missing closing quotation mark leaves the quotation open - As Sakuya put it... "You have to seize your destiny with your own two hands!"
+- [ ] 2614:0A33 - Creating a little universe is essential to victory - Wordy setup exceeds three rows and slows the Cosmo joke - Also, I hear it's vital to create a little universe if you wish to win.
+- [ ] 2615:0214 - Halfway to recovering his original form - The line exceeds three rows, weakening the excited buildup before his sudden doubt - Anyway, just half to go and I'll finally be back to my original form...!
+- [ ] 2615:0655 - Hayate longs to study as a butler again - The dangling too implies someone else just expressed the same wish - Ahh, I wish I could study to be a butler instead of an ojousama...
+- [ ] 2615:06A7 - Yukiji dramatically warns Hayate about the church - The bureaucratic facilities sounds unusually stiff for her ominous entrance - You'd better think twice if you think this is just some ordinary church!
+- [ ] 2620:1A69 - Hayate's already terrible luck keeps getting worse - Tournament breaks the established contest terminology and the line exceeds three rows - Ever since I entered this contest, my luck's been getting worse by the minute...
+- [ ] 2620:2144 - Yukiji pounces on Hayate's accidental even - The literal second sentence slows her indignant comeback and pushes it onto a fourth row - Wh...! What do you mean "even"?! So that's what you really think of me?!
+- [ ] 2621:344D - Hayate's forced laughter collapses into a sigh - The unmarked sigh reads as spoken dialogue and weakens the comic deflation - ......\*Sigh\*
+- [ ] 2622:0B04 - Maria offers Hayate a maid position as consolation - The maid punchline falls onto a fourth row with ordinary word wrapping - Even if you can't change back, I'll find you a lovely post as a maid,
+- [ ] 2622:170D - Hayate resigns himself to coexisting with the curse - Reusing Isumi's wording from 2620:1363 would sharpen the callback before her devastating agreement - Maybe I'm just fated to coexist with this curse for the rest of my life...
+- [ ] 2624:0762 - Echoes the player's question - The reply loses the exact wording of the How come?! choice - H-how come, you ask...?
+- [ ] 2625:0467 - Hermione repeats the player's assessment of his progress - They've improved has no clear plural antecedent after 2625:03F7 - Huh? I've improved, but I mustn't get careless?
+- [ ] 2631:0C79 - Magical★Destroy already fills the quota for names with stars - The awkward singular and plural construction blunts the punchline - We already have Magical★Destroy. Isn't one name with a star in it enough...?
+- [ ] 2632:1897 - Hermione pants harder after repeated twirls - Switching from panting to sighing weakens the buildup to physical exhaustion - Haah......
+- [ ] 2633:087F - Hermione demonstrates a coy protest - The untranslated Iyaan obscures how readily he's learned to play along - Oh, stop it~♪
+- [ ] 2633:08BF - Wraps up the examples of his cutesy performance - The second Or leaves the list hanging into his embarrassed explanation - Things like that...
+- [ ] 2666:08C8 - Don't praise me over something so trivial - Over this little sounds unnatural and weakens the comeback to the wonderful choice - Idiot! You're calling THAT wonderful already?
+- [ ] 2666:264E - Echoes the uncertain answer - The quotation drops really from the player's choice - Not really sure, you say...
+- [ ] 2666:64EA - Nagi warns she'll remember his refusal - The trailing okay softens her threat - I'll remember you said that!
+- [ ] 2666:AB1B - Nagi picks apart the meaning of very best - A stray closing quotation mark interrupts the joke - Your VERY best? You're setting the bar awfully high!
+- [ ] 2666:06C0 - Deliberate silence - Twelve dots recur at 0D44, 405D, 411A, 5046, 578C, 90D4, 974D, A37D, A8F7, D4DE, E2F9 and E9EF despite the six-dot style ruling - ......
+- [ ] 2667:5C2F - Maria expects a performance worthy of a butler comedy - The vague reference to a title weakens the player's fourth-wall joke - I'll be counting on you to put the comedy in butler comedy, then.
+- [ ] 2667:9967 - Maria tries to cheer up the tearful player - Keeping the excitement going sounds odd immediately after he starts crying - Come now, let's get into the spirit of things, shall we?
+- [ ] 2667:10B39 - Maria gently chides the distracted player - The abrupt slang sounds unusually casual for Maria - Now, now, no daydreaming. We're going over there next, all right?
+- [ ] 2667:114CA - Maria discovers what the player was thinking about - Match the revised shopping-trip setup and restore her teasing tone - Oh, so that's what you were daydreaming about?
+- [ ] 2667:118EB - Maria is embarrassed by the newlyweds remark in public - The blunt personal criticism obscures her flustered reaction - In public, of all places... How embarrassing!

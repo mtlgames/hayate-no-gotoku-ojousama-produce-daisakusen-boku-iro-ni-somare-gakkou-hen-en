@@ -108,7 +108,7 @@
 {"id": "2601:17DA", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2601:17E6", "box": "dialogue", "jp": "あ…あわわ…わわわっ…！", "en": "Uh... uwawa... wawawa...!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2601:181E", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2601:1840", "box": "dialogue", "jp": "え…勝ってる？@n私が、わわわ、私が勝ってる！？", "en": "Huh... I won?@nI-I-I'm the one who won?!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2601:1840", "box": "dialogue", "jp": "え…勝ってる？@n私が、わわわ、私が勝ってる！？", "en": "Huh... I won?@nMe? Wa-wa-wait, I won?!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2601:188C", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2601:1898", "box": "dialogue", "jp": "あわわーーーーーーーー！@nアタタタタターッ！！！", "en": "Uwawaaaaaaaaa! Atatatatataaa!!!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2601:18F0", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

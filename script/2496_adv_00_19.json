@@ -148,7 +148,7 @@
 {"id": "2496:1DBD", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2496:1DC9", "box": "dialogue", "jp": "私も成長したんだな。", "en": "I've really grown, haven't I?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2496:1DF1", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2496:1E0F", "box": "dialogue", "jp": "…そうですね。@n僕はベストを尽くしました。@nこれはお嬢様の実力です。", "en": "...Yes. I gave it my all. You won fair and square, Ojousama.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2496:1E0F", "box": "dialogue", "jp": "…そうですね。@n僕はベストを尽くしました。@nこれはお嬢様の実力です。", "en": "...Yes. I gave it my all. You won on your own merits, Ojousama.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2496:1E5F", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2496:1E6B", "box": "dialogue", "jp": "ありがとう、ハヤテ。", "en": "Thank you, Hayate.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2496:1EB6", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

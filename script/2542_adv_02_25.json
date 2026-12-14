@@ -6,7 +6,7 @@
 {"id": "2542:01CF", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2542:01EF", "box": "dialogue", "jp": "とくに困ってることもないし、@n別に願い事なんていいわよ。", "en": "I'm not having any real trouble, so I don't need a wish.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2542:0233", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2542:0253", "box": "dialogue", "jp": "これであなたも立派な執事だ@nって胸を張れるでしょ。@nだったらそれでいいじゃない。", "en": "Now you can proudly say you're a fine butler, right? Then that's enough, isn't it?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2542:0253", "box": "dialogue", "jp": "これであなたも立派な執事だ@nって胸を張れるでしょ。@nだったらそれでいいじゃない。", "en": "Now you can puff out your chest and say you're a fine butler. Isn't that enough?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2542:02AF", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2542:02C7", "box": "dialogue", "jp": "それにほら願い事って言うのは@nそもそも自分で努力して、@n叶えるものだし。", "en": "Besides, you're supposed to work hard and make your own wishes come true.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2542:0327", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

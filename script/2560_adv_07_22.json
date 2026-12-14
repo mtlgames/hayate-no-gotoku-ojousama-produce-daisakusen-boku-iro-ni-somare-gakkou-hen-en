@@ -10,7 +10,7 @@
 {"id": "2560:02E3", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2560:02FD", "box": "dialogue", "jp": "あぁ～っ、@nやはりディンブラの紅茶は@n素敵な香りでございますこと。", "en": "Ahhh~ Dimbula tea truly has the most splendid aroma, I do declare.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2560:0357", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2560:0381", "box": "dialogue", "jp": "いつものウバも結構ですけど、@nたまには気分を変えないと@n刺激が足りはひへふ……。", "en": "My usual Uva is quite fine, but one must change things up, or else it lacks shtimulaff-fuh...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2560:0381", "box": "dialogue", "jp": "いつものウバも結構ですけど、@nたまには気分を変えないと@n刺激が足りはひへふ……。", "en": "My usual Uva is divine, but one must have a change for a bit of shtimulashun...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2560:03EF", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2560:0419", "box": "dialogue", "jp": "……痛たたたたっ、@n舌噛んじゃった……。", "en": "...Ow-ow-ow-ow, I bit my tongue...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2560:0499", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
@@ -85,7 +85,7 @@
 {"id": "2560:12E5", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2560:1303", "box": "dialogue", "jp": "……あっ、ティーバッグは@nさっき使ったのを使ってね。@nもったいないから。", "en": "...Oh, use the tea bag from earlier, okay? It'd be a waste.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2560:138F", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2560:13A1", "box": "dialogue", "jp": "この優雅な午後のひととき、@n一杯の紅茶がわたくしの心の@n乾きを潤しふへふひは……。", "en": "In this elegant afternoon interlude, a single cup of tea quenches the thirst of my shoul-fuh-fuh...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2560:13A1", "box": "dialogue", "jp": "この優雅な午後のひととき、@n一杯の紅茶がわたくしの心の@n乾きを潤しふへふひは……。", "en": "On this fine afternoon, a cup of tea doth quench the thirst of my shoul-fuh-fuh...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2560:143F", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2560:1451", "box": "dialogue", "jp": "……痛たたたたたっ。@nし、舌が……。", "en": "...Ow-ow-ow-ow-ow. M-my tongue...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2560:14CB", "box": "narration", "jp": "@jお嬢様は@n{style3}普通で何が悪いんだー！！！{close}@nをマスターした！", "en": "@j-ojousama has mastered {style3}What's Wrong with Normal?!!!{close}!", "max": 30}
