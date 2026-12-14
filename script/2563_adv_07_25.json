@@ -1,6 +1,6 @@
 [
 {"id": "2563:015B", "box": "speaker", "jp": "伝説の樹", "en": "Legendary Tree", "max": 14},
-{"id": "2563:016B", "box": "dialogue", "jp": "さぁ…願い事を言うがいい。", "en": "", "speaker": "Legendary Tree", "max": 30, "same": "2521:0211", "speaker_jp": "伝説の樹"},
+{"id": "2563:016B", "box": "dialogue", "jp": "さぁ…願い事を言うがいい。", "en": "Now... speak thy wish.", "speaker": "Legendary Tree", "max": 30, "same": "2521:0211", "speaker_jp": "伝説の樹"},
 {"id": "2563:019D", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2563:01B7", "box": "dialogue", "jp": "きゃっ！@nしゃ、しゃべったわっ、@n樹がしゃべったわっ！？", "en": "", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2563:01FB", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

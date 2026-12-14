@@ -4,7 +4,7 @@
 {"id": "2674:0125", "box": "choice", "jp": "ドレスショップ", "en": "", "max": 24},
 {"id": "2674:013D", "box": "choice", "jp": "やっぱりやめる", "en": "", "max": 24},
 {"id": "2674:02A3", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
-{"id": "2674:02B7", "box": "dialogue", "jp": "もうかりまっか？", "en": "", "speaker": "Sakuya", "max": 30, "same": "2534:0808", "speaker_jp": "咲夜"},
+{"id": "2674:02B7", "box": "dialogue", "jp": "もうかりまっか？", "en": "Makin' bank?", "speaker": "Sakuya", "max": 30, "same": "2534:0808", "speaker_jp": "咲夜"},
 {"id": "2674:02E1", "box": "choice", "jp": "買い物する", "en": "", "max": 24},
 {"id": "2674:02F5", "box": "choice", "jp": "やっぱりやめる", "en": "", "max": 24, "same": "2674:013D"},
 {"id": "2674:0380", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},

@@ -1,0 +1,422 @@
+"""Graphics text for YHQJ: export art with its real palette, draw English, import it back.
+
+    python -X utf8 tools/gfx.py export NCGR_ID [--screen NSCR_ID | --cell N] [--out work/gfx/jp]
+        Indexed PNG of one BG screen or one OBJ cell in the game's palette, plus a .json map of which tile
+        (and flip, palette) every 8x8 block came from. --cell all exports every cell.
+    python -X utf8 tools/gfx.py draw GROUP
+        gfx/GROUP.tsv rows -> gfx/out/GROUP/<ncgr>_<part>.png: export the original, clear each rect, draw the text.
+    python -X utf8 tools/gfx.py check GROUP     every drawn image re-imports cleanly (no conflicting shared tile)
+    python -X utf8 tools/gfx.py fonts           list fonts under fonts/
+
+gfx/GROUP.tsv columns (tab-separated, header line first):
+    ncgr  part  rect  text  font  size  ink  outline  fill  align  xscale  rot  [leading]
+  ncgr   NCGR file id; part: NSCR id ("s1360") or OBJ cell number ("c3")
+  rect   x,y,w,h in the exported image; cleared to `fill` (palette index, or "auto": the rect's border colour)
+  text   English; "\\n" (backslash n) starts a new line inside the rect
+  font   file under fonts/ (TTF/OTF); size in px; ink/outline palette indices (outline "-" for none)
+  align  l, c or r; xscale horizontal squeeze (1 = none); rot 90 for this game's sideways art (0 = upright)
+  Use "fill" = a palette index of the plate colour; "auto" picks the rect's commonest border colour.
+Rows for the same image accumulate. The build (tools/gfx.py apply via build.py) imports every PNG in gfx/out/.
+"""
+import argparse
+import csv
+import json
+import struct
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = Path(__file__).resolve().parents[1]
+FONTS = ROOT / "fonts"
+GFX = ROOT / "gfx"
+PALETTES = {}  # ncgr id -> NCLR path where the stem rule picks the wrong one (verify the colours in-game)
+SHAPES = (((1, 1), (2, 2), (4, 4), (8, 8)), ((2, 1), (4, 1), (4, 2), (8, 4)), ((1, 2), (1, 4), (2, 4), (4, 8)))
+
+
+def rom_files():
+    import ndspy.rom
+    return ndspy.rom.NintendoDSRom.fromFile(str(ROOT / "rom/hayate.nds"))
+
+
+def deep(f):
+    return f[28] == 4  # 8 bpp
+
+
+def tiles(f):
+    raw = np.frombuffer(bytes(f), np.uint8, count=int.from_bytes(f[40:44], "little"), offset=48)
+    if not deep(f):
+        raw = np.stack((raw & 15, raw >> 4), axis=1).reshape(-1)
+    return raw.reshape(-1, 8, 8).copy()
+
+
+def put_tiles(f, t):
+    data = t.reshape(-1).astype(np.uint8)
+    if not deep(f):
+        data = (data[0::2] & 15) | ((data[1::2] & 15) << 4)
+    out = bytearray(f)
+    out[48:48+len(data)] = data.tobytes()
+    return out
+
+
+def palette(rom, ncgr):
+    """RGB rows of 16 (4 bpp) or one row of 256, from the NCLR with the same stem."""
+    import re
+    name = rom.filenames.filenameOf(ncgr)
+    stem = name.rsplit(".", 1)[0]
+    loose = re.sub(r"(bg|obj)\d+", r"\1", stem)  # charasel_bg2_s -> charasel_bg_s
+    cands = [stem, loose, re.sub(r"_([ms])\d+$", r"_\1", stem), re.sub(r"_([ms])\d+$", r"_\1", loose),
+             stem.replace("_obj", "_bg")]
+    if ncgr in PALETTES:
+        cands.insert(0, PALETTES[ncgr].rsplit(".", 1)[0])
+    for cand in (c + ".NCLR" for c in cands):
+        i = rom.filenames.idOf(cand)
+        if i is not None:
+            p = rom.files[i]
+            size, off = struct.unpack_from("<II", p, 0x20)
+            cols = np.frombuffer(bytes(p), "<u2", count=size // 2, offset=0x18 + off)
+            rgb = np.stack([(cols & 31), (cols >> 5) & 31, (cols >> 10) & 31], 1) * 255 // 31
+            return rgb.astype(np.uint8), cand
+    raise SystemExit(f"no palette for {name}")
+
+
+def blocks_bg(screen):
+    """[(x, y, tile, hflip, vflip, pal)] for each 8x8 cell of an NSCR."""
+    w, h = struct.unpack_from("<HH", screen, 24)
+    e = np.frombuffer(bytes(screen), "<u2", offset=36, count=w*h//64)
+    out = []
+    for k, v in enumerate(e.tolist()):
+        out.append(((k % (w//8))*8, (k // (w//8))*8, v & 1023, bool(v & 1024), bool(v & 2048), v >> 12))
+    return out, w, h
+
+
+def blocks_obj(cell, n):
+    count, bounds, start, shift = struct.unpack_from("<HHII", cell, 24)
+    step = 16 if bounds else 8
+    start += 24
+    num, _, first = struct.unpack_from("<HHI", cell, start + step*n)
+    parts = []
+    for k in range(num):
+        a, b, c = struct.unpack_from("<HHH", cell, start + step*count + first + 6*k)
+        w, h = SHAPES[a >> 14][b >> 14]
+        y = (a & 255) - 256 if a & 128 else a & 255
+        x = (b & 511) - 512 if b & 256 else b & 511
+        hf, vf = (bool(b & 4096), bool(b & 8192)) if not a & 256 else (False, False)
+        base = (c & 1023) << shift
+        for ty in range(h):
+            for tx in range(w):
+                sx = (w-1-tx) if hf else tx
+                sy = (h-1-ty) if vf else ty
+                parts.append((x + 8*sx, y + 8*sy, base + ty*w + tx, hf, vf, c >> 12, k))
+    xs = [p[0] for p in parts]
+    ys = [p[1] for p in parts]
+    x0, y0 = min(xs), min(ys)
+    # Later OAM entries draw under earlier ones: keep the order so the PNG shows what the game shows.
+    out = [(x - x0, y - y0, t, hf, vf, pal) for x, y, t, hf, vf, pal, _ in reversed(parts)]
+    return out, max(xs) - x0 + 8, max(ys) - y0 + 8, (x0, y0)
+
+
+def cell_count(cell):
+    return struct.unpack_from("<H", cell, 24)[0]
+
+
+def cell_file(rom, ncgr):
+    stem = rom.filenames.filenameOf(ncgr).rsplit("/", 1)[-1].rsplit(".", 1)[0]
+    i = rom.filenames.idOf("Cell/" + stem + ".NCER")
+    fallback = {986: 1705, 997: 1707, 1357: 1803}
+    return i if i is not None else fallback.get(ncgr)
+
+
+def layout(rom, ncgr, part):
+    """(blocks, w, h): every 8x8 block of the image and the tile it shows."""
+    if part.startswith("s"):
+        b, w, h = blocks_bg(rom.files[int(part[1:])])
+        return b, w, h
+    b, w, h, _ = blocks_obj(rom.files[cell_file(rom, ncgr)], int(part[1:]))
+    return b, w, h
+
+
+def render(rom, ncgr, part):
+    f = rom.files[ncgr]
+    t = tiles(f)
+    rgb, _ = palette(rom, ncgr)
+    blocks, w, h = layout(rom, ncgr, part)
+    shallow = not deep(f)
+    idx = np.zeros((h, w), np.uint16)  # palette row * 16 + index (4 bpp) or index (8 bpp)
+    for x, y, tile, hf, vf, pal in blocks:
+        if tile >= len(t):
+            continue
+        px = t[tile]
+        px = px[:, ::-1] if hf else px
+        px = px[::-1] if vf else px
+        val = px.astype(np.uint16) + (pal * 16 if shallow else 0)
+        if part.startswith("c"):
+            region = idx[y:y+8, x:x+8]
+            region[px != 0] = val[px != 0]
+        else:
+            idx[y:y+8, x:x+8] = val
+    flat = rgb.reshape(-1, 3)
+    img = Image.fromarray(idx.astype(np.uint8) if len(flat) <= 256 else (idx % 256).astype(np.uint8), "P")
+    pal = flat[:256].reshape(-1).tolist()
+    img.putpalette(pal + [0] * (768 - len(pal)))
+    return img, idx, blocks
+
+
+def export(rom, ncgr, part, out):
+    out.mkdir(parents=True, exist_ok=True)
+    img, _, blocks = render(rom, ncgr, part)
+    path = out / f"{ncgr}_{part}.png"
+    img.save(path)
+    return path
+
+
+def font(name, size):
+    path = FONTS / name
+    if not path.is_file():
+        raise SystemExit(f"font {name} is not under fonts/ (see docs/fonts.md)")
+    return ImageFont.truetype(str(path), int(size))
+
+
+def text_mask(r):
+    """Boolean ink mask of the row's text block: lines centred on each other, squeezed by xscale, then
+    turned by rot (90 = clockwise: this game's art is stored sideways, read with the DS held as a book)."""
+    f = font(r["font"], r["size"])
+    lines = r["text"].replace("\\n", "\n").split("\n")
+    lh = max(f.getbbox("Ag")[3], 1) + int(r.get("leading") or 0)
+    width = int(max(f.getlength(line) for line in lines)) + 8
+    mask = Image.new("L", (width, lh * len(lines) + 8), 0)
+    d = ImageDraw.Draw(mask)
+    d.fontmode = "1"
+    for k, line in enumerate(lines):
+        d.text(((width - f.getlength(line)) / 2, 2 + k * lh), line, font=f, fill=255)
+    m = np.array(mask) > 127
+    xscale = float(r.get("xscale") or 1)
+    if xscale != 1:
+        m = np.array(Image.fromarray(m.astype(np.uint8)*255).resize(
+            (max(1, round(m.shape[1]*xscale)), m.shape[0]), Image.NEAREST)) > 127
+    ys, xs = m.nonzero()
+    if not len(xs):
+        return None
+    m = m[ys.min():ys.max()+1, xs.min():xs.max()+1]
+    rot = int(r.get("rot") or 0)
+    return np.rot90(m, -(rot // 90)) if rot else m
+
+
+def draw_rows(rom, ncgr, part, rows):
+    img, idx, _ = render(rom, ncgr, part)
+    a = idx.copy()
+    for r in rows:
+        if r.get("base") not in (None, "", "-"):
+            # Start from another part of the same NCGR (a blank plate), recoloured to palette row `row`.
+            src, row = r["base"].split(":")
+            b = render(rom, ncgr, src)[1]
+            h0, w0 = min(b.shape[0], a.shape[0]), min(b.shape[1], a.shape[1])
+            b = b[:h0, :w0]
+            a[:] = 0
+            a[:h0, :w0] = np.where(b != 0, b % 16 + 16 * int(row), 0)
+        x, y, w, h = map(int, r["rect"].split(","))
+        if r["fill"] == "auto":
+            border = np.concatenate([a[y, x:x+w], a[y+h-1, x:x+w], a[y:y+h, x], a[y:y+h, x+w-1]])
+            a[y:y+h, x:x+w] = int(np.bincount(border).argmax())
+        elif r["fill"] not in ("-", ""):
+            a[y:y+h, x:x+w] = int(r["fill"])
+        m = text_mask(r)
+        if m is None:
+            continue
+        gh, gw = m.shape
+        align = r.get("align") or "c"
+        ox = {"l": x + 1, "c": x + (w - gw) // 2, "r": x + w - gw - 1}.get(align, x + (w - gw) // 2)
+        oy = y + (h - gh) // 2
+        if r["outline"] not in ("", "-"):
+            o = int(r["outline"])
+            for dy in (-1, 0, 1):
+                for dx in (-1, 0, 1):
+                    sub = a[oy+dy:oy+dy+gh, ox+dx:ox+dx+gw]
+                    sub[m[:sub.shape[0], :sub.shape[1]]] = o
+        sub = a[oy:oy+gh, ox:ox+gw]
+        sub[m[:sub.shape[0], :sub.shape[1]]] = int(r["ink"])
+    out = Image.fromarray((a % 256).astype(np.uint8), "P")
+    out.putpalette(img.getpalette())
+    return out, a
+
+
+def read_group(group):
+    path = GFX / f"{group}.tsv"
+    with open(path, encoding="utf8", newline="") as f:
+        rows = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
+    images = {}
+    for r in rows:
+        images.setdefault((int(r["ncgr"]), r["part"]), []).append(r)
+    return images
+
+
+def draw(group, rom=None):
+    rom = rom or rom_files()
+    out = GFX / "out" / group
+    out.mkdir(parents=True, exist_ok=True)
+    for (ncgr, part), rows in read_group(group).items():
+        img, a = draw_rows(rom, ncgr, part, rows)
+        img.save(out / f"{ncgr}_{part}.png")
+        np.save(out / f"{ncgr}_{part}.npy", a.astype(np.uint16))
+    print(f"{group}: {len(read_group(group))} images in {out}")
+
+
+def users(rom, ncgr):
+    """tile -> set of parts (cells, or screens from work/survey/index.tsv) that show it."""
+    out = {}
+    cell = cell_file(rom, ncgr)
+    parts = []
+    if cell is not None and rom.files[ncgr][24] == 255:
+        parts = [f"c{n}" for n in range(cell_count(rom.files[cell]))]
+    else:
+        index = ROOT / "work/survey/index.tsv"
+        if index.is_file():
+            for line in index.read_text("utf8").splitlines()[1:]:
+                c = line.split("\t")
+                if c[0] == str(ncgr) and c[2].isdigit():
+                    parts.append("s" + c[2])
+    for p in dict.fromkeys(parts):
+        try:
+            for b in layout(rom, ncgr, p)[0]:
+                out.setdefault(b[2], set()).add(p)
+        except Exception:
+            continue
+    return out
+
+
+def imported_obj(rom, ncgr, part, a, t):
+    """Layered OBJ import: each pixel goes to the topmost OAM tile over it; 0 (transparent) where the layers
+    below already show the wanted colour. Returns conflicts."""
+    f = rom.files[ncgr]
+    shallow = not deep(f)
+    blocks, w, h = layout(rom, ncgr, part)
+    orig = tiles(f)
+    canvas = np.zeros((h, w), np.uint16)
+    under, top = [], np.full((h, w), -1)
+    for i, (x, y, tile, hf, vf, pal) in enumerate(blocks):  # bottom to top
+        under.append(canvas[y:y+8, x:x+8].copy())
+        top[y:y+8, x:x+8] = i
+        if tile < len(orig):
+            px = orig[tile][:, ::-1] if hf else orig[tile]
+            px = px[::-1] if vf else px
+            val = px.astype(np.uint16) + (pal * 16 if shallow else 0)
+            canvas[y:y+8, x:x+8][px != 0] = val[px != 0]
+    new_tiles, conflicts = {}, []
+    for i, (x, y, tile, hf, vf, pal) in enumerate(blocks):
+        if tile >= len(orig):
+            continue
+        mine = top[y:y+8, x:x+8] == i
+        want = a[y:y+8, x:x+8]
+        px = orig[tile][:, ::-1] if hf else orig[tile].copy()
+        px = px[::-1] if vf else px
+        px = px.copy()
+        cur = np.where(px != 0, px.astype(np.uint16) + (pal * 16 if shallow else 0), under[i])
+        change = mine & (want != cur)
+        if not change.any():
+            continue
+        if shallow and ((want // 16 != pal) & (want != under[i]) & change & (want != 0)).any():
+            conflicts.append((tile, x, y, "colour outside this tile's palette row"))
+            continue
+        px[change & (want == under[i])] = 0
+        sel = change & (want != under[i])
+        px[sel] = (want[sel] % 16 if shallow else want[sel] % 256)
+        px = px[::-1] if vf else px
+        px = px[:, ::-1] if hf else px
+        if tile in new_tiles and not (new_tiles[tile] == px).all():
+            conflicts.append((tile, x, y, "tile reused with different content"))
+            continue
+        new_tiles[tile] = px
+    for tile, px in new_tiles.items():
+        t[tile] = px
+    return conflicts, set(new_tiles)
+
+
+def imported(rom, ncgr, part, a, t):
+    """Write image values `a` back into tile array t. Returns conflicts [(tile, x, y, why)]."""
+    if part.startswith("c"):
+        conflicts, _ = imported_obj(rom, ncgr, part, a, t)
+        return conflicts
+    f = rom.files[ncgr]
+    shallow = not deep(f)
+    blocks, w, h = layout(rom, ncgr, part)
+    orig_img, orig, _ = render(rom, ncgr, part)
+    done, conflicts = {}, []
+    for x, y, tile, hf, vf, pal in blocks:
+        if tile >= len(t):
+            continue
+        new, old = a[y:y+8, x:x+8], orig[y:y+8, x:x+8]
+        if new.shape != (8, 8) or (new == old).all():
+            continue
+        if shallow and ((new >= 16) & (new // 16 != pal) & (new != 0)).any():
+            conflicts.append((tile, x, y, "colour outside this tile's palette row"))
+            continue
+        px = (new % 16 if shallow else new % 256).astype(np.uint8)
+        px = px[::-1] if vf else px
+        px = px[:, ::-1] if hf else px
+        if tile in done and not (done[tile] == px).all():
+            conflicts.append((tile, x, y, "tile reused with different content"))
+            continue
+        done[tile] = px
+        t[tile] = px
+    return conflicts
+
+
+def apply(rom):
+    """build.py: import every drawn image under gfx/out/."""
+    changed = {}
+    for npy in sorted((GFX / "out").glob("*/*.npy")):
+        ncgr, part = npy.stem.split("_", 1)
+        ncgr = int(ncgr)
+        t = changed.setdefault(ncgr, tiles(rom.files[ncgr]))
+        bad = imported(rom, ncgr, part, np.load(npy), t)
+        if bad:
+            raise SystemExit(f"{npy}: {len(bad)} conflicting tiles, first {bad[0]}")
+    for ncgr, t in changed.items():
+        rom.files[ncgr] = put_tiles(rom.files[ncgr], t)
+    if changed:
+        print(f"{len(changed)} graphics files re-imported")
+
+
+def main(argv):
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("cmd", choices=["export", "draw", "check", "fonts"])
+    p.add_argument("arg", nargs="?")
+    p.add_argument("--screen")
+    p.add_argument("--cell")
+    p.add_argument("--out", type=Path, default=ROOT / "work/gfx/jp")
+    a = p.parse_args(argv)
+    if a.cmd == "fonts":
+        for f in sorted(FONTS.glob("*.[ot]tf")):
+            print(f.name)
+        return 0
+    rom = rom_files()
+    if a.cmd == "export":
+        ncgr = int(a.arg)
+        if a.screen:
+            parts = [f"s{a.screen}"]
+        elif a.cell == "all":
+            parts = [f"c{n}" for n in range(cell_count(rom.files[cell_file(rom, ncgr)]))]
+        else:
+            parts = [f"c{a.cell or 0}"]
+        for part in parts:
+            print(export(rom, ncgr, part, a.out))
+        print("palette:", palette(rom, ncgr)[1])
+        return 0
+    if a.cmd == "draw":
+        draw(a.arg, rom)
+        return 0
+    if a.cmd == "check":
+        draw(a.arg, rom)
+        bad = 0
+        for npy in sorted((GFX / "out" / a.arg).glob("*.npy")):
+            ncgr, part = npy.stem.split("_", 1)
+            conflicts = imported(rom, int(ncgr), part, np.load(npy), tiles(rom.files[int(ncgr)]))
+            for c in conflicts[:5]:
+                print(f"{npy.name}: tile {c[0]} at {c[1]},{c[2]}: {c[3]}")
+            bad += bool(conflicts)
+        return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

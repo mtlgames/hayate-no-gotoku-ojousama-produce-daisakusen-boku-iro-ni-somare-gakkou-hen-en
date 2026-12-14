@@ -54,6 +54,11 @@ automatically, so translate each line for the scene it is in.
 - Punctuation: 「」 -> "...", 『』 -> '...', …… -> "..." ("......" only for a silent beat line), ！？ -> ?!, ～ -> ~
   only where it carries a sing-song tone.
 - Silent lines like `…………。` -> `............` is wrong: write `......`.
+- Lessons from wave 1: a trailing JP space needs nothing in English. Kanji names inside words (歩きながら, 温泉) are
+  not names; if the check still flags one, report it as UNSURE and move on. Don't assume the player's sex ("like a
+  good butler", not "like a good boy"). Name memes and parodies stay recognisable (Gundam, Haruhi, 2ch) when the
+  English has an equivalent; otherwise translate the sense.
+- Move names (`{style3}...{close}` and the menu): one row of 20 cells, same wording as the glossary.
 
 ## Validate
 Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix every reported id until it prints OK.

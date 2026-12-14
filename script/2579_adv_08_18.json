@@ -38,7 +38,7 @@
 {"id": "2579:09E3", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2579:09ED", "box": "dialogue", "jp": "負けちゃった…。", "en": "", "speaker": "Izumi", "max": 30, "same": "2578:058B", "speaker_jp": "泉"},
 {"id": "2579:0A1D", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2579:0A35", "box": "dialogue", "jp": "惜しかったわね。", "en": "", "speaker": "Hinagiku", "max": 30, "same": "2494:0974", "speaker_jp": "ヒナギク"},
+{"id": "2579:0A35", "box": "dialogue", "jp": "惜しかったわね。", "en": "That was close.", "speaker": "Hinagiku", "max": 30, "same": "2494:0974", "speaker_jp": "ヒナギク"},
 {"id": "2579:0A51", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2579:0A5B", "box": "dialogue", "jp": "ひどいよヒナちゃん！@nバレンタインだからって、@nそんなに張り切らなくても…。", "en": "", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2579:0AC7", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

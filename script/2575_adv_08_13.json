@@ -76,7 +76,7 @@
 {"id": "2575:0FF7", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2575:101B", "box": "dialogue", "jp": "私は今、モーレツに@n機嫌が悪いの！", "en": "", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2575:104F", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2575:1059", "box": "dialogue", "jp": "ほえ？", "en": "", "speaker": "Izumi", "max": 30, "same": "2496:1A66", "speaker_jp": "泉"},
+{"id": "2575:1059", "box": "dialogue", "jp": "ほえ？", "en": "Huh?", "speaker": "Izumi", "max": 30, "same": "2496:1A66", "speaker_jp": "泉"},
 {"id": "2575:1073", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2575:1087", "box": "dialogue", "jp": "ヒナが落ち込んでると聞いて、@n慰めに行ったら…@nとっくに復活してたのよ！", "en": "", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2575:10E7", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

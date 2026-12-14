@@ -47,7 +47,11 @@ PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text:
 HONORIFICS = {"さん": "-san", "くん": "-kun", "君": "-kun", "ちゃん": "-chan", "お嬢様": "-ojousama",
               "先生": "-sensei", "先輩": "-senpai"}
 NEWLINE = "@n"  # how the script writes a line break inside en; translators usually leave wrapping to textfit
-NOPAD = {"choice"}  # JP pads these with ideographic spaces for its own layout; English needs none
+NOPAD = {"choice", "dialogue", "narration", "speaker", "contest"}  # JP pads with ideographic spaces; textfit wraps
+# Words that contain a one-kanji name but are not the name (歩きながら is "while walking", not Ayumu).
+NOT_NAMES = {"歩": ("歩き", "歩く", "歩い", "歩け", "歩こ", "歩か", "歩む", "歩み", "散歩", "進歩", "一歩", "歩道", "徒歩",
+                   "歩幅", "譲歩", "歩調", "初歩", "歩合", "歩行"),
+             "泉": ("温泉", "源泉", "泉質")}
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
 LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
@@ -191,6 +195,8 @@ def kind(char):
 def has_term(jp, term):
     """term occurs as a whole kana or kanji run: ミン isn't in タイミング, くも isn't in ぼくも."""
     jp = jp.replace(" / ", "")
+    for word in NOT_NAMES.get(term, ()):
+        jp = jp.replace(word, "＿" * len(word))
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
         if (a == 0 or kind(jp[a - 1]) != kind(term[0])) and (b == len(jp) or kind(jp[b]) != kind(term[-1])):

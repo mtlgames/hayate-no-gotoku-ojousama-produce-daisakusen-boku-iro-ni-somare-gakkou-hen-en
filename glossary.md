@@ -56,7 +56,7 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 白皇学院 | Hakuo Academy | | | Hakuoh |
+| 白皇学院 | Hakuo Academy / Hakuo | | "Hakuo" alone only in tight venue fields (Hakuo Grand Hall, D8) | Hakuoh |
 | 三千院家 | Sanzenin family / Sanzenin mansion | | | |
 | ナギナギランド | Naginagi Land | | | |
 
@@ -73,7 +73,24 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 | パトス / Ｐａｔｈｏｓ | Pathos | | a stat carried over from the first game | |
 | 執事 | butler | | | |
 | メイド | maid | | | |
-| 生徒会長 | Student Council President | | | |
+| 生徒会長 | Student Council President / President | | "President" alone where space is tight or in address | |
+| 生徒会長の号令 | President's Command | 20 | Hinagiku's move (menu and narration alike) | |
+| マッフィー | Muffy | | Maria's bunny "assassin from hell"; move 行きなさい！マッフィー！！ -> Go! Muffy!! | Maffy |
+| マネーフラッシュ | Money Flash | | Nagi's move | |
+| 執事真拳 | Fist of the Butler | | | |
+| エンジェル・スマイル | Angel Smile | | Maria's move | |
+| 面・胴・小手・突き | Men-Do-Kote-Tsuki | | Hinagiku's kendo move | |
+| 有能シスター | Capable Sister | | | |
+| 必殺技 | special move | | | |
+| 竹刀 | bamboo sword | | | |
+| サク | Saku | | Nagi's nickname for Sakuya | |
+| リサちん | Risa-chin | | Izumi's name for Risa | |
+| 橘財閥 | Tachibana conglomerate | | | |
+| 動画研究部 | Animation Research Club | | | |
+| ブリトニー | Britney | | heroine of Nagi's manga | |
+| セクシーダイナマイツ | Sexy Dynamites | | rival in Nagi's manga | |
+| マジカル★デストロイ | Magical★Destroy | | Nagi's manga | |
+| ピーコ | Peeko | | the chick Hinagiku names | |
 | プロデュース | produce | | the game's verb: you produce a young lady | |
 | プロデュースコマンド | Produce Command | | | |
 | アピール | appeal | | contest action | |

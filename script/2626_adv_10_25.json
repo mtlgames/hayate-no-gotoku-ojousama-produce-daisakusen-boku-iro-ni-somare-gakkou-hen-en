@@ -1,6 +1,6 @@
 [
 {"id": "2626:0169", "box": "speaker", "jp": "伝説の樹", "en": "Legendary Tree", "max": 14},
-{"id": "2626:0179", "box": "dialogue", "jp": "さぁ…願い事を言うがいい。", "en": "", "speaker": "Legendary Tree", "max": 30, "same": "2521:0211", "speaker_jp": "伝説の樹"},
+{"id": "2626:0179", "box": "dialogue", "jp": "さぁ…願い事を言うがいい。", "en": "Now... speak thy wish.", "speaker": "Legendary Tree", "max": 30, "same": "2521:0211", "speaker_jp": "伝説の樹"},
 {"id": "2626:01CF", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2626:01ED", "box": "dialogue", "jp": "こ、これが、伝説の樹……。", "en": "", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2626:0219", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

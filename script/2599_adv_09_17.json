@@ -20,7 +20,7 @@
 {"id": "2599:06F2", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2599:06FE", "box": "dialogue", "jp": "ぐ…ぐぬぬぬっ！", "en": "", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2599:0726", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2599:073C", "box": "dialogue", "jp": "か、桂先生…？", "en": "", "speaker": "Maria", "max": 30, "same": "2513:0FA4", "speaker_jp": "マリア"},
+{"id": "2599:073C", "box": "dialogue", "jp": "か、桂先生…？", "en": "K-Katsura-sensei...?", "speaker": "Maria", "max": 30, "same": "2513:0FA4", "speaker_jp": "マリア"},
 {"id": "2599:0756", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2599:0762", "box": "dialogue", "jp": "こ、こ、この…！@nおたんこなす！@nおまえの父ちゃん厚化粧！", "en": "", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2599:07BC", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
