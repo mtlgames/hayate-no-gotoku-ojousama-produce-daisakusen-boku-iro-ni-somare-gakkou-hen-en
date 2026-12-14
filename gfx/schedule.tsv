@@ -137,29 +137,29 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1342	s1344	160,0,22,90		MochiyPopOne-Regular.ttf	10	0	-	-	ink:47,38,33,34,35,39,40,36,37,42,43,44,45,46:d1	c	1	90	-	0
 1342	s1344	168,5,16,84	Status	MochiyPopOne-Regular.ttf	14	47	38	33	-	c	1.0	90	-	0
 1342	s1344	131,24,19,70		MochiyPopOne-Regular.ttf	10	0	-	-	ink:49,50,51:d1	c	1	90	-	0
-1342	s1344	136,24,8,40	Strength	Silkscreen-Bold.ttf	8	49	-	-	-	c	0.7	90	-	0
+1342	s1344	132,24,14,32	Power	MochiyPopOne-Regular.ttf	9	49	-	-	-	c	0.86	90	-	0
 1342	s1344	131,117,19,73		MochiyPopOne-Regular.ttf	10	0	-	-	ink:49,50,51:d1	c	1	90	-	0
-1342	s1344	132,117,12,43	Pride	MochiyPopOne-Regular.ttf	11	49	-	-	-	c	1.0	90	-	0
+1342	s1344	134,117,8,43	Pride	Silkscreen-Bold.ttf	8	49	-	-	-	c	1.0	90	-	0
 1342	s1344	106,29,19,65		MochiyPopOne-Regular.ttf	10	0	-	-	ink:65,66,67:d1	c	1	90	-	0
-1342	s1344	110,29,12,59	Stamina	MochiyPopOne-Regular.ttf	11	65	-	-	-	c	1.0	90	-	0
+1342	s1344	108,29,12,59	Stamina	MochiyPopOne-Regular.ttf	11	65	-	-	-	c	1.0	90	-	0
 1342	s1344	106,115,19,75		MochiyPopOne-Regular.ttf	10	0	-	-	ink:65,66,67:d1	c	1	90	-	0
-1342	s1344	104,115,8,75	Freshness	Silkscreen-Bold.ttf	8	65	-	-	-	c	1.0	90	-	0
+1342	s1344	108,115,12,53	Freshness	MochiyPopOne-Regular.ttf	9	65	-	-	-	c	0.84	90	-	0
 1342	s1344	81,19,19,75		MochiyPopOne-Regular.ttf	10	0	-	-	ink:81,82,83,84:d1	c	1	90	-	0
-1342	s1344	84,19,14,45	Etiquette	MochiyPopOne-Regular.ttf	9	81	-	-	-	c	0.81	90	-	0
+1342	s1344	82,19,14,45	Etiquette	MochiyPopOne-Regular.ttf	9	81	-	-	-	c	0.81	90	-	0
 1342	s1344	81,98,19,92		MochiyPopOne-Regular.ttf	10	0	-	-	ink:81,82,83,84:d1	c	1	90	-	0
-1342	s1344	88,98,12,78	Kindness	MochiyPopOne-Regular.ttf	11	81	-	-	-	c	1.0	90	-	0
+1342	s1344	86,98,12,78	Kindness	MochiyPopOne-Regular.ttf	11	81	-	-	-	c	1.0	90	-	0
 1342	s1344	56,20,19,74		MochiyPopOne-Regular.ttf	10	0	-	-	ink:97,98,99,100:d1	c	1	90	-	0
-1342	s1344	61,20,12,44	Smarts	MochiyPopOne-Regular.ttf	10	97	-	-	-	c	0.93	90	-	0
+1342	s1344	59,20,12,44	Smarts	MochiyPopOne-Regular.ttf	10	97	-	-	-	c	0.93	90	-	0
 1342	s1344	56,115,19,75		MochiyPopOne-Regular.ttf	10	0	-	-	ink:97,98,99,100:d1	c	1	90	-	0
-1342	s1344	59,115,14,75	Diligence	MochiyPopOne-Regular.ttf	11	97	-	-	-	c	1.0	90	-	0
+1342	s1344	57,115,14,75	Diligence	MochiyPopOne-Regular.ttf	11	97	-	-	-	c	1.0	90	-	0
 1342	s1344	31,24,19,70		MochiyPopOne-Regular.ttf	10	0	-	-	ink:113,114,115,116,117:d1	c	1	90	-	0
-1342	s1344	34,24,14,70	Expression	MochiyPopOne-Regular.ttf	9	113	-	-	-	c	1.0	90	-	0
+1342	s1344	32,24,14,70	Expression	MochiyPopOne-Regular.ttf	9	113	-	-	-	c	1.0	90	-	0
 1342	s1344	31,119,19,71		MochiyPopOne-Regular.ttf	10	0	-	-	ink:113,114,115,116,117:d1	c	1	90	-	0
-1342	s1344	32,119,8,71	Cuddliness	Silkscreen-Bold.ttf	8	113	-	-	-	c	1.0	90	-	0
+1342	s1344	33,119,12,57	Cuddliness	MochiyPopOne-Regular.ttf	9	113	-	-	-	c	0.86	90	-	0
 1342	s1344	6,24,19,70		MochiyPopOne-Regular.ttf	10	0	-	-	ink:129,130,131:d1	c	1	90	-	0
-1342	s1344	9,24,14,40	Imagination	MochiyPopOne-Regular.ttf	9	129	-	-	-	c	0.59	90	-	0
+1342	s1344	7,24,14,32	Imag.	MochiyPopOne-Regular.ttf	10	129	-	-	-	c	0.94	90	-	0
 1342	s1344	6,115,19,75		MochiyPopOne-Regular.ttf	10	0	-	-	ink:129,130,131:d1	c	1	90	-	0
-1342	s1344	12,115,12,61	Cuteness	MochiyPopOne-Regular.ttf	11	129	-	-	-	c	0.91	90	-	0
+1342	s1344	10,115,12,61	Cuteness	MochiyPopOne-Regular.ttf	11	129	-	-	-	c	0.91	90	-	0
 1350	s1351	63,6,17,41		MochiyPopOne-Regular.ttf	10	0	-	-	ink:38,55,79:d1	c	1	90	-	0
 1350	s1351	63,6,17,41	Tsundere	Silkscreen-Bold.ttf	8	38	-	-	-	c	0.7	90	-	0
 1350	s1351	63,99,17,36		MochiyPopOne-Regular.ttf	10	0	-	-	ink:1,3,4,10:d1	c	1	90	-	0
@@ -179,26 +179,26 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1350	s1351	155,3,20,36		MochiyPopOne-Regular.ttf	10	0	-	-	ink:238,119,27,11,50,92,84,137,225,171,172,203:d1	c	1	90	-	0
 1350	s1351	155,3,20,36	Mood	MochiyPopOne-Regular.ttf	13	238	119	11	-	c	0.82	90	-	0
 1352	s1353	213,28,18,66		MochiyPopOne-Regular.ttf	10	0	-	-	ink:38,55,79,89:d1	c	1	90	-	0
-1352	s1353	216,28,8,66	Strength	Silkscreen-Bold.ttf	8	38	-	-	-	c	1.0	90	-	0
+1352	s1353	217,28,14,36	Power	MochiyPopOne-Regular.ttf	9	38	-	-	-	c	0.97	90	-	0
 1352	s1353	213,117,18,73		MochiyPopOne-Regular.ttf	10	0	-	-	ink:38,55,79,89:d1	c	1	90	-	0
-1352	s1353	220,117,12,43	Pride	MochiyPopOne-Regular.ttf	11	38	-	-	-	c	1.0	90	-	0
+1352	s1353	218,117,12,43	Pride	MochiyPopOne-Regular.ttf	11	38	-	-	-	c	1.0	90	-	0
 1352	s1353	192,33,18,61		MochiyPopOne-Regular.ttf	10	0	-	-	ink:16,28,48:d1	c	1	90	-	0
-1352	s1353	199,88,12,6	Stamina	MochiyPopOne-Regular.ttf	9	16	-	-	-	c	0.5	90	-	0
+1352	s1353	198,33,8,23	Stam.	Silkscreen-Bold.ttf	8	16	-	-	-	c	0.66	90	-	0
 1352	s1353	192,117,18,73		MochiyPopOne-Regular.ttf	10	0	-	-	ink:16,28,48:d1	c	1	90	-	0
-1352	s1353	196,117,12,43	Freshness	MochiyPopOne-Regular.ttf	9	16	-	-	-	c	0.67	90	-	0
+1352	s1353	198,117,8,43	Fresh	Silkscreen-Bold.ttf	8	16	-	-	-	c	1.0	90	-	0
 1352	s1353	171,23,18,71		MochiyPopOne-Regular.ttf	10	0	-	-	ink:9,14,25:d1	c	1	90	-	0
-1352	s1353	176,23,8,71	Etiquette	Silkscreen-Bold.ttf	8	9	-	-	-	c	1.0	90	-	0
+1352	s1353	175,23,14,41	Manner	MochiyPopOne-Regular.ttf	9	9	-	-	-	c	0.93	90	-	0
 1352	s1353	171,117,18,73		MochiyPopOne-Regular.ttf	10	0	-	-	ink:9,14,25:d1	c	1	90	-	0
-1352	s1353	176,117,8,73	Kindness	Silkscreen-Bold.ttf	8	9	-	-	-	c	1.0	90	-	0
+1352	s1353	176,117,12,27	Kind	MochiyPopOne-Regular.ttf	10	9	-	-	-	c	0.93	90	-	0
 1352	s1353	149,23,18,71		MochiyPopOne-Regular.ttf	10	0	-	-	ink:1,3,4,10:d1	c	1	90	-	0
-1352	s1353	157,23,12,41	Smarts	MochiyPopOne-Regular.ttf	9	1	-	-	-	c	0.95	90	-	0
+1352	s1353	155,23,12,41	Smarts	MochiyPopOne-Regular.ttf	9	1	-	-	-	c	0.95	90	-	0
 1352	s1353	149,117,18,73		MochiyPopOne-Regular.ttf	10	0	-	-	ink:3,4,10:d1	c	1	90	-	0
-1352	s1353	152,117,8,73	Diligence	Silkscreen-Bold.ttf	8	3	-	-	-	c	1.0	90	-	0
+1352	s1353	154,117,14,43	Diligence	MochiyPopOne-Regular.ttf	9	3	-	-	-	c	0.8	90	-	0
 1352	s1353	128,28,18,66		MochiyPopOne-Regular.ttf	10	0	-	-	ink:13,24,39:d1	c	1	90	-	0
-1352	s1353	136,28,8,36	Expression	Silkscreen-Bold.ttf	8	13	-	-	-	c	0.51	90	-	0
+1352	s1353	135,28,8,36	Expr.	Silkscreen-Bold.ttf	8	13	-	-	-	c	1.0	90	-	0
 1352	s1353	128,122,18,68		MochiyPopOne-Regular.ttf	10	0	-	-	ink:13,24,39:d1	c	1	90	-	0
-1352	s1353	132,122,12,38	Cuddliness	MochiyPopOne-Regular.ttf	9	13	-	-	-	c	0.56	90	-	0
+1352	s1353	135,122,8,38	Cuddle	Silkscreen-Bold.ttf	8	13	-	-	-	c	0.9	90	-	0
 1352	s1353	107,28,18,66		MochiyPopOne-Regular.ttf	10	0	-	-	ink:7,12,22,31:d1	c	1	90	-	0
-1352	s1353	112,28,8,66	Imagination	Silkscreen-Bold.ttf	8	7	-	-	-	c	0.91	90	-	0
+1352	s1353	112,28,14,36	Imag.	MochiyPopOne-Regular.ttf	11	7	-	-	-	c	0.97	90	-	0
 1352	s1353	107,117,18,73		MochiyPopOne-Regular.ttf	10	0	-	-	ink:7,12,22,31:d1	c	1	90	-	0
-1352	s1353	112,117,8,73	Cuteness	Silkscreen-Bold.ttf	8	7	-	-	-	c	1.0	90	-	0
+1352	s1353	113,117,12,43	Cute	MochiyPopOne-Regular.ttf	11	7	-	-	-	c	1.0	90	-	0
