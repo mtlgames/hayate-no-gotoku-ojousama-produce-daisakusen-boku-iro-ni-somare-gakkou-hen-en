@@ -9,18 +9,30 @@ import subprocess
 import sys
 
 from ndspy.rom import NintendoDSRom
-from recon import arm_candidates, literals
+import insert
+from extract import menus
+from recon import literals, u32
 from skill import SCRIPTS
 
 
 def catalog(rom):
+    orig = NintendoDSRom.fromFile("rom/hayate.nds")
     for i in range(2487, 2684):
         data = rom.files[i]
-        for kind, pos in literals(i, data):
+        for (kind, old), (actual, pos) in zip(literals(i, orig.files[i]), literals(i, data), strict=True):
+            assert kind == actual
             assert data[pos] == 92 and data[pos+1] >= 4
-            yield f"{i}:{pos:04X}", (kind, bytes(data[pos+2:pos+data[pos+1]-2]))
-    for pos, _, text in arm_candidates(rom.arm9[:0x130000]):
-        yield f"arm:{pos:06X}", ("arm", text.encode("cp932").replace(b"\n", b"@n"))
+            yield f"{i}:{old:04X}", (kind, bytes(data[pos+2:pos+data[pos+1]-2]))
+    for row in menus(orig.arm9, "en"):
+        if row["status"] == "data":
+            continue
+        ptr = u32(rom.arm9, row["slots"][0])
+        start = ptr-insert.BASE if ptr < insert.POOL else ptr-insert.POOL+insert.TABLE
+        text = rom.arm9[start:rom.arm9.index(0, start)]
+        yield row["id"], ("arm", text.replace(b"\n", b"@n"))
+    for p in range(0x240,0x840,0x100):
+        title = rom.iconBanner[p:p+256].decode("utf-16le").rstrip("\0")
+        yield f"banner:{p:04X}", ("banner", title.replace("\n","@n").encode("cp932"))
 
 
 def block(rows):
@@ -33,6 +45,16 @@ def block(rows):
     return code
 
 
+def torture():
+    chars = "".join(map(chr, range(32, 127))) + "  WW"
+    return {"names": ("line", b"@1 @2@n@j@n@J"),
+            "greetings": ("line", b"@t@n@l@n@T"),
+            "ascii": ("line", b"@n".join(insert.literal(chars[i:i+25]) for i in range(0, 75, 25))),
+            "symbols": ("line", insert.literal(chars[75:])),
+            "edge": ("line", b"@n".join([b"1234567890"*3]*3)),
+            "wrap": ("line", b"W"*35+b"abcdef")}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ids", nargs="*")
@@ -41,9 +63,10 @@ def main():
     parser.add_argument("--out", type=Path, default=Path("work/qa/viewer"))
     args = parser.parse_args()
     rows = dict(catalog(NintendoDSRom.fromFile(args.rom)))
+    rows.update(torture())
     if args.list:
         for key, (kind, data) in rows.items():
-            print(key, kind, data.decode("cp932"))
+            print(key, kind, data.decode("cp932", errors="backslashreplace"))
         return
     if not args.ids or any(key not in rows for key in args.ids):
         parser.error("supply ids from --list")

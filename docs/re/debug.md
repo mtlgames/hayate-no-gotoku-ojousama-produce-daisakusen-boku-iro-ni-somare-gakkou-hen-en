@@ -36,7 +36,9 @@ python -X utf8 tools/view_strings.py --out work/qa/viewer-proof 2487:012E arm:10
 python -X utf8 "$(python tools/skill.py)/scripts/textcover.py" work/qa/viewer-proof work/qa/viewer-proof/strings.tsv
 ```
 
-Use one output folder per block. IDs use decimal NitroFS file number and hexadecimal file offset of the literal's 5C byte, or `arm:` and a hexadecimal ARM9 offset. These are provisional addresses on the selected build. Reconcile them with stable IDs when the extractor and relocation map exist. On the original, the catalog contains 31,054 script records and 1,859 ARM9 candidates. Some ARM9 entries are data or keyboard arrays.
+Use one output folder per block. IDs always use the original offsets. The viewer pairs the 31,054 VM records by file and order, follows the 1,816 ARM9 display pointers and decodes the six banner titles. Examples include `2487:0142`, `arm:101108` and `banner:0240`. Marker IDs and stable IDs are paired in `work/markers/ids.tsv`. Additional test IDs are ascii, symbols, edge, wrap, names and greetings.
+
+Task addresses and scene flags in these notes and scenes.tsv use the original heap base. The warp and viewer add the change in arena low read at 02009D20. For example the marker build moves the task from 0224D52C to 0225F52C. The fixed globals are unchanged.
 
 The viewer loads adv_00_02 and inserts a bounded block of line (3C) and wait (06) commands in RAM at the first line. The block stops before COMMON_INIT. Keep blocks within 4,096 encoded bytes. The interpreter at 0204C8A8 dispatches to 0204E298 for a line. After the thread's +30 reaches the expected end of the wait command and the VM +1FA0 draw flag clears, the hook takes a shot, logs the ID and buffer address, then taps to advance. It stops on the last page. Each run writes a local `strings.tsv` because the RAM addresses repeat between blocks.
 

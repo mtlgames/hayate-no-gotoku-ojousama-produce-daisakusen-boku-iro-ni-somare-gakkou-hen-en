@@ -5,6 +5,7 @@
 Checks the dump against rom.sha1, unpacks it with ndspy, applies the translation steps and repacks it
 byte-exactly (tools/ndsrom.py). With no edits the output is identical to the original (tests/test_identity.py).
 """
+import argparse
 import sys
 from pathlib import Path
 
@@ -20,17 +21,28 @@ ORIG = ROOT / "rom/hayate.nds"
 OUT = ROOT / "build/hayate_en.nds"
 
 
-def build(orig_bytes):
+def build(orig_bytes, markers=False):
     rom = ndspy.rom.NintendoDSRom(orig_bytes)
-    # translation steps go here (text insertion, graphics, code patches)
+    if markers:
+        from markers import apply
+        apply(rom)
     return ndsrom.save(rom, orig_bytes)
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--markers", action="store_true", help="local engine and width test")
+    args = parser.parse_args()
     check_rom.check()
     orig = ORIG.read_bytes()
-    out = build(orig)
+    out = build(orig, args.markers)
+    assert len(out) == len(orig)
     OUT.parent.mkdir(exist_ok=True)
+    # scene_states --resume also checks mtime. A byte-identical rebuild
+    # should preserve the eligibility of hash-verified state proofs.
+    if OUT.is_file() and OUT.read_bytes() == out:
+        print(f"unchanged {OUT.relative_to(ROOT)} ({len(out):#x} bytes)")
+        return
     OUT.write_bytes(out)
     print(f"wrote {OUT.relative_to(ROOT)} ({len(out):#x} bytes)")
 

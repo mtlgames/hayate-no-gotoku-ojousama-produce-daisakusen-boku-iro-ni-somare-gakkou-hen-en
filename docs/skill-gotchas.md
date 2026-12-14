@@ -6,3 +6,8 @@
 - references/platform-nds.md — In the installed ndspy, call ndspy.color.prepareLUTs() and pass packed palette integers to renderTextureDataAsImage. Texture.renderAsImage with ColorTuple entries failed on TEXELED.
 - references/graphics.md — YHQJ credits share tile banks across NSCR files with different stems. Pair by occupied tile ranges and verify in-game before editing.
 - references/pipeline.md — tbl.py treats braces around a Japanese word as a control. Encode literal delimiters or style markers as named controls in the table and round-trip them.
+- references/platform-nds.md — Changing the main arena low shifts heap-relative DeSmuME scene flags with it. Read the literal in Lua and apply the delta only to heap addresses.
+- references/pipeline.md — The ADV cursor reserves two cells for a Shift-JIS alias of a five-pixel letter. A CMAP alias alone does not make the string advance by one cell.
+- references/emulator-qa.md — Concurrent yukiji_play, item_buy, music_play and penguin_play runs sometimes stalled after SCENE_OK but before their state writes. Stopping just the stuck local PID let the single-worker retry finish. Require the final log and shot.
+- references/emulator-qa.md — The room menu and character can compete for a touch. Use repeated taps and sample for actual caption ink. A successful smoke and the right room state alone can still give a blank caption.
+- references/emulator-qa.md — scene_states --resume compares timestamps too. Rewriting an identical ROM forced a new 273-scene run even with matching proof hashes.

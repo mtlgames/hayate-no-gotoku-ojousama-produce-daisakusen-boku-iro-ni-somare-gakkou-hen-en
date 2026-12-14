@@ -12,7 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| [Layout](layout.md) | Prior work, header, NitroFS, compression, space | Verified dump map, expansion untested |
+| [Layout](layout.md) | Prior work, header, NitroFS, compression, space | Verified dump map. See marker notes for expansion tests |
+| [Markers](markers.md) | Relocation, font, measured layouts and phase 5 check | Cold boot and glyph evidence |
 | [Text](text.md) | HuneX VM, script and ARM9 ranges, controls, font hook, banner | Verified literal forms and label targets, some token semantics inferred |
 | [Graphics](graphics.md) | Background, sprite and model lettering, title and name-entry proof | Static inventory with provisional source assignments |
 | [Debug](debug.md) | Dispatcher, script selection, submenus, contest variants and viewer | DeSmuME QA fork, state and shot per scene |

@@ -1,0 +1,55 @@
+speaker	none	14	work/states/adv_00_02.png	1 row, centred above body. 70 px starts clear of the flower.
+dialogue	self	30	work/states/adv_00_02.png	3 rows of 150 px at x8. Next cell wraps, prompt at x171.
+narration	self	30	work/markers/narrator.png	3 rows of 150 px at x8 with speaker command omitted.
+choice	self	24	work/markers/choice.png	120 px single row centred in each option. Do not add line codes.
+contest	self	20	work/states/audience.png	3 rows of 100 px by hostess. Preserve even byte pairs and pad before @n.
+greeting	none	18	work/markers/greetings.png	ADV insertions @t @l @T, 90 px within 150 px body.
+map	stored	32	work/states/campus.png	3 rows, 160 px from x13 on left page.
+travel	stored	26	work/markers/travel.png	2 rows, 130 px inside yes/no card.
+battle	none	16	work/states/battle.png	Green strip, x9 to x92. Keep to 80 px.
+move	self	20	work/states/moves.png	100 px in right list before POINT column. Same name repeated in left detail.
+room	none	28	work/markers/room.png	Single 140 px caption at x44 over the character.
+setup	stored	16	work/markers/setup.png	3 rows of 80 px before Back.
+notice	stored	30	work/states/error.png	Error and save message card. 150 px at x20, preserve blank rows.
+category	none	8	work/markers/category.png	40 px inline category in password card.
+name	stored	18	work/states/name.png	2 rows of 90 px clear of keyboard seam.
+password	stored	26	work/markers/password.png	130 px in password popup. Preserve %s rows.
+date	none	16	work/markers/date.png	Save slot x90 to x174, 80 px including punctuation.
+dress	none	20	work/states/dress_shop.png	List 100 px before price, also in coordinate and confirmation.
+dress_info	stored	32	work/states/dress_shop.png	2 rows of 160 px under list.
+training	stored	20	work/states/schedule.png	3 rows of 100 px in lower bubble.
+title	stored	22	work/states/menu.png	3 rows of 110 px before Next.
+item	none	20	work/states/item_shop.png	100 px before price and quantity.
+chapter	stored	20	work/markers/rent.png	100 px first row before WEEK. Store LF before episode.
+move_info	stored	32	work/states/moves.png	3 rows of 160 px below selected move.
+item_info	stored	34	work/states/item_shop.png	2 rows of 170 px at x10 in lower panel.
+pronoun	none	8	work/markers/names.png	ADV @1 @2 each up to 40 px, charged against body width.
+short_name	none	14	work/markers/names.png	ADV @j up to 70 px within body.
+full_name	none	18	work/markers/names.png	ADV @J up to 90 px within body.
+heroine	stored	22	work/markers/heroine.png	3 rows, 110 px above yes/no.
+voice	none	32	work/states/voice.png	160 px to scroll rail, single row.
+music	none	32	work/states/music_play.png	160 px before rail, also now playing.
+gallery	none	32	work/states/gallery.png	160 px within thumbnail caption row.
+contest_value	none	10	work/markers/values.png	50 px each for %d and &0 on same row.
+lady	none	20	work/markers/values.png	@1 substitution on first 100 px row.
+venue	none	20	work/markers/values.png	%a substitution on second 100 px row.
+wireless	stored	28	work/states/download.png	Local waiting card, 140 px in message area.
+network	stored	16	work/states/network.png	3 rows of 80 px before Back.
+data_list	stored	16	work/states/data_list.png	3 rows of 80 px below list.
+banner	stored	28	work/markers/banner.png	3 rows of 140 px in viewer preview only. Firmware metadata checked separately.
+episode	none	10	work/markers/rent.png	Second row after chapter LF, 50 px plus up to 50 px of prefix.
+wear	stored	20	work/states/coordinate.png	List before scroll rail. 100 px.
+dress_buy	stored	20	work/states/dress_buy.png	Confirmation before price. 100 px.
+worn	stored	20	work/states/status.png	Equipped dress. 100 px.
+wear_info	stored	32	work/states/coordinate.png	Detail panel. 2 rows of 160 px.
+dress_buy_info	stored	32	work/states/dress_buy.png	Confirmation panel. 2 rows of 160 px.
+worn_info	stored	32	work/states/status.png	Status detail. 2 rows of 160 px.
+quantity	stored	20	work/states/item_buy.png	Confirmation before owned count. 100 px.
+move_detail	self	20	work/states/appeal.png	Left page selected name. 100 px.
+rental_info	stored	32	work/states/rental.png	Left page below selected move. 3 rows of 160 px.
+rental_list	stored	20	work/states/rental.png	First row ends before WEEK. Follow with LF.
+rental_episode	stored	10	work/states/rental.png	Second row reserves 50 px for series prefix.
+playing	stored	32	work/states/music_play.png	Now playing field above list. 160 px.
+town	stored	32	work/states/town.png	Map detail. 3 rows of 160 px.
+receive	stored	28	work/states/data_receive.png	Local receive card. 140 px.
+save	stored	30	work/states/save_confirm.png	Save confirmation. 150 px.

@@ -1,7 +1,7 @@
 -- HuneX task dispatcher and the built-in script player (mode 11).
 local rd, wr = memory.readdword, memory.writedword
 local function reg(i) return memory.getregister("arm9.r" .. i) end
-local main, task = 0x02213d98, 0x0224d52c
+local main, task, shift
 -- Mode, then touches relative to the task becoming active.
 local SCENES = {
   tutorial={2},
@@ -95,6 +95,10 @@ local function event_id(target)
 end
 
 L.on_exec(0x02023428, function()
+  if not main then
+    shift = rd(0x02009d20)-0x0214f420
+    main, task = 0x02213d98+shift, 0x0224d52c+shift
+  end
   if not warped and reg(0)==main and rd(main+4)==7 and rd(main+8)==0 then
     if mode == 11 and not event then event = event_id(SCENE) end
     wr(main+4, mode)
@@ -160,7 +164,7 @@ L.on_frame(function(n)
       and rd(child+0x274)==scene.move*256+(MOVE_INDEX or 1)
   end
   if SCENE_FLAG then
-    local ok = active and memory.readbyte(SCENE_FLAG)==SCENE_VAL
+    local ok = active and memory.readbyte(SCENE_FLAG+shift)==SCENE_VAL
     if ok ~= last then
       L.log((ok and "SCENE_OK " or "SCENE_FAIL ") .. SCENE .. " frame " .. n)
       last = ok

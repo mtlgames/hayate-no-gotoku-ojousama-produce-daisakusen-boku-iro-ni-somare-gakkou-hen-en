@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| LC_H.NFTR, LC_V.NFTR, LC_VR.NFTR | User's YHQJ dump, NitroFS 1936–1938 | Retail game | No font files distributed | Script and UI | Three CMAP aliases only. All glyphs and metrics come from the user's dump. |

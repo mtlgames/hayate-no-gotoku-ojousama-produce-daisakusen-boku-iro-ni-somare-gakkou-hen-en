@@ -5,6 +5,7 @@ After cloning: `git config core.hooksPath tools/hooks`.
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 build.py`        -> build/hayate_en.nds (checks the dump against `rom.sha1` first)
+- Markers:  `python -X utf8 tools/marker_check.py` rebuilds the diagnostic ROM, refreshes proof shots and checks widths. See `docs/re/markers.md`.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='adv_00_02'" --frames 900 --sheet` (use name and frames from `tools/debug/scenes.tsv`; never ask the user to play to a scene)

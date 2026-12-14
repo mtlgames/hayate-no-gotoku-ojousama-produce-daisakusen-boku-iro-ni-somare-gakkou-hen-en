@@ -67,7 +67,7 @@ def literals(i, data):
         yield {60: "line", 62: "speaker", 154: "choice"}[m[0][1]], m.end()
 
 
-def targets(data):
+def label_slots(data):
     # File-relative label references. 0D's third operand can itself be a variable.
     for op, argc, skip in [(10, 1, 0), (12, 1, 0), (13, 4, 12),
                            (20, 3, 0), (22, 2, 2), (152, 3, 7)]:
@@ -77,7 +77,12 @@ def targets(data):
                 pos += 3
             dest = u32(data, pos)
             assert data[dest] == 35 and data[dest + 1] >= 2, (op, pos, dest)
-            yield op
+            yield op, pos
+
+
+def targets(data):
+    for op, _ in label_slots(data):
+        yield op
 
 
 def scripts(rom, table):

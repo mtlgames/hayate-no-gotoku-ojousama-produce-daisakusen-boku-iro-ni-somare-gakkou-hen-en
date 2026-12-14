@@ -76,10 +76,19 @@ def menus(data, lang):
             kind = "format"
         elif p in (0x12ab38, 0x12acdc):
             kind = "wireless-id"
-        status = "new" if kind == "arm" else "data"
+        # Blank input pad, reserved-name comparisons, network fallback key
+        # and labels beside model paths, outside the display tables.
+        internal = (p in (0x101104, 0x12aab8) or 0x10c054 <= p <= 0x10c088
+                    or 0xf2f00 <= refs[0] <= 0xf30a0)
+        status = "new" if kind == "arm" and not internal else "data"
         rows.append(entry(f"arm:{p:06X}", kind, data[p:end], lang,
                           slots=refs, status=status))
     assert aliases == {0x103001: [0x1ab0c, 0x1abd0], 0x129020: [0xfd7dc]}
+    # A third false match is in a monotone fixed-point table, not a second
+    # pointer to the heroine prompt. Keep the physical record, drop the slot.
+    prompt = next(r for r in rows if r["id"] == "arm:11BEB8")
+    assert prompt["slots"] == [0x11bdf4, 0x11e9c4]
+    prompt["slots"].remove(0x11e9c4)
     # Re-scan every byte alignment. The remaining matches straddle ARM
     # instructions or numeric table entries; don't turn them into write slots.
     unaligned = {m.start() for m in re.finditer(rb"(?=..[\x0f-\x12]\x02)", data, re.S)

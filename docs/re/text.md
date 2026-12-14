@@ -4,6 +4,8 @@ All numbers describing addresses, opcodes or bytes are hex. Counts and NitroFS I
 
 ## Extraction audit
 
+Phase 5 update. See [marker measurements](markers.md) for the 50 data rows, the ignored word at +11E9C4 and the font, substitution and relocation tests. The phase 4 inventory below describes physical coverage before display filtering. The counts still include data.
+
 **Verified** by `python -X utf8 tools/extract.py --check` on the pinned dump. The check writes JSON in a temporary directory, reads it back, reconstructs each framed record and compares complete files including unchanged gaps. Omit `--check` to generate `work/extract/` locally (`--out` changes the destination, `--lang` defaults to `en`). Existing files are verified without rewriting. IDs use original file-relative offsets as in the viewer, banner offsets relative to the icon banner. `max` is a payload byte ceiling, not a window measurement. ARM9 `slots` are decimal ARM9 offsets, not ROM offsets.
 
 - All 31,054 VM records including the extra STAY_DAMAGE variant round trip. The 21 files without display records produce empty lists. No other nonempty framed literal or two-kana run survived masking those records. Elsewhere in NitroFS, five-kana runs or the CP932 names Hayate, Nagi and Maria matched only graphics/model/animation data (RGCN, BMD0, BCA0).

@@ -25,11 +25,14 @@ def test_debug_catalog():
     rom = NintendoDSRom.fromFile(str(DUMP))
     rows = dict(catalog(rom))
     assert Counter(kind for kind, _ in rows.values()) == {
-        "line": 15348, "speaker": 15090, "contest": 294, "choice": 322, "arm": 1859,
+        "line": 15348, "speaker": 15090, "contest": 294, "choice": 322,
+        "arm": 1816, "banner": 6,
     }
     assert all(0 < len(data) <= 251 and b"\0" not in data for _, data in rows.values())
     assert rows["2487:012E"] == ("speaker", "ナギ".encode("cp932"))
     assert b"@n" in rows["arm:101108"][1]
+    assert "arm:129BB4" in rows and "arm:103001" not in rows
+    assert "arm:10C054" not in rows  # compare-only name
 
     table = (ROOT / "tools/debug/scenes.tsv").read_text("utf8")
     scenes = {}

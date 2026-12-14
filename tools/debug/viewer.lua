@@ -7,7 +7,8 @@ local index, installed, ready = 1, false, nil
 local starts, ends = {}, {}
 L.on_frame(function(n)
   local vm = rd(0x02149604)
-  if vm==0 or rd(vm+28)~=1 or rd(0x0224d554)~=5 then return end
+  local shift = rd(0x02009d20)-0x0214f420
+  if vm==0 or rd(vm+28)~=1 or rd(0x0224d554+shift)~=5 then return end
   local base = rd(vm)
   if not installed then
     local p = base
