@@ -382,6 +382,47 @@ def imported(rom, ncgr, part, a, t):
     return conflicts
 
 
+def linear_twin(rom, ncgr, t):
+    """The NCBR beside an OBJ NCGR stores each OAM object's tiles as linear pixel rows (verified on 1364/1365,
+    113/113 objects). Returns (ncbr id, new bytes) from tile array t, or None. Asserts the original matches."""
+    name = rom.filenames.filenameOf(ncgr)
+    twin = rom.filenames.idOf(name.rsplit(".", 1)[0] + ".NCBR")
+    cell = cell_file(rom, ncgr)
+    if twin is None or cell is None or rom.files[ncgr][24] != 255:
+        return None
+    f, g = rom.files[ncgr], rom.files[twin]
+    shallow = not deep(f)
+
+    def flat(f):
+        raw = np.frombuffer(bytes(f), np.uint8, count=int.from_bytes(f[40:44], "little"), offset=48)
+        return np.stack((raw & 15, raw >> 4), 1).reshape(-1) if shallow else raw.copy()
+
+    def objects(tt, out):
+        c = rom.files[cell]
+        count, bounds, start, shift = struct.unpack_from("<HHII", c, 24)
+        step = 16 if bounds else 8
+        start += 24
+        for n in range(count):
+            num, _, first = struct.unpack_from("<HHI", c, start + step*n)
+            for k in range(num):
+                a, b, cc = struct.unpack_from("<HHH", c, start + step*count + first + 6*k)
+                w, h = SHAPES[a >> 14][b >> 14]
+                base = (cc & 1023) << shift
+                if base + w*h > len(tt):
+                    continue
+                img = tt[base:base+w*h].reshape(h, w, 8, 8).transpose(0, 2, 1, 3).reshape(-1)
+                out[base*64:base*64+len(img)] = img
+        return out
+
+    old = flat(g)
+    assert (objects(tiles(f), old.copy()) == old).all(), f"{twin} is not the linear twin of {ncgr}"
+    new = objects(t, old.copy()).astype(np.uint8)
+    data = (new[0::2] & 15) | (new[1::2] << 4) if shallow else new
+    out = bytearray(g)
+    out[48:48+len(data)] = data.tobytes()
+    return twin, bytes(out)
+
+
 def apply(rom):
     """build.py: import every drawn image under gfx/out/."""
     changed = {}
@@ -392,10 +433,22 @@ def apply(rom):
         bad = imported(rom, ncgr, part, np.load(npy), t)
         if bad:
             raise SystemExit(f"{npy}: {len(bad)} conflicting tiles, first {bad[0]}")
+    twins = 0
     for ncgr, t in changed.items():
-        rom.files[ncgr] = put_tiles(rom.files[ncgr], t)
+        old = bytes(rom.files[ncgr])
+        new = put_tiles(rom.files[ncgr], t)
+        lin = linear_twin(rom, ncgr, t)
+        if lin:
+            rom.files[lin[0]] = lin[1]
+            twins += 1
+        # Byte-identical copies under another name (1357 titile_obj_m = 1365 title_obj_m) get the same edit.
+        for i, f in enumerate(rom.files):
+            if i != ncgr and len(f) == len(old) and f[:4] == b"RGCN" and bytes(f) == old:
+                rom.files[i] = bytes(new)
+                twins += 1
+        rom.files[ncgr] = bytes(new)
     if changed:
-        print(f"{len(changed)} graphics files re-imported")
+        print(f"{len(changed)} graphics files re-imported, {twins} identical twins")
 
 
 def main(argv):

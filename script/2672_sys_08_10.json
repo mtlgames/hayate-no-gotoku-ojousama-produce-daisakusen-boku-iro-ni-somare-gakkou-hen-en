@@ -731,7 +731,7 @@
 {"id": "2672:9DC1", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2672:9DDF", "box": "dialogue", "jp": "あなたからのご褒美ですか？@n…例えばどんなものが@nあるんですか？", "en": "", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2672:9E39", "box": "choice", "jp": "バイオリン", "en": "", "max": 24},
-{"id": "2672:9E4D", "box": "choice", "jp": "頭をなでる", "en": "", "max": 24, "same": "2666:A72F"},
+{"id": "2672:9E4D", "box": "choice", "jp": "頭をなでる", "en": "A head pat", "max": 24, "same": "2666:A72F"},
 {"id": "2672:9E61", "box": "choice", "jp": "兵法書（巻物）", "en": "", "max": 24},
 {"id": "2672:9F75", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2672:9F93", "box": "dialogue", "jp": "え！？@n本当ですか！？", "en": "", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},

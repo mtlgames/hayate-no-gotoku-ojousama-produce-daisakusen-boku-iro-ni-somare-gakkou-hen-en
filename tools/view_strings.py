@@ -26,14 +26,16 @@ def catalog(rom):
             extra[key] = (int(n), named == "1")
     for i in range(2487, 2684):
         data = rom.files[i]
-        new = iter(literals(i, data))
-        for kind, old in literals(i, orig.files[i]):
+        olds, news = list(literals(i, orig.files[i])), list(literals(i, data))
+        split = len(news) != len(olds)  # this ROM has extra boxes in this file
+        new = iter(news)
+        for kind, old in olds:
             key = f"{i}:{old:04X}"
             actual, pos = next(new)
             assert kind == actual
             assert data[pos] == 92 and data[pos+1] >= 4
             yield key, (kind, bytes(data[pos+2:pos+data[pos+1]-2]))
-            n, named = extra.get(key, (0, False))
+            n, named = extra.get(key, (0, False)) if split else (0, False)
             for page in range(2, n+2):
                 if named:
                     assert next(new)[0] == "speaker"

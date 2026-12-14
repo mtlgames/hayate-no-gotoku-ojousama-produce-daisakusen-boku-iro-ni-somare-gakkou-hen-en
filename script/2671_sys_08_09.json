@@ -5,7 +5,7 @@
 {"id": "2671:02BE", "box": "dialogue", "jp": "お嬢様コンテスト、@n色んな意味で気合入るわね！", "en": "", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2671:030C", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2671:0320", "box": "dialogue", "jp": "優勝はもちろんだけど…。@n誰よりもお金をかけずに@n勝ち抜くと誓うわ！", "en": "", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
-{"id": "2671:037E", "box": "choice", "jp": "嬉しいです！", "en": "", "max": 24, "same": "2666:030E"},
+{"id": "2671:037E", "box": "choice", "jp": "嬉しいです！", "en": "I'm glad!", "max": 24, "same": "2666:030E"},
 {"id": "2671:0394", "box": "choice", "jp": "神の領域です！", "en": "", "max": 24},
 {"id": "2671:03AC", "box": "choice", "jp": "………はぁ", "en": "", "max": 24},
 {"id": "2671:04C8", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

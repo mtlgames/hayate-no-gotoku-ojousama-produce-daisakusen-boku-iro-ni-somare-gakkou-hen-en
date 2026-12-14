@@ -93,7 +93,10 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 | パトス / Ｐａｔｈｏｓ | Pathos | | a stat carried over from the first game | |
 | 執事 | butler | | | |
 | メイド | maid | | | |
+| メイドさん | maid / Maid-san | | "a maid" in general; "Maid-san" when Ayumu addresses Maria | |
+| 執事さん | butler / Butler-san | | | |
 | 生徒会長 | Student Council President / President | | "President" alone where space is tight or in address | |
+| 生徒会長さん | Student Council President / President | | no -san needed | |
 | 生徒会長の号令 | President's Command | 20 | Hinagiku's move (menu and narration alike) | |
 | マッフィー | Muffy | | Maria's bunny "assassin from hell"; move 行きなさい！マッフィー！！ -> Go! Muffy!! | Maffy |
 | マネーフラッシュ | Money Flash | | Nagi's move | |

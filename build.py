@@ -29,6 +29,8 @@ def build(orig_bytes, mode="english"):
     elif mode == "english":
         from english import apply
         apply(rom)
+        import gfx
+        gfx.apply(rom)  # redrawn graphics text under gfx/out/
     return ndsrom.save(rom, orig_bytes)
 
 

@@ -285,12 +285,12 @@
 {"id": "2654:3CC2", "box": "contest", "jp": "@2の@nお嬢様ポイント奪取は@n失敗か！？", "en": "", "max": 20},
 {"id": "2654:3CFF", "box": "contest", "jp": "ああっ！そして、@n%mが@n組み合わさった！", "en": "", "max": 20},
 {"id": "2654:3D2B", "box": "contest", "jp": "%m@nとの組み合わせで@n効果倍増か！？", "en": "", "max": 20},
-{"id": "2654:3D53", "box": "contest", "jp": "%mが@nアピール効果を@n倍増させるっ！", "en": "", "max": 20},
-{"id": "2654:3D8E", "box": "contest", "jp": "ああっ！そして、@n%nが@n組み合わさった！", "en": "", "max": 20},
-{"id": "2654:3DBA", "box": "contest", "jp": "%n@nとの組み合わせで@n効果倍増か！？", "en": "", "max": 20},
-{"id": "2654:3DE2", "box": "contest", "jp": "%nが@nアピール効果を@n倍増させるっ！", "en": "", "max": 20},
-{"id": "2654:3E1C", "box": "contest", "jp": "おっと、場にいた観客が@nキレイに掃けた！", "en": "", "max": 20},
-{"id": "2654:3E48", "box": "contest", "jp": "これはスゴイ。@n今回は観客全員が@n移動したようです。", "en": "", "max": 20},
-{"id": "2654:3E8C", "box": "contest", "jp": "お嬢様コンテスト@nファイナルの優勝は、@n@1！", "en": "", "max": 20},
-{"id": "2654:3EBC", "box": "contest", "jp": "おめでとうございます！@n@1、@n優勝です！", "en": "", "max": 20}
+{"id": "2654:3D53", "box": "contest", "jp": "%mが@nアピール効果を@n倍増させるっ！", "en": "%m@ndoubles the appeal@neffect!", "max": 20},
+{"id": "2654:3D8E", "box": "contest", "jp": "ああっ！そして、@n%nが@n組み合わさった！", "en": "Ahh! And now@n%n@njoins the combo!", "max": 20},
+{"id": "2654:3DBA", "box": "contest", "jp": "%n@nとの組み合わせで@n効果倍増か！？", "en": "%n@nin the mix! Double@nthe effect?!", "max": 20},
+{"id": "2654:3DE2", "box": "contest", "jp": "%nが@nアピール効果を@n倍増させるっ！", "en": "%n@ndoubles the appeal@neffect!", "max": 20},
+{"id": "2654:3E1C", "box": "contest", "jp": "おっと、場にいた観客が@nキレイに掃けた！", "en": "Whoa, the audience@nout there has@ncleared right out!", "max": 20},
+{"id": "2654:3E48", "box": "contest", "jp": "これはスゴイ。@n今回は観客全員が@n移動したようです。", "en": "This is amazing!@nThe entire audience@nhas moved this time.", "max": 20},
+{"id": "2654:3E8C", "box": "contest", "jp": "お嬢様コンテスト@nファイナルの優勝は、@n@1！", "en": "The Ojousama Contest@nFinal goes to...@n@1", "max": 20},
+{"id": "2654:3EBC", "box": "contest", "jp": "おめでとうございます！@n@1、@n優勝です！", "en": "Congratulations!@n@1@nwins the title!", "max": 20}
 ]

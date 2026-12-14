@@ -28,7 +28,7 @@
 {"id": "2490:05ED", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2490:05F9", "box": "dialogue", "jp": "…………すみません。", "en": "......Sorry.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2490:0635", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2490:0641", "box": "dialogue", "jp": "桂先生にそう言われたら、@nなんだか急に冷めました。", "en": "Hearing that from you, Katsura-sensei, somehow made me cool off all at once.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2490:0641", "box": "dialogue", "jp": "桂先生にそう言われたら、@nなんだか急に冷めました。", "en": "Somehow, hearing you say that, Katsura-sensei, just ruined the moment.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2490:06A9", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2490:06BD", "box": "dialogue", "jp": "なんだとーーー！！", "en": "What was thaaat?!!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2490:06ED", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

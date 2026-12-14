@@ -368,3 +368,133 @@ CG gallery captions (one quote per event CG), contest appeal types and the "-ojo
 System menus (arm) and the DS banner: remaining rival name plates and contest venues, DS wireless and password
 screens for versus data and bonus costumes/voices, save/load/delete notices, the Extras unlock messages (new CGs,
 Hermione added as a selectable young lady), and the banner title.
+
+### b037
+Yukiji route (adv_09). 2597: Valentine's contest pre-match taunts vs each rival (a chocolate-pun duel with Sakuya, Yukiji's plan to be showered with chocolate, money "calling" her). 2598: final-contest pre-match lines (hot-spring bribe offer to Hina, "the world wants money, it wants me").
+2599: space contest win/lose reactions vs every rival (sore-loser kid insults, Saki's bald-wig penalty, Izumi as vice president of the universe, a demand for 30,000 yen), then Yukiji's post-win talk: she won despite accidentally turning it into a space trip, and grudgingly promises to "be careful with spaceships".
+
+### b038
+Yukiji route (adv_09). End of 2599: post-space-contest talks (she drags the butler to a victory drink, gets tired and is touched he worries, wonders if her age makes the win a surprise, a "goddess of luck in space" merch scheme).
+2600: the contest held at a church the day before Valentine's: win/lose lines vs each rival (Isumi offers to be eaten "from the feet", Yukiji refuses to quit booze with a "But I refuse!", yells at the Maria statue), then post-win talks: a flustered Valentine's hint, dozing off on the butler's shoulder, ready-made dinner, bath salts, and socks hung for "Sergeant Valentine" (she's 28).
+2601: final-contest results begin (beats Nagi, cries after losing to Maria, gloats to Hina).
+
+### b039
+Yukiji route (adv_09). 2601: rest of the final-contest win/lose lines (threatens never to repay Hina's loans, "100 yen" bribe to Sakuya, faints at Isumi, chases Saki as the receding Tree, "drink you under the table" at Wataru), then post-final talks: relief that hides sadness at parting, coffee toast, a foot hurt from secret midnight practice, disbelief it is over, happy tears (blows her nose on the butler's clothes), a "problem" she can't name.
+2602: event - she shows off a revealing party-act outfit ("Namahage!"), asks for an opinion (3 choices), wants money for props for a cash-prize party act; learns Beautiful Money!!. 2603 begins: her "Three Principles of Ojousama-hood" and a Valentine's choice.
+
+### b040
+Yukiji route (adv_09). 2603: Valentine's event ends with Yukiji giving the butler squid legs instead of chocolate and feeding them to them; learns Hopeless Sister. 2604: she won a party-act cash prize, drank it all bar-hopping, owes more, demands 5,000 yen (3 choices), breaks a window and dumps the triple bill on the butler.
+2605: Legendary Tree wish - she asks for endless booze and "Give me money!"; the Tree (talking Kansai) refuses and lectures her to live honestly; she calls it a fake Osaka merchant and wails for her money. 2606: losing ending (blames the butler, parts ways). 2607: good ending - she drags the butler along to chase the Golden Tanuki Statue legend. 2608: start of her produce-talk lines (chugging contest, secret appeal trick, "whip the useless butler" move idea, ballet, mahjong, moe, vanishing paychecks).
+
+### b049
+Hermione produce talk, end (2630-2632): he insists gender is decided by the soul and then realises that argues against changing back; looks for easy ways to win (rivals withdrawing, a pro-cheat story proving nothing comes easy); tries a new move "Lovey-Dovey☆Hermione♪" (rejected: Magical★Destroy already has the star).
+He practises dainty poses and a skirt twirl, muses on why his curse is a maid outfit (player suggests a China dress), slips into butler mode ("I will protect you, my lady"), and gets jealous when the player praises the other ladies' femininity.
+
+### b053
+Last contest announcer lines (2654): combo appeals doubling the effect, the audience clearing out, and the Ojousama Contest Final winner announcement.
+Start of slg_test (2658): Nagi's reactions to a lesson/command result, graded from failures (sulking, Eva "I mustn't lose" parody, Char's "not something I care to admit") through average to big successes (boasting, "virtual or real, I'm perfect").
+
+### b054
+slg_test (2658) result reactions continued: Nagi's last boasts ("born and raised well"), then Maria's full set from failures ("A youth gone gray...", "Even a warrior needs rest") to successes (Gundam nod "This apron dress isn't just for show", big-sister dignity, gentle teasing of @p).
+Hinagiku's set begins with her failure reactions (tsundere denial: "I absolutely have not lost!").
+
+### b055
+slg_test (2658) result reactions: Hinagiku's full set, from tsundere denial and vows of revenge (black cats, horoscopes, Utena's eggshell line, Kabbalah) through average to successes (Eva Rei's "I don't know what kind of face I should make", "Effort! Guts! Victory!", pride as Hakuo Academy Student Council President).
+Sakuya's set begins with her failure reactions (comic patter, ends on a solo nori-tsukkomi gag).
+
+### b056
+slg_test (2658) result reactions: rest of Sakuya's set, where she calls @p "you" (Kansai 自分) and herself "your mentor" (師匠). Failures are comic patter (blame the rules, demand a one-liner gag), successes are bragging ("You write it 'perfect,' but you read it 'Sakuya Aizawa'", "Say uncle!").
+Isumi's set begins with her short, polite, spacey failure reactions.
+
+### b057
+Contest day (slg_test, file 2658): Isumi's result reactions, tiered from flops ("Sniff, sniff", Three Kingdoms quips about Ma Su and Kongming's traps) through middling to wins (a "nya~n", her Eight Leaves exorcism move).
+Then Saki's reactions to poor results: defensive excuses, then apologetic resolve ("What will I tell Grandma...?").
+
+### b058
+Contest day (slg_test, file 2658): the rest of Saki's result reactions, poor to perfect; she keeps citing her Grandma, compares wins to perfect ironing and her maid work, and admits she is bad at video games.
+Then Wataru's reactions to poor results: defensive denials ("I'm not crying, dammit!") and a jab that it's no time to talk of rebuilding the Tachibana Group.
+
+### b059
+Contest day (slg_test, file 2658): the rest of Wataru's result reactions, middling to top; brash and defensive, he mentions DVDs, his job as a store manager and rebuilding the Tachibana Group, and asks for "Lord Wataru".
+Then Ayumu's reactions to poor results: blaming the player, stress-eating, and self-pity about being "just a Hamster" whom Hayate-kun will never notice.
+
+### b060
+Contest day (slg_test, file 2658): the rest of Ayumu's result reactions, middling to top; Hamster gags throughout (wanting to be a tiger, "a dwarf hamster... at least a golden", "Hamster aura at full power"), plus food (omurice, celebrating with a big dinner) and disbelief at winning.
+Then Izumi's reactions to poor and middling results: airy, drawn-out excuses ("...Probably", "Tomorrow's a whole new day~").
+
+### b061
+slg_test (2658), end of the per-character result reactions: Izumi's remaining lesson/command result lines (bad,
+so-so, good, great tiers; she brags as the "Class Rep") and Yukiji's set, which comes in several moods (defensive
+tsundere, gloomy, childish, money/booze gags with ten-thousand-yen bills, mahjong, yakitori).
+
+### b062
+slg_test (2658), result reactions continued: rest of Yukiji's tiers in all her moods (serious, analytical, childish,
+loud gambler with yakuman/slot/2ch "god has descended" gags and the "Sake ga Nomeru zo" song), then Hermione's
+bad-to-average tiers (polite, mopey, "I really am a boy", wants to go back to being a boy, blames the curse).
+
+### b063
+slg_test (2658) ends with Hermione's average-to-top result reactions (polite, growing giddy and boastful, "power of
+love"). Then sys_07_00 (2659), Nagi's route: the day before a contest Nagi scouts each rival (Maria, Hinagiku, Sakuya,
+Isumi); each rival has variants by form (bad/normal/top shape), e.g. Sakuya grabs Nagi's memo ("She's no match").
+
+### b064
+sys_07_00 (2659), Nagi's route, continued: Nagi scouts Saki (trips over in "top form"), Wataru (teased about Isumi),
+Ayumu ("power level of five, trash"; sunflower-seed Hamster jabs), Izumi, Yukiji (Katsura-sensei; bribe her with cash;
+eating challenge) and Hermione (bored as a young lady, senses "killing intent"). Then sys_07_01 (2660), Maria's route:
+Maria scouts Nagi (who gloats she surpassed Maria), Hinagiku, Sakuya (demands a gag to relax her) and Isumi (gets lost).
+
+### b065
+Pre-contest scouting ("teki-jou shisatsu") scenes. File 2660: Maria scouts each rival (Isumi, Saki, Wataru, Ayumu,
+Izumi, Yukiji, Hermione); each rival has three variants by relative strength (Maria weaker / even / stronger).
+File 2661 (start): Hinagiku scouts Nagi, Maria, Sakuya and Isumi, same three-variant pattern.
+
+### b066
+Pre-contest scouting, continued. File 2661 (rest): Hinagiku scouts Isumi, Saki, Wataru, Ayumu, Izumi, Yukiji and
+Hermione (weaker / even / stronger variants). File 2662 (start): Ayumu scouts Nagi, Maria, Hinagiku and Sakuya.
+Yukiji calls Hinagiku "Hina-emon"; Izumi plays hero vs "Mysterious Villain Hina-chan".
+
+### b067
+Pre-contest scouting, continued. File 2662 (rest): Ayumu checks on Sakuya, Isumi, Saki, Wataru, Izumi, Yukiji (hung
+over, then cadging free drinks off a coworker's lottery win) and Hermione (wants to turn back into a boy).
+File 2663 (start): Izumi scouts Nagi, Maria, Hinagiku and Sakuya; Izumi calls herself "the Class Rep".
+
+### b068
+Pre-contest scouting, continued. File 2663 (rest): Izumi scouts Sakuya, Isumi, Saki (hides in the grass, Saki trips),
+Wataru, Ayumu, Yukiji (asks Izumi for a loan) and Hermione (Izumi snaps a phone photo).
+File 2664 (start): Yukiji scouts Nagi ("Home visit, you truant!"), Maria (dark aura) and begins with Hinagiku.
+
+### b069
+End of Yukiji's sys_07 (sys_07_09): the day before a contest Yukiji "scouts" each rival's practice (Hinagiku, Sakuya, Isumi, Saki, Wataru, Ayumu, Izumi, Hermione), gets caught, makes up excuses (mirage, ninja mission, cat meow) and vows to win.
+Start of Hermione's sys_07_10: Hayate (as Hermione) runs into Nagi (who flees) and Maria (who praises his scouting) before the contest.
+
+### b070
+Rest of Hermione's sys_07_10: Hayate (as Hermione) scouts each rival the day before a contest (Maria, Hinagiku, Sakuya, Isumi, Saki, Wataru, Ayumu, Izumi, Yukiji); each reacts in character (Wataru's "Debt Butler", Izumi treats it as play, Yukiji wants a viewing fee).
+Start of Nagi's sys_08_00: produce-mode chat at the park with three-way choices (pleased / wonderful / stare) and Nagi's replies.
+
+### b071
+Nagi's sys_08_00 produce talk continues: her replies to the park choices by affection tier, then two question topics with three choices each: "What is an ojousama to you as a butler?" (someone to protect / practically a god -> "Nagi-no-Kami" / not sure) and "Guess what I want you to do right now" (listen / make me laugh / just saying it), each with cold, neutral and fond reactions.
+
+### b072
+Nagi's sys_08_00 produce talk continues with three more question topics and tiered replies: "a butler must be strong" (she wants a reliable butler, admits she'd like to be protected), "if only it were a Butler Contest" (player's turn / disagree / prefer a Maid Contest, cheerleader and moe-maid jabs), and what she'd wish for at the Legendary Tree (money / love / immortality; she doesn't know what love is, finds immortality lonely).
+
+### b073
+Nagi produce talk (sys_08_00). Talk topics: what to wish for on the Legendary Tree (money, love, eternal life:
+"final boss" gag), whether she is glad she entered, rewards for her effort (head pats / an ode / your best smile,
+each with several reactions), and why the butler takes part. The "honored" choice (幸い) feeds Nagi's
+"happy (幸せ) would sound nicer" line 2666:A3AF.
+
+### b074
+Nagi produce talk (sys_08_00), continued. Reactions to the butler's reason for joining (being with her / her
+battles / her growth), then two outing events: a date at the Sanzenin estate's private amusement park (she skips
+rides over height limits) and a tour of Hakuo Academy with choices "follow you to hell" / fake stomachache / work.
+
+### b075
+End of Nagi's produce talk (sys_08_00): school-tour reactions (Shaoze acupressure point gag), then returning a DVD
+to Wataru's video shop ("a treasure trove"; anime, tokusatsu-loving Isumi, BL gag). Maria's produce talk (sys_08_01)
+begins: she enters the Ojousama Contest reluctantly "just this once" but means to win, and asks what an
+"ojousama" means to the butler (one to support / obey absolutely / a maid-san).
+
+### b076
+Maria produce talk (sys_08_01), continued. Reactions to "what is an ojousama to you", a quiz on what Maria wants
+from the butler (help / a playmate / stay by her side), musings on how butlers changed from shadowy servants (a
+"butler comedy" meta choice, her 17-years-old gag, butler cafes), and her remark that a maid contest would be easier.
