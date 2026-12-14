@@ -1,5 +1,8 @@
 # Skill gotchas
 
+- references/graphics.md §Parallel redraws — Under an unattended harness, background graphics agents die when the controller's turn ends: four dispatch rounds saved nothing. Keep the turn alive (poll in the foreground for a per-agent report file the agent writes last) until each one reports. Agents that go silent for 20+ min with no file writes are stuck: stop them and re-dispatch a narrow follow-up from what they saved.
+- references/graphics.md §Edit and re-import — BG screens of one bank import together, so groups that each pass their own check can still exhaust the bank's free tiles in the build (1163): check per bank across all drawn screens, not per image.
+
 - references/emulator-qa.md — DeSmuME QA Lua dword reads missed an unaligned HuneX command at script +13E. Match signatures byte by byte and reserve readdword for aligned fields.
 - references/emulator-qa.md — In parallel QA boots a DeSmuME process occasionally stalled before its first log line. An isolated cold retry worked. Validate the old state and log before using scene_states.py --resume, which checks only the state timestamp against the ROM.
 

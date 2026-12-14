@@ -136,6 +136,8 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 - Shops: Equipped Appeal Video, Rent this video?, Buy this item?, How many to buy?, Use this item?; series logos use the chapter titles in script/arm.json (Ojousama Rangers TsunBuster, The Ojousama Ace, Afternoon Ojousama, Ojousama? Maid Corps, The Strangest Legend)
 - Move videos (vtr): Normal / Special V / Unique (通常/必殺V/固有), Move (ワザ); titles = each move's `en` in script/arm.json
 - Minigames: Tsundere Bell (ツンデレベル), canopy bike (屋形自転車), After All Garden Quest (けっきょく難局庭冒険)
+- Extras minigame titles: Mayanbee, Sanzenin Olympics, After All Garden Quest, Road Fighter Hayate, Haayan, Yie Ar Butler; buttons Select / Back
+- Network: Versus Mode, Manage Data, Send Data, Receive Data, Get Data, Enter Password, Versus Data List, Delete, Send, Receive, Available Spots, Available Partners, Manual / Auto; stance slogans Go all out! / Defense is key! / Stay balanced! / Use your flair!
 - Signs: HAKUO (school gate), VIDEO RENTAL / TACHIBANA (video shop)
 
 ## Decisions from earlier batches

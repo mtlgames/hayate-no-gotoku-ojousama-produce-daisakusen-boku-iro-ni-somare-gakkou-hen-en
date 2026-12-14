@@ -1,0 +1,205 @@
+ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
+1242	s1243	223,113,8,74	EXTRAS MENU	Silkscreen-Bold.ttf	8	34	-	-	16	c	0.95	90	-	0
+1242	s1244	223,98,8,89	MINIGAME MENU	Silkscreen-Bold.ttf	8	34	-	-	16	c	0.95	90	-	0
+1242	s1245	223,71,8,118	SOUND TEST MENU	Silkscreen-Bold.ttf	8	34	-	-	16	c	0.95	90	-	0
+1242	s1246	223,114,8,73	GAME CENTER	Silkscreen-Bold.ttf	8	34	-	-	16	c	0.95	90	-	0
+1247	s1248	223,117,8,70	VOICE MENU	Silkscreen-Bold.ttf	8	34	-	-	16	c	0.95	90	-	0
+1247	s1249	223,129,8,58	CG MENU	Silkscreen-Bold.ttf	8	34	-	-	16	c	0.95	90	-	0
+1247	s1250	223,117,8,70	VOICE MENU	Silkscreen-Bold.ttf	8	34	-	-	16	c	0.95	90	-	0
+1247	s1251	223,129,8,58	CG MENU	Silkscreen-Bold.ttf	8	34	-	-	16	c	0.95	90	-	0
+1252	s1253	223,116,8,71	BGM MENU	Silkscreen-Bold.ttf	8	34	-	-	16	c	0.95	90	-	0
+1261	s1262	222,38,17,110		MochiyPopOne-Regular.ttf	11	24	-	-	255	c	1	90	-	0
+1261	s1262	198,38,16,52		MochiyPopOne-Regular.ttf	11	24	-	-	255	c	1	90	-	0
+1261	s1262	173,38,16,52		MochiyPopOne-Regular.ttf	11	24	-	-	255	c	1	90	-	0
+1261	s1262	147,38,16,110		MochiyPopOne-Regular.ttf	11	24	-	-	255	c	1	90	-	0
+1261	s1262	118,90,16,72		MochiyPopOne-Regular.ttf	11	24	-	-	255	c	1	90	-	0
+1261	s1262	94,90,16,72		MochiyPopOne-Regular.ttf	11	24	-	-	255	c	1	90	-	0
+1261	s1262	102,3,23,43		MochiyPopOne-Regular.ttf	8	88	-	-	242	c	1	90	-	0
+1261	s1262	18,4,43,115		MochiyPopOne-Regular.ttf	8	24	-	-	255	c	1	90	-	0
+1261	s1262	25,119,32,7		MochiyPopOne-Regular.ttf	8	24	-	-	255	c	1	90	-	0
+1261	s1262	222,39,17,96	Previous BGM	MochiyPopOne-Regular.ttf	11	24	-	-	-	c	1	90	-	0
+1261	s1262	198,39,16,33	Play	MochiyPopOne-Regular.ttf	11	24	-	-	-	c	1	90	-	0
+1261	s1262	173,39,16,35	Stop	MochiyPopOne-Regular.ttf	11	24	-	-	-	c	1	90	-	0
+1261	s1262	147,39,16,68	Next BGM	MochiyPopOne-Regular.ttf	11	24	-	-	-	c	1	90	-	0
+1261	s1262	118,91,16,58	Play All	MochiyPopOne-Regular.ttf	11	24	-	-	-	c	1	90	-	0
+1261	s1262	94,91,16,36	Loop	MochiyPopOne-Regular.ttf	11	24	-	-	-	c	1	90	-	0
+1261	s1262	102,3,23,43	Tap to\nswitch	MochiyPopOne-Regular.ttf	8	88	-	-	-	c	1	90	-	0
+1261	s1262	18,6,43,112	Plug in headphones\nand BGM plays on\neven with the DS\nclosed!	Silkscreen-Regular.ttf	8	24	-	-	-	c	1	90	-	2
+1252	s1253	200,8,11,67	NOW PLAYING	Silkscreen-Bold.ttf	8	16	-	-	34	c	0.95	90	-	0
+1264	c0	0,0,32,144	Sound Test	MochiyPopOne-Regular.ttf	13	105	110	104	0	c	1	90	-	0
+1264	c1	0,0,32,80	CG Gallery	MochiyPopOne-Regular.ttf	13	68	79	65	0	c	0.8	90	-	0
+1264	c2	0,0,32,104	Minigames	MochiyPopOne-Regular.ttf	13	66	79	65	0	c	1	90	-	0
+1264	c3	0,0,37,144	Sound Test	MochiyPopOne-Regular.ttf	13	121	126	120	-	c	1	90	c16:1	0
+1264	c4	0,0,37,144	CG Gallery	MochiyPopOne-Regular.ttf	13	84	95	81	-	c	0.8	90	c16:1	0
+1264	c5	0,0,37,144	Minigames	MochiyPopOne-Regular.ttf	13	82	95	81	-	c	1	90	c16:1	0
+1264	c6	0,0,37,145	Sound Test	MochiyPopOne-Regular.ttf	13	105	110	104	-	c	1	90	under	0
+1264	c7	0,0,37,144	CG Gallery	MochiyPopOne-Regular.ttf	13	68	79	65	-	c	0.8	90	under	0
+1264	c8	0,0,37,144	Minigames	MochiyPopOne-Regular.ttf	13	66	79	65	-	c	1	90	under	0
+1265	c0	0,0,32,80	Mayanbee	MochiyPopOne-Regular.ttf	13	132	136	137	0	c	0.88	90	-	0
+1265	c1	0,0,32,136	Sanzenin Olympics	MochiyPopOne-Regular.ttf	13	68	79	65	0	c	0.85	90	-	0
+1265	c2	0,0,32,152	After All Garden Quest	MochiyPopOne-Regular.ttf	12	130	136	137	0	c	0.72	90	-	0
+1265	c3	0,0,24,168	Road Fighter Hayate	MochiyPopOne-Regular.ttf	13	66	79	65	0	c	0.9	90	-	0
+1265	c4	0,0,24,72	Haayan	MochiyPopOne-Regular.ttf	13	102	110	104	0	c	1	90	-	0
+1265	c5	0,0,32,152	Yie Ar Butler	MochiyPopOne-Regular.ttf	13	98	110	104	0	c	0.92	90	-	0
+1265	c6	7,45,24,77	Mayanbee	MochiyPopOne-Regular.ttf	13	148	152	153	-	c	0.88	90	c33:1	0
+1265	c7	6,18,24,134	Sanzenin Olympics	MochiyPopOne-Regular.ttf	13	84	95	81	-	c	0.85	90	c33:1	0
+1265	c8	6,9,24,148	After All Garden Quest	MochiyPopOne-Regular.ttf	12	146	152	153	-	c	0.72	90	c33:1	0
+1265	c9	5,4,24,162	Road Fighter Hayate	MochiyPopOne-Regular.ttf	13	82	95	81	-	c	0.9	90	c33:1	0
+1265	c10	7,56,24,64	Haayan	MochiyPopOne-Regular.ttf	13	118	126	120	-	c	1	90	c33:1	0
+1265	c11	5,11,24,146	Yie Ar Butler	MochiyPopOne-Regular.ttf	13	114	126	120	-	c	0.92	90	c33:1	0
+1265	c12	7,45,22,77	Mayanbee	MochiyPopOne-Regular.ttf	13	132	136	137	-	c	0.88	90	under	0
+1265	c13	6,18,22,134	Sanzenin Olympics	MochiyPopOne-Regular.ttf	13	68	79	65	-	c	0.85	90	under	0
+1265	c14	6,9,22,148	After All Garden Quest	MochiyPopOne-Regular.ttf	12	130	136	137	-	c	0.72	90	under	0
+1265	c15	6,4,22,162	Road Fighter Hayate	MochiyPopOne-Regular.ttf	13	66	79	65	-	c	0.9	90	under	0
+1265	c16	6,56,22,64	Haayan	MochiyPopOne-Regular.ttf	13	102	110	104	-	c	1	90	under	0
+1265	c17	5,11,22,146	Yie Ar Butler	MochiyPopOne-Regular.ttf	13	98	110	104	-	c	0.92	90	under	0
+1265	c18	7,45,24,77	Mayanbee	MochiyPopOne-Regular.ttf	13	132	136	137	-	c	0.88	90	c34:2	0
+1265	c19	6,18,24,134	Sanzenin Olympics	MochiyPopOne-Regular.ttf	13	68	79	65	-	c	0.85	90	c34:2	0
+1265	c20	6,9,24,148	After All Garden Quest	MochiyPopOne-Regular.ttf	12	130	136	137	-	c	0.72	90	c34:2	0
+1265	c21	5,4,24,162	Road Fighter Hayate	MochiyPopOne-Regular.ttf	13	66	79	65	-	c	0.9	90	c34:2	0
+1265	c22	7,56,24,64	Haayan	MochiyPopOne-Regular.ttf	13	102	110	104	-	c	1	90	c34:2	0
+1265	c23	5,11,24,146	Yie Ar Butler	MochiyPopOne-Regular.ttf	13	98	110	104	-	c	0.92	90	c34:2	0
+1266	c6	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1266	c6	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1266	c6	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1266	c6	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1266	c7	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1266	c7	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1266	c7	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1266	c7	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	27	20	-	-	c	0.85	90	-	0
+1266	c8	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1266	c8	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1266	c8	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1266	c8	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1266	c9	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1266	c9	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1266	c9	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1266	c9	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1266	c10	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1266	c10	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1266	c10	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1266	c10	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	27	20	-	-	c	0.85	90	-	0
+1266	c11	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1266	c11	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1266	c11	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1266	c11	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1267	c12	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1267	c12	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1267	c12	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1267	c12	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1267	c13	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1267	c13	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1267	c13	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1267	c13	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	27	20	-	-	c	0.85	90	-	0
+1267	c14	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1267	c14	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1267	c14	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1267	c14	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1267	c15	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1267	c15	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1267	c15	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1267	c15	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1267	c16	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1267	c16	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1267	c16	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1267	c16	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	27	20	-	-	c	0.85	90	-	0
+1267	c17	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1267	c17	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1267	c17	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1267	c17	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1268	c12	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1268	c12	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1268	c12	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1268	c12	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1268	c13	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1268	c13	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1268	c13	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1268	c13	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	27	20	-	-	c	0.85	90	-	0
+1268	c14	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1268	c14	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1268	c14	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1268	c14	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1268	c15	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1268	c15	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1268	c15	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1268	c15	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1268	c16	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1268	c16	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1268	c16	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1268	c16	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	27	20	-	-	c	0.85	90	-	0
+1268	c17	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1268	c17	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1268	c17	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1268	c17	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1269	c6	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1269	c6	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1269	c6	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1269	c6	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1269	c7	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1269	c7	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1269	c7	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1269	c7	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	27	20	-	-	c	0.85	90	-	0
+1269	c8	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1269	c8	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1269	c8	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1269	c8	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1269	c9	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1269	c9	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1269	c9	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1269	c9	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1269	c10	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1269	c10	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1269	c10	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1269	c10	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	27	20	-	-	c	0.85	90	-	0
+1269	c11	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1269	c11	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1269	c11	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1269	c11	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1270	c36	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1270	c36	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1270	c36	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1270	c36	8,4,18,40	Select	MochiyPopOne-Regular.ttf	11	107	100	-	-	c	0.85	90	-	0
+1270	c37	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1270	c37	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1270	c37	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1270	c37	8,4,18,40	Select	MochiyPopOne-Regular.ttf	11	107	100	-	-	c	0.85	90	-	0
+1270	c38	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1270	c38	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1270	c38	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1270	c38	8,4,18,40	Select	MochiyPopOne-Regular.ttf	11	123	116	-	-	c	0.85	90	-	0
+1270	c39	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1270	c39	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1270	c39	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1270	c39	8,4,18,40	Back	MochiyPopOne-Regular.ttf	11	107	100	-	-	c	0.85	90	-	0
+1270	c40	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1270	c40	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1270	c40	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1270	c40	8,4,18,40	Back	MochiyPopOne-Regular.ttf	11	107	100	-	-	c	0.85	90	-	0
+1270	c41	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1270	c41	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1270	c41	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1270	c41	8,4,18,40	Back	MochiyPopOne-Regular.ttf	11	123	116	-	-	c	0.85	90	-	0
+1265	c24	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1265	c24	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1265	c24	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1265	c24	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1265	c25	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1265	c25	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1265	c25	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1265	c25	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	27	20	-	-	c	0.85	90	-	0
+1265	c26	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1265	c26	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1265	c26	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1265	c26	8,4,20,40	Select	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1265	c27	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1265	c27	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1265	c27	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1265	c27	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
+1265	c28	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1265	c28	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1265	c28	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1265	c28	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	27	20	-	-	c	0.85	90	-	0
+1265	c29	7,9,22,32		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	under	0
+1265	c29	16,3,12,7		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1265	c29	16,40,12,5		MochiyPopOne-Regular.ttf	11	0	-	-	0	c	1	90	-	0
+1265	c29	8,4,20,40	Back	MochiyPopOne-Regular.ttf	11	11	4	-	-	c	0.85	90	-	0
