@@ -6,7 +6,6 @@
   fill "ink:a,b,c[:dN]" (a row with empty text, listed first): erase every pixel of the rect whose palette index
                        is a, b or c (grown by N pixels, default 0) and inpaint the hole from its neighbours,
                        so the English is drawn over the plate's own shading instead of a flat colour.
-
     python -X utf8 tools/gfx_plate.py draw|check GROUP
 """
 import sys
@@ -56,9 +55,13 @@ def inpaint(a, mask):
 
 
 def erase(a, rect, spec):
+    return inpaint(a, erase_mask(a, rect, spec))
+
+
+def erase_mask(a, rect, spec):
     parts = spec[4:].split(":")
     idxs = [int(v) for v in parts[0].split(",")]
-    grow = int(parts[1][1:]) if len(parts) > 1 else 0
+    grow = next((int(p[1:]) for p in parts[1:] if p.startswith("d")), 0)
     x, y, w, h = map(int, rect.split(","))
     mask = np.zeros(a.shape, bool)
     mask[y:y + h, x:x + w] = np.isin(a[y:y + h, x:x + w], idxs)
@@ -68,7 +71,7 @@ def erase(a, rect, spec):
         grown = np.zeros(a.shape, bool)
         grown[y:y + h, x:x + w] = g[y:y + h, x:x + w]
         mask = grown
-    return inpaint(a, mask)
+    return mask
 
 
 def remap_rows(rom, ncgr, part, a):
@@ -126,6 +129,13 @@ def _draw_rows(rom, ncgr, part, rows):
         scell = rom.files[gfx.cell_file(rom, sn)]
         (sx, sy), (tx, ty) = gfx.blocks_obj(scell, int(src[1:]))[3], gfx.blocks_obj(cell, int(part[1:]))[3]
         dx, dy = (sx - tx, sy - ty) if sn == ncgr else (0, 0)  # a borrowed plate is aligned by the image corner
+        if sn == ncgr:
+            # cells that share plate tiles line up on those tiles (town OK/Yes: same tiles, origins 1 px apart)
+            mine = {b_[2]: (b_[0], b_[1]) for b_ in gfx.layout(rom, ncgr, part)[0]}
+            for x_, y_, tile, *_ in gfx.layout(rom, ncgr, src)[0]:
+                if tile in mine and tile:
+                    dx, dy = mine[tile][0] - x_, mine[tile][1] - y_
+                    break
         a = np.zeros_like(idx)
         for yy, xx in zip(*np.nonzero(b)):
             if 0 <= yy + dy < a.shape[0] and 0 <= xx + dx < a.shape[1]:

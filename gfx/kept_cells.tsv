@@ -1,0 +1,6 @@
+# OBJ cells left undrawn although they share changed tiles with a drawn cell (tools/phase6_check.py): ncgr<TAB>cells<TAB>why
+# Checked by rendering each cell (2026-12-15); the bank import keeps an undrawn cell's look, moving the drawn cell instead.
+1264	c16	blank orange plate, no lettering (shares the plate tiles of the drawn Extras buttons)
+1265	c33,c34	blank brown and dark plates, no lettering
+1365	c1,c2	blank title-menu button plates (c10-c14 draw over a recoloured c1)
+1365	c4	TOUCH START, already English in the original

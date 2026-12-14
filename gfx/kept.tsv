@@ -2,6 +2,25 @@
 # Merged from the graphics agents' work/gfx/kept_<group>.tsv (2026-12-14). Phase 8 cold-boot shots re-check these.
 433,435,438,463,465,468,488,1439,1441,1444,1471,1491,1494,1496,1499,1501,1519,1529,1539,1544,1546	cg_env: event CG art with no legible Japanese at native size (book spines, blurred magazine cover, tiny vending labels; NOTE BOOKS already English)
 371,386,400,411,549,555,683,687,689,695,749,751,759,761,764,766,768,777,779,781	crests_env: no Japanese lettering (crowns, ribbons, stage art, church interiors, unreadable watermark rim; STADIUM already English)
-871	setup: tilted ゴゴゴ rumble SFX tiled as a pale overlay, no wording (eff_bg_014 has no NCLR stem match)
 56,62,78,81,116,164	tex: costume emblems and patterns with no readable wording
-1955,1958,1960,1969,1971	tex: in-world effect props (pseudo-script slip, glyphless magic circle, decorative talisman seal, numeral ring, 酒 flask seal)
+1955,1958	tex: no text: pseudo-script squiggles on a device screen (1955), glyphless magic circle (1958)
+1960,1969	tex: in-world occult props kept as art, decision D8 (ofuda talisman with seal script and 悪霊退散; spinning ring of formal numerals 壱弐参…拾)
+1150,1206,965	network: MESSAGE / ERROR headings already English, no Japanese (work/gfx/done/f_network.md)
+1153	network: signal-strength icons only, no text
+1240	network: unlock overlay art, no text (f_network.md)
+1367,1369	boot/title: the game's own title logo (sub-screen logo sprites 1367, Today tiger screen 1369), kept under D5 and the graphics brief; the small lines beside it are Latin copyright text
+887	ending: the game's logo and Latin copyright/credit lines only (end_bg1, screens 888/889); checked 2026-12-15
+1119	names: MESSAGE panel, already English
+1129,1131	names: kana keyboard layouts the player types with (graphics brief keeps them)
+1334,1339	schedule: PRODUCE / SCHEDULE already English, Latin watermark, stat icons without text
+1298,1302,1305	save: NO DATA / MESSAGE already English (work/gfx/done/save_charsel.md)
+614	audience: crowd sprites and gauge bars only (272 cells checked 2026-12-15), no text
+643	contest: screen 644 tiles render as noise with every palette and no bank shows text (f_contest_ending_adv.md); its row siblings 637,639,641 are redrawn; Phase 8 shots re-check
+962	ending: 139 chibi sprite cells, no Japanese (964 holds the options and is redrawn)
+224,225	adventure: bars, bubbles and gauge only, no Japanese
+1283	shops: rental video "WATARIX": title c0 and cover c1 are Latin already (the RENTED stamps c3-c13 are redrawn in gfx/shops.tsv)
+986,997,1026	minigames: lettering already Latin (TOUCH START, GO!, READY, TIME UP!, GOOD!/NORMAL/BAD, digits) (work/gfx/done/minigames.md)
+1257	extras: only the Latin bubbles O / MA / KE on character art
+254,269,272,278,281,287,290,311,314,317,323	rooms_env: room art with no text or only illegible 2-7 px signs and scrawl (work/gfx/done/rooms_crests.md, row 88)
+335,344,347,350,353,356,359,395,423	rooms_env: the game's own title logo (335) and shop/park art with no text or illegible 2-3 px signs (rooms_crests.md, row 89)
+1047,1048,1050,1051,1056,1057,1071,1072,1081,1082,1084,1085	cg_env: map backdrops: smudge-sized signs, 5 px nameplates, GAME CENTER already English, stage curtain without text (work/gfx/done/cg_env.md)

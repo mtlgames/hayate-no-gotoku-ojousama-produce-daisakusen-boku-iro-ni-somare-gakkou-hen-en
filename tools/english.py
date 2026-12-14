@@ -24,11 +24,20 @@ def english():
     return out
 
 
+def _shown_en(pages, group):
+    lines = []
+    for page in pages:
+        for row in page:
+            lines.append("".join("W" * textfit.token_width(v, group) if k == "tok" else v
+                                 for k, v in textfit.pieces(row)))
+    return r"\n".join(lines)
+
+
 def apply(rom):
     tl = english()
     insert.fonts(rom)
     stats = {"rows": 0, "boxes": 0}
-    extra = []
+    extra, manifest = [], []
     for path in sorted(SOURCE.glob("*.json")):
         bank = path.stem.split("_")[0]
         data = rom.arm9 if bank == "arm" else rom.iconBanner if bank == "banner" else rom.files[int(bank)]
@@ -38,11 +47,17 @@ def apply(rom):
         name = None  # the speaker literal last set in this file: re-sent before each extra box
         for r in rows:
             e = tl.get(r["id"])
-            if r.get("status") == "data" or markers.group(r) == "data":
+            g = markers.group(r)
+            if r.get("status") == "data" or g == "data":
                 continue
+            pages = textfit.layout(e["en"], g) if e else [[r["jp"]]]
+            jp_s, en_s = markers.shown(r["jp"], g), _shown_en(pages, g)
+            for j, box in enumerate((g, *markers.ALSO.get(g, ())), 1):
+                ident = r["id"] if j == 1 else f"{r['id']}#{j}"
+                manifest.append(f"{ident}\t{box}\t{jp_s}\t{en_s}\n")
             if bank == "banner":
                 if e:
-                    text = "\n".join(row for row in textfit.layout(e["en"], "banner")[0])
+                    text = "\n".join(row for row in pages[0])
                     replacements.append((r, text.encode("utf-16le")))
                 continue
             if bank == "arm":
@@ -70,6 +85,8 @@ def apply(rom):
                 rom.iconBanner = insert.banner(data, replacements)
         else:
             rom.files[int(bank)] = insert.scenario(int(bank), data, replacements)
+    assert stats["rows"] == len(tl), f"inserted {stats['rows']} of {len(tl)} English rows"
     (ROOT / "build").mkdir(exist_ok=True)
-    (ROOT / "build/extra_boxes.tsv").write_text("".join(extra), "utf8")  # read by tools/view_strings.py
+    (ROOT / "build/extra_boxes.tsv").write_text("".join(extra), "utf8", newline="\n")  # read by tools/view_strings.py
+    (ROOT / "build/text.tsv").write_text("".join(manifest), "utf8", newline="\n")  # read by scripts/boxes.py
     print(f"{stats['rows']} English rows inserted, {stats['boxes']} extra boxes")

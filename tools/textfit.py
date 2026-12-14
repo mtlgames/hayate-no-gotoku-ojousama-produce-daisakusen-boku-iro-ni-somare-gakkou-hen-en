@@ -235,4 +235,6 @@ def encode_arm(en, group):
     text = "\n".join(rows)
     if group == "chapter" and len(rows) == 1:  # the episode suffix follows on row two
         text += "\n"
+    elif group == "chapter" and en.endswith(" "):  # "...TsunBuster Chapter 1": the suffix shares row two
+        text += " "
     return text.encode("cp932")

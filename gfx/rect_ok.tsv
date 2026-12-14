@@ -1,0 +1,108 @@
+# ncgr_part<TAB>check<TAB>why: gfx_rects.py failures reviewed on diff sheets (original | redraw | changed-outside mask), 2026-12-15
+202_raw	outside	adventure: 6 px of the map-label ink; art intact
+612_c0	outside	audience: 2 px of the SWAP plate edge; art intact
+612_c1	outside	audience: 2 px of the SWAP plate edge; art intact
+612_c2	outside	audience: 2 px of the SWAP plate edge; art intact
+657_c0	spill	contest: 1-px ink-fix rows touch the plate's rim; diff sheet shows no Japanese left
+657_c1	spill	contest: 1-px ink-fix rows touch the plate's rim; diff sheet shows no Japanese left
+657_c2	spill	contest: 1-px ink-fix rows touch the plate's rim; diff sheet shows no Japanese left
+657_c3	spill	contest: 1-px ink-fix rows touch the plate's rim; diff sheet shows no Japanese left
+657_c4	spill	contest: 1-px ink-fix rows touch the plate's rim; diff sheet shows no Japanese left
+657_c5	spill	contest: 1-px ink-fix rows touch the plate's rim; diff sheet shows no Japanese left
+657_c6	spill	contest: 1-px ink-fix rows touch the plate's rim; diff sheet shows no Japanese left
+657_c7	spill	contest: 1-px ink-fix rows touch the plate's rim; diff sheet shows no Japanese left
+657_c8	spill	contest: 1-px ink-fix rows touch the plate's rim; diff sheet shows no Japanese left
+657_c9	spill	contest: 1-px ink-fix rows touch the plate's rim; diff sheet shows no Japanese left
+657_c10	spill	contest: 1-px ink-fix rows touch the plate's rim; diff sheet shows no Japanese left
+897_s898	outside	ending: credit lines repainted on the black card; no art lost
+894_s900	outside	ending: credit lines repainted on the black card; no art lost
+901_s906	spill	ending: credit text columns end against the next column's art; no Japanese left
+923_s957	spill	ending: credit text columns end against the next column's art; no Japanese left
+923_s957	outside	ending: credit lines repainted on the black card; no art lost
+927_s959	outside	ending: credit lines repainted on the black card; no art lost
+1252_s1253	outside	extras: 8 px of the NOW PLAYING band edge; art intact
+1022_s1024	outside	minigames: frame edge beside Rewards; art intact
+1155_c16	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1155_c18	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1155_c19	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1155_c21	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1155_c23	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1155_c25	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1155_c26	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1179_c52	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1179_c54	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1179_c55	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1179_c57	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1179_c59	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1179_c61	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1179_c62	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1219_c9	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1219_c11	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1219_c12	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1219_c14	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1219_c16	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1219_c18	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1219_c19	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1223_c17	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1223_c19	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1223_c20	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1223_c22	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+971_c0	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+971_c1	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+971_c2	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+971_c7	spill	network: button rim shares the lettering's outline colour; diff sheet shows no Japanese left
+1103_c14	outside	room: plate caps / weekday cells repainted 1-2 px past the rect; art intact
+1103_c15	outside	room: plate caps / weekday cells repainted 1-2 px past the rect; art intact
+1103_c16	outside	room: plate caps / weekday cells repainted 1-2 px past the rect; art intact
+1103_c35	outside	room: plate caps / weekday cells repainted 1-2 px past the rect; art intact
+1103_c36	outside	room: plate caps / weekday cells repainted 1-2 px past the rect; art intact
+1103_c37	outside	room: plate caps / weekday cells repainted 1-2 px past the rect; art intact
+1099_s1105	outside	room: plate caps / weekday cells repainted 1-2 px past the rect; art intact
+1100_s1106	outside	room: plate caps / weekday cells repainted 1-2 px past the rect; art intact
+1101_s1107	outside	room: plate caps / weekday cells repainted 1-2 px past the rect; art intact
+1342_s1344	outside	schedule: title-band edge repainted by the stat rows; art intact
+1350_s1351	outside	schedule: title-band edge repainted by the stat rows; art intact
+246_c10	spill	setup: 1-2 px ink-fix rows beside the button rim; no Japanese left
+246_c12	spill	setup: 1-2 px ink-fix rows beside the button rim; no Japanese left
+246_c42	spill	setup: 1-2 px ink-fix rows beside the button rim; no Japanese left
+246_c43	spill	setup: 1-2 px ink-fix rows beside the button rim; no Japanese left
+246_c44	spill	setup: 1-2 px ink-fix rows beside the button rim; no Japanese left
+246_c47	outside	setup: 1-3 px of plate edge repainted; art intact
+246_c48	outside	setup: 1-3 px of plate edge repainted; art intact
+246_c49	outside	setup: 1-3 px of plate edge repainted; art intact
+242_s245	outside	setup: 1-3 px of plate edge repainted; art intact
+1275_s1276	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
+1275_raw	outside	shops: 1 px of trait-bar lettering ascenders/descenders past the 12-px rects; art intact
+1319_s1322	spill	shops: panel edge in the lettering colour; no Japanese left
+1281_c0	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
+1281_c1	outside	shops: 1-2 px of video-cover title outline past the text rect; art intact
+1284_c1	outside	shops: 1-2 px of video-cover title outline past the text rect; art intact
+1285_c1	outside	shops: "Legend" lettering extends slightly past the inner rect onto the cover margin; art intact
+1293_c23	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
+1293_c24	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
+1293_c25	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
+1293_c26	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
+1293_c27	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
+1293_c28	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
+1293_c29	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps); art intact
+1293_c30	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps); art intact
+1293_c31	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps); art intact
+1293_c64	outside	shops: tilted "RENTED" stamp interior repainted by gfx_shops draw_stamp; frame intact
+1323_c23	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
+1323_c24	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
+1323_c25	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
+1323_c29	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps); art intact
+1323_c30	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps); art intact
+1323_c31	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps); art intact
+1323_c49	outside	shops: round category icon repainted by gfx_shops paint_circles; border intact
+1323_c50	outside	shops: round category icon repainted by gfx_shops paint_circles; border intact
+1323_c51	outside	shops: round category icon repainted by gfx_shops paint_circles; border intact
+1323_c52	outside	shops: round category icon repainted by gfx_shops paint_circles; border intact
+1323_c53	outside	shops: round category icon repainted by gfx_shops paint_circles; border intact
+1323_c54	outside	shops: round category icon repainted by gfx_shops paint_circles; border intact
+1323_c55	outside	shops: round category icon repainted by gfx_shops paint_circles; border intact
+1323_c56	outside	shops: round category icon repainted by gfx_shops paint_circles; border intact
+1323_c57	outside	shops: small category tag repainted by gfx_shops paint_circles; border intact
+1323_c58	outside	shops: small category tag repainted by gfx_shops paint_circles; border intact
+1971_eff_obj_039	outside	tex: SAKE seal ring drawn 1 px past the rect; art intact
+233_s234	outside	tutorial: location tags ROOM/YARD/HALL repainted past the rect edge; art intact

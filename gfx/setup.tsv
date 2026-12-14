@@ -2694,3 +2694,9 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 871	s872	64,8,16,64	RUMBLE	MochiyPopOne-Regular.ttf	12	1	-	-	-	c	1	90	-	0
 871	s872	64,120,16,64	RUMBLE	MochiyPopOne-Regular.ttf	12	1	-	-	-	c	1	90	-	0
 871	s872	136,96,16,64	RUMBLE	MochiyPopOne-Regular.ttf	12	1	-	-	-	c	1	90	-	0
+843	c45	0,0,16,48	Tsundere	MochiyPopOne-Regular.ttf	10	38	33	47	0	c	0.7	90	-	0
+843	c46	0,0,16,40	Lively	MochiyPopOne-Regular.ttf	10	45	33	47	0	c	0.9	90	-	0
+843	c47	0,0,16,40	Lovely	MochiyPopOne-Regular.ttf	10	56	49	63	0	c	0.85	90	-	0
+843	c48	0,0,16,40	Cool	MochiyPopOne-Regular.ttf	10	62	49	63	0	c	1	90	-	0
+843	c49	0,0,16,40	Moe	MochiyPopOne-Regular.ttf	10	71	65	79	0	c	1	90	-	0
+843	c50	0,0,16,40	Mystic	MochiyPopOne-Regular.ttf	10	77	65	79	0	c	0.85	90	-	0

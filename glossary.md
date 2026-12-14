@@ -56,7 +56,7 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 白皇学院 | Hakuo Academy / Hakuo | | "Hakuo" alone only in tight venue fields (Hakuo Grand Hall, D8) | Hakuoh |
+| 白皇学院 | Hakuo Academy / Hakuo | | "Hakuo" alone only in tight venue fields (Hakuo Grand Hall) | Hakuoh |
 | 三千院家 | Sanzenin family / Sanzenin mansion | | | |
 | ナギナギランド | Naginagi Land | | | |
 
@@ -86,7 +86,7 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 | おまけモード | Extras Mode | | matches the title button "Extras" | Bonus Mode |
 | 天の声 | Announcer | | | |
 | 白皇学院　講堂 | Hakuo Academy Hall | 20 | venue | |
-| 白皇学院　大講堂 | Hakuo Grand Hall | 20 | venue (D8) | |
+| 白皇学院　大講堂 | Hakuo Grand Hall | 20 | venue | |
 | イベントステージ | Event Stage | | venue | |
 | マヤの宇宙船 | Maya's Spaceship | | venue | |
 | アレクサンマルコ教会 | Alexan Marco Church | | venue | |
@@ -123,6 +123,7 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 | プロデュース | produce | | the game's verb: you produce a young lady | |
 | プロデュースコマンド | Produce Command | | | |
 | アピール | appeal | | contest action | |
+| けっきょく難局庭冒険 | After All Garden Quest | | minigame title (Extras, hints, voice and music lists) | Antic Garden Adventure |
 | ファン | fans | | | |
 | 観客 | audience | | | |
 

@@ -10,6 +10,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gfx  # noqa: E402
+import gfx_plate  # noqa: E402  (fill "ink:..." inpaint erase, for the rental video covers 1280-1285 c1)
+
+gfx.draw_rows = gfx_plate._draw_rows  # the erase only: gfx_plate's BG palette-row remap would recolour 1275_s1276
 
 PALETTES = {
     1275: "Bg/rentalshop_bg.NCLR", 1277: "Bg/rentalshop_bg.NCLR",

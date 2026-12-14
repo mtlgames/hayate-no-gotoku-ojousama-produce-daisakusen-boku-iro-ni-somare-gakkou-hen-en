@@ -1,0 +1,18 @@
+# Critical/Important batch-review findings not taken as suggested (tools/review_ledger.py): report<TAB>id<TAB>why
+b015-b016	2534:0808	"Makin' bank?" keeps the Osaka greeting a playful, slangy call (もうかりまっか): the joke's tone over the literal "How's business?" (translation default: jokes keep their punch)
+b015-b016	2535:07CE	as 2534:0808 (the same greeting, shouted)
+b051-b052	2654:056B	suggestion drops the glossary term 観客 -> audience (batches.py fix --dry: glossary); kept "White audience has no type! Any kind of lady is fine!", which says the same
+b051-b052	2654:05FA	suggestion drops the glossary term 観客 -> audience; "Yellow audience are fans of &0 ladies!" kept, same meaning
+b051-b052	2654:066D	as 2654:05FA (green)
+b051-b052	2654:06E2	as 2654:05FA (light blue)
+b051-b052	2654:0757	as 2654:05FA (blue)
+b051-b052	2654:07D0	as 2654:05FA (pink)
+b051-b052	2654:0847	as 2654:05FA (purple)
+b051-b052	2654:0B96	suggestion needs 5 rows in a 3-row box (batches.py fix --dry); kept "@1 / %1 / (butler) right side!", which names the same pair and side
+b051-b052	2654:0BC5	as 2654:0B96 (left side)
+b106-b107	arm:1038E8	suggestion drops the glossary term アピール -> appeal ("Flaunt"); "Appeal" is the game's verb for the contest action throughout the menus
+b106-b107	arm:10391C	as arm:1038E8 (lovely)
+b106-b107	arm:103B58	as arm:1038E8 (moe)
+b106-b107	arm:103EA0	as arm:1038E8 (cool)
+b106-b107	arm:103F80	as arm:1038E8 (mystic)
+b110-b111	arm:1297A0	suggestion needs 2 rows in a 1-row music-list slot; "Heartbeat That Burns Me Out!" keeps the 燃え尽きるほど (burn out) battle-cry wording and fits

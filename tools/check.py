@@ -18,8 +18,7 @@ def run(cmd):
 def main():
     rc = run([sys.executable, "-X", "utf8", "-m", "pytest", "-q", "tests"])
     if (ROOT / "script").is_dir():
-        # While translation is in progress: every shipped English line passes. Phase 7 adds `lint` (complete).
-        rc = rc or run([sys.executable, "-X", "utf8", "tools/batches.py", "check"])
+        rc = rc or run([sys.executable, "-X", "utf8", "tools/batches.py", "lint"])
         rc = rc or run([sys.executable, "-X", "utf8", "tools/script_tool.py", "sync", "--check"])
     sys.exit(rc)
 

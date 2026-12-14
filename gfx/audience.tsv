@@ -113,7 +113,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 623	s624	57,209,6,113	go, to the stars! Make	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
 623	s624	49,209,5,148	a space  fantasy! Every girl	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
 623	s624	41,209,5,131	is tomorrow's ojousama!?	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
-625	s626	155,200,13,88		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	155,200,13,128		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
 625	s626	168,200,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
 625	s626	168,208,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
 625	s626	168,216,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
@@ -125,7 +125,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 625	s626	168,264,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
 625	s626	168,272,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
 625	s626	168,280,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
-625	s626	155,203,13,72	Hakuo Hall	MochiyPopOne-Regular.ttf	12	239	-	-	-	c	0.9	90	-	0
+625	s626	155,203,13,120	Hakuo Academy Hall	MochiyPopOne-Regular.ttf	12	239	-	-	-	c	0.8	90	-	0
 625	s626	76,203,12,23		MochiyPopOne-Regular.ttf	10	239	-	-	181	c	1	90	-	0
 625	s626	76,205,12,19	Info	MochiyPopOne-Regular.ttf	10	239	-	-	-	c	0.9	90	-	0
 625	s626	38,208,37,168		Silkscreen-Regular.ttf	8	1	-	-	237	c	1	90	-	0

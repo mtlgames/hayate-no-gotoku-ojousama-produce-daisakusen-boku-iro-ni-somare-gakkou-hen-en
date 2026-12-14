@@ -60,6 +60,7 @@ def objects(t, cell):
             w, h = (((1,1),(2,2),(4,4),(8,8)), ((2,1),(4,1),(4,2),(8,4)),
                     ((1,2),(1,4),(2,4),(4,8)))[a >> 14][b >> 14]
             i = (c & 1023) << shift
+            i = i >> 1 if a & 0x2000 else i  # 8 bpp: tile names count 32-byte units, the tiles are 64 bytes
             if i + w*h > len(t):
                 continue
             used.update(range(i, i+w*h))

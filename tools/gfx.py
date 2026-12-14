@@ -34,6 +34,12 @@ ROOT = Path(__file__).resolve().parents[1]
 FONTS = ROOT / "fonts"
 GFX = ROOT / "gfx"
 PALETTES = {}  # ncgr id -> NCLR path where the stem rule picks the wrong one (verify the colours in-game)
+# OBJ NCGRs whose tiles are stale: the game draws the screen in 3D from the linear NCBR twin, laid out by the
+# NCER (object at base*64, rows of w*8 pixels). rom_files() rebuilds these NCGRs' tiles from the NCBR, so every
+# tool draws on the art the game shows and linear_twin() writes it back exactly. 1063/1062 is the town map
+# (verified in-game 2026-12-15: blanking 1063 changes nothing; blanking 1062 empties the map; the NCGR still has
+# older label art and 決定 where the NCBR has the MESSAGE box, OK and Next Day buttons).
+ADOPT_TWINS = {1063}
 SHAPES = (((1, 1), (2, 2), (4, 4), (8, 8)), ((2, 1), (4, 1), (4, 2), (8, 4)), ((1, 2), (1, 4), (2, 4), (4, 8)))
 
 
@@ -44,14 +50,53 @@ def rom_files():
     return rom
 
 
+def adopt_twins(rom):
+    """ADOPT_TWINS: rebuild each NCGR's tiles from its NCBR twin, object by object through the NCER (the NCGR grows
+    when the NCBR's objects reach past its end). Raises if two objects disagree about a tile."""
+    for ncgr in sorted(ADOPT_TWINS):
+        name = rom.filenames.filenameOf(ncgr)
+        twin = rom.filenames.idOf(name.rsplit(".", 1)[0] + ".NCBR")
+        f, g, c = rom.files[ncgr], rom.files[twin], rom.files[cell_file(rom, ncgr)]
+        if deep(f):
+            raise SystemExit(f"adopt_twins: {ncgr} is 8 bpp, only 4 bpp twins are handled")
+        raw = np.frombuffer(bytes(g), np.uint8, count=int.from_bytes(g[40:44], "little"), offset=48)
+        lin = np.stack((raw & 15, raw >> 4), 1).reshape(-1)
+        t = tiles(f)
+        count, bounds, start, shift = struct.unpack_from("<HHII", c, 24)
+        step = 16 if bounds else 8
+        start += 24
+        got = {}
+        for n in range(count):
+            num, _, first = struct.unpack_from("<HHI", c, start + step*n)
+            for k in range(num):
+                a, b, cc = struct.unpack_from("<HHH", c, start + step*count + first + 6*k)
+                w, h = SHAPES[a >> 14][b >> 14]
+                base = (cc & 1023) << shift
+                if (base + w*h) * 64 > len(lin):
+                    continue
+                seg = lin[base*64:(base + w*h)*64].reshape(h, 8, w, 8).transpose(0, 2, 1, 3).reshape(-1, 8, 8)
+                for j in range(w*h):
+                    if base + j in got and not (got[base + j] == seg[j]).all():
+                        raise SystemExit(f"adopt_twins: {twin} gives tile {base + j} of {ncgr} two contents")
+                    got[base + j] = seg[j]
+        if got and max(got) >= len(t):
+            t = np.concatenate([t, np.zeros((max(got) + 1 - len(t), 8, 8), t.dtype)])
+        for tile, px in got.items():
+            t[tile] = px
+        rom.files[ncgr] = bytes(put_tiles(f, t))
+
+
 def resize_cells(rom):
     """gfx/cells.tsv `ncgr<TAB>cell<TAB>like<TAB>reason`: OBJ cell `cell` takes the OAM geometry and size attribute
     of cell `like` of the same NCER (e.g. a longer label slot), over blank tiles appended to the NCGR, keeping
     its own palette row. Draw the cell afterwards as usual; gfx.rom_files() and apply() run this first."""
     path = GFX / "cells.tsv"
-    if getattr(rom, "_cells_resized", False) or not path.is_file():
+    if getattr(rom, "_cells_resized", False):
         return
     rom._cells_resized = True
+    adopt_twins(rom)
+    if not path.is_file():
+        return
     for line in path.read_text("utf8").splitlines():
         c = line.split("\t")
         if line.startswith("#") or len(c) < 3 or not c[0].strip().isdigit():
@@ -145,6 +190,18 @@ def blocks_bg(screen):
     return out, w, h
 
 
+def obj_tile(attr0, attr2, shift):
+    """First NCGR tile of an OAM entry. The tile name counts 32-byte units (times the 1D boundary), so an 8 bpp
+    entry (attr0 bit 13), whose tiles are 64 bytes, starts at half that (the rental video titles 1280-1285)."""
+    unit = (attr2 & 1023) << shift
+    return unit >> 1 if attr0 & 0x2000 else unit
+
+
+def obj_name(deep8, tile, shift):
+    """The OAM tile name (10 bits) that makes an entry start at NCGR tile `tile`: obj_tile's inverse."""
+    return ((tile << 1) if deep8 else tile) >> shift
+
+
 def blocks_obj(cell, n):
     count, bounds, start, shift = struct.unpack_from("<HHII", cell, 24)
     step = 16 if bounds else 8
@@ -157,7 +214,7 @@ def blocks_obj(cell, n):
         y = (a & 255) - 256 if a & 128 else a & 255
         x = (b & 511) - 512 if b & 256 else b & 511
         hf, vf = (bool(b & 4096), bool(b & 8192)) if not a & 256 else (False, False)
-        base = (c & 1023) << shift
+        base = obj_tile(a, c, shift)
         for ty in range(h):
             for tx in range(w):
                 sx = (w-1-tx) if hf else tx
@@ -446,7 +503,7 @@ def imported_obj(rom, ncgr, part, a, t):
 
 
 def obj_entries(cell, n):
-    """OAM entries of cell n, topmost first: [(file offset of attr2, x, y, w, h, hf, vf, pal, base tile)],
+    """OAM entries of cell n, topmost first: [(file offset of attr2, x, y, w, h, hf, vf, pal, base tile, 8 bpp)],
     x/y relative to the cell's top-left (as blocks_obj and render place them)."""
     count, bounds, start, shift = struct.unpack_from("<HHII", cell, 24)
     step = 16 if bounds else 8
@@ -460,7 +517,7 @@ def obj_entries(cell, n):
         y = (a & 255) - 256 if a & 128 else a & 255
         x = (b & 511) - 512 if b & 256 else b & 511
         hf, vf = (bool(b & 4096), bool(b & 8192)) if not a & 256 else (False, False)
-        out.append([off + 4, x, y, w, h, hf, vf, c >> 12, (c & 1023) << shift])
+        out.append([off + 4, x, y, w, h, hf, vf, c >> 12, obj_tile(a, c, shift), bool(a & 0x2000)])
     if out:
         x0, y0 = min(e[1] for e in out), min(e[2] for e in out)
         for e in out:
@@ -471,7 +528,7 @@ def obj_entries(cell, n):
 
 def obj_tiles_of(e):
     """[(tile, x, y)] for one OAM entry: each 8x8 block's tile and where its top-left lands in the cell."""
-    _, x, y, w, h, hf, vf, _, base = e
+    _, x, y, w, h, hf, vf, _, base = e[:9]
     out = []
     for ty in range(h):
         for tx in range(w):
@@ -704,13 +761,13 @@ def _solve_obj_bank(rom, ncgr, orig, shallow, cell, layouts, targets, drawn, str
     for ents, _ in layouts.values():
         for e in ents:
             referenced |= {tl for tl, _, _ in obj_tiles_of(e)}
-    unit = 1 << shift
     pools = [[k for k in range(1, len(orig)) if k not in referenced and not orig[k].any()],
              [k for k in range(1, len(orig)) if k not in referenced and orig[k].any()]]
     report = {"evicted": len(evicted), "appended": 0, "reused_unreferenced": 0}
 
-    def take(count):
+    def take(count, deep8):
         nonlocal t
+        unit = max(1, (1 << shift) >> 1) if deep8 else 1 << shift  # tiles one OAM tile name step covers
         for pool in pools:
             have = set(pool)
             for s in pool:
@@ -720,7 +777,7 @@ def _solve_obj_bank(rom, ncgr, orig, shallow, cell, layouts, targets, drawn, str
                     report["reused_unreferenced"] += count
                     return s
         start = len(t) + (-len(t)) % unit
-        if (start >> shift) > 1023:  # the OAM tile name has 10 bits
+        if obj_name(deep8, start, shift) > 1023:  # the OAM tile name has 10 bits
             return None
         report["appended"] += start + count - len(t)
         t = np.concatenate([t, np.zeros((start + count - len(t), 8, 8), t.dtype)])
@@ -734,15 +791,15 @@ def _solve_obj_bank(rom, ncgr, orig, shallow, cell, layouts, targets, drawn, str
         for tile, _, _ in obj_tiles_of(e):
             o = orig[tile].astype(np.int32) if tile < len(orig) else np.zeros((8, 8), np.int32)
             content.append(pick(mine[tile], o) if tile in mine else o.astype(np.uint8))
-        key = (e[3], e[4], b"".join(c.tobytes() for c in content))
+        key = (e[3], e[4], e[9], b"".join(c.tobytes() for c in content))
         if key not in made:
-            made[key] = take(len(content))
+            made[key] = take(len(content), e[9])
             if made[key] is None:
                 return [(None, 0, 0, f"{part}: no room left in the bank's 1024 OAM tile names")], None, t, report, set()
             for q, c in enumerate(content):
                 t[made[key] + q] = c
         word = struct.unpack_from("<H", cell, e[0])[0]
-        struct.pack_into("<H", cell, e[0], (word & ~1023) | (made[key] >> shift))
+        struct.pack_into("<H", cell, e[0], (word & ~1023) | obj_name(e[9], made[key], shift))
     failing = set()
     for part, (_, shape) in layouts.items():
         got = compose_obj(t, obj_entries(cell, int(part[1:]))[0], shape, shallow)
@@ -794,16 +851,18 @@ def banks_verified(ncgr):
     return banks.is_file() and any(line.split("\t")[1:2] == [str(ncgr)] for line in banks.read_text("utf8").splitlines())
 
 
-def import_bg(rom, ncgr, images, t):
+def import_bg(rom, ncgr, images, t, keep_own=True):
     """Re-tile the BG screens `images` ({part: image values}) drawn with bank ncgr, writing into tile array t.
 
-    Unchanged blocks keep their tile. A changed block points at a tile that already holds its pixels (any flip)
+    Unchanged blocks keep their tile. A changed block keeps its own tile when only changed blocks showed it
+    (the game rewrites some map cells to their original tile number at run time). Otherwise it points at a tile that already holds its pixels (any flip)
     and that nothing rewrites, or gets a tile from the pool: tiles that only the changed blocks of these screens
     showed, plus tiles no known screen shows (bg_parts) that are blank. Returns (conflicts, {screen id: bytes})."""
     f = rom.files[ncgr]
     shallow = not deep(f)
     orig = tiles(f)
     n = len(t)
+    backup = t.copy()
     refs = {}  # tile -> number of block uses that stay (other screens, unchanged blocks)
     changed_refs = set()
     layouts = {}
@@ -853,6 +912,18 @@ def import_bg(rom, ncgr, images, t):
             else:
                 px = (new % 256).astype(np.uint8)
             key = px.tobytes()
+            if keep_own and tile in pool and 0 < tile < n:
+                # Keep the block's own tile when only changed blocks used it: the game pokes some cells back to
+                # their original tile number at run time (status_bg_s Details/Outfit), so that tile must hold
+                # the new pixels. Store them under the entry's original flips.
+                own = px[:, ::-1] if hf else px
+                own = own[::-1] if vf else own
+                pool.remove(tile)
+                t[tile] = own
+                if not (hf or vf):
+                    fresh.setdefault(key, tile)
+                struct.pack_into("<H", scr, 36 + 2*k, tile | (1024 if hf else 0) | (2048 if vf else 0) | (pal << 12))
+                continue
             if key in known:
                 nt, nhf, nvf = known[key]
             elif key in fresh:
@@ -866,6 +937,9 @@ def import_bg(rom, ncgr, images, t):
                 continue
             struct.pack_into("<H", scr, 36 + 2*k, nt | (1024 if nhf else 0) | (2048 if nvf else 0) | (pal << 12))
         screens[sid] = bytes(scr)
+    if conflicts and keep_own:  # own tiles cost the bank its sharing: pack tightly instead
+        t[:] = backup
+        return import_bg(rom, ncgr, images, t, keep_own=False)
     return conflicts, screens
 
 
@@ -933,7 +1007,7 @@ def linear_twin(rom, ncgr, t, old_cell=None):
             for k in range(num):
                 a, b, cc = struct.unpack_from("<HHH", c, start + step*count + first + 6*k)
                 w, h = SHAPES[a >> 14][b >> 14]
-                base = (cc & 1023) << shift
+                base = obj_tile(a, cc, shift)
                 if base + w*h > len(tt):
                     continue
                 img = tt[base:base+w*h].reshape(h, w, 8, 8).transpose(0, 2, 1, 3).reshape(-1)

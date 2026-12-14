@@ -1,7 +1,8 @@
 """gfx.py for the contest group (also used by room): empty OBJ cells export as blank, exp_bg10/11 (637, 639) borrow
 contest_exp_bg_s.NCLR for the preview, and the `base` column accepts `under:cN[:row]` = the shared (plate) tiles of
 ANOTHER cell cN of the same NCGR, placed by OAM origin, optionally recoloured to palette row `row`. Use it when the
-cell's own plate tiles are also its lettering tiles (so plain `under` keeps Japanese).
+cell's own plate tiles are also its lettering tiles (so plain `under` keeps Japanese). A `+own` suffix
+(`under:c2+own`, `under:c2:1+own`) limits the plate to the rows' rects and keeps the cell's own art outside them.
 Usage: python -X utf8 tools/gfx_contest.py export|draw|check ... (same arguments as tools/gfx.py)."""
 import sys
 from pathlib import Path
@@ -61,8 +62,11 @@ def draw_rows(rom, ncgr, part, rows):
     # Rows with an `under:`/`plate:` base: paint the plate first, then run the remaining rows through the original.
     plain = []
     plate = None
+    own = False
     for r in rows:
         b = str(r.get("base", ""))
+        if b.endswith("+own"):
+            own, b = True, b[:-4]
         if b.startswith("under:"):
             bits = b.split(":")
             plate = _under_other(rom, ncgr, part, bits[1], int(bits[2]) if len(bits) > 2 else None)
@@ -77,7 +81,16 @@ def draw_rows(rom, ncgr, part, rows):
     def render(rom_, n, p):
         img_, idx, blocks = orig_render(rom_, n, p)
         if p == part and n == ncgr:
-            idx = plate.copy()
+            if not own:
+                return img_, plate.copy(), blocks
+            # `+own`: the plate replaces the cell only inside the rows' rects; outside them the cell keeps its own
+            # art (the shading band of 729 c1). Not for cells whose own plate has another outline (655 c8 No) or
+            # whose lettering runs past the rect (838 Start): those take the whole plate.
+            inside = np.zeros(idx.shape, bool)
+            for r in rows:
+                x, y, w, h = (int(v) for v in r["rect"].split(","))
+                inside[max(y, 0):y + h, max(x, 0):x + w] = True
+            idx = np.where(inside, plate, idx)
         return img_, idx, blocks
 
     gfx.render = render

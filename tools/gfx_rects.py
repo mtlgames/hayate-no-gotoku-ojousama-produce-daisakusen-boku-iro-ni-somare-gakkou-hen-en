@@ -87,7 +87,8 @@ def check_group(group, rom, ok, out=print):
 
 def main(argv):
     groups = argv or sorted(p.stem for p in gfx.GFX.glob("*.tsv")
-                            if p.stem not in ("kept", "banks", "pairs", "cells", "rect_ok", "vtr"))
+                            if p.stem not in ("kept", "kept_cells", "banks", "pairs", "cells", "rect_ok", "vtr")
+                            and p.read_text("utf8").split("\t", 1)[0].lstrip("#").strip() == "ncgr")
     rom = gfx.rom_files()
     ok = reviewed()
     fails = sum(check_group(g, rom, ok) for g in groups)
