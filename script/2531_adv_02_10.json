@@ -1,6 +1,6 @@
 [
 {"id": "2531:014F", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2531:0167", "box": "dialogue", "jp": "…………。@nまたもらっちゃったわ…", "en": "......I got more of them again...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2531:0167", "box": "dialogue", "jp": "…………。@nまたもらっちゃったわ…", "en": "...More chocolate already...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2531:01A1", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2531:01B9", "box": "dialogue", "jp": "確かバレンタインって、@n女の子が男の子にチョコを@n渡すイベントのはずだけど…", "en": "Valentine's is supposed to be the day girls give chocolate to boys, but...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2531:022F", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
@@ -16,7 +16,7 @@
 {"id": "2531:0449", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2531:0459", "box": "dialogue", "jp": "そうですよね…", "en": "I know...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2531:0473", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2531:0483", "box": "dialogue", "jp": "本当は……私から……@nあげたい相手が出来れば、@nいいんですけど……。", "en": "Really, I wish... I had someone I wanted to give chocolate to myself...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2531:0483", "box": "dialogue", "jp": "本当は……私から……@nあげたい相手が出来れば、@nいいんですけど……。", "en": "I wish... I had someone I wanted to give chocolate to...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2531:04DF", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2531:04ED", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2531:0503", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

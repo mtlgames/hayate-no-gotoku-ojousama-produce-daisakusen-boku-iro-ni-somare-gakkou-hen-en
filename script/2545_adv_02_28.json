@@ -22,7 +22,7 @@
 {"id": "2545:0549", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2545:0561", "box": "dialogue", "jp": "あれは別に、@n威張ってるわけじゃなくて、@nただ……。", "en": "That's not me being bossy, it's just...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2545:05B1", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2545:05C9", "box": "dialogue", "jp": "生徒会長として、@nみんなの先頭に立って、@nいろいろって言う……。", "en": "As Student Council President, I stand at the front of everyone and do all sorts of...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2545:05C9", "box": "dialogue", "jp": "生徒会長として、@nみんなの先頭に立って、@nいろいろって言う……。", "en": "As Student Council President, I have to take the lead and, well...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2545:062F", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2545:0647", "box": "dialogue", "jp": "……な、なんで@n私がこんな@n言い訳みたいなこと…！！", "en": "...Wh-why am I making excuses like this...!!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2545:06AF", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
@@ -88,11 +88,11 @@
 {"id": "2545:135B", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2545:1373", "box": "dialogue", "jp": "とにかくいいの！@n私は今の自分が@n気に入ってるんだから。", "en": "Anyway, never mind! I like myself the way I am.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2545:13E4", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2545:13FC", "box": "dialogue", "jp": "……何か、ちょっと、@n気だるいみたいな……その。", "en": "...I'm feeling kind of, a little, listless... you know.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2545:13FC", "box": "dialogue", "jp": "……何か、ちょっと、@n気だるいみたいな……その。", "en": "...I feel a little sluggish, I guess... Um...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2545:1438", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2545:1448", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
 {"id": "2545:147A", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2545:1492", "box": "dialogue", "jp": "……あ、アンニュイって@nいうか…。", "en": "...Like, ennui, or something...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2545:14E4", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2545:14FC", "box": "dialogue", "jp": "…な、なんか恥ずかしく@nなってきたわね。@nもう気だるいのはやめよ、やめ！", "en": "...Th-this is getting kind of embarrassing. No more listlessness, that's it!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
+{"id": "2545:14FC", "box": "dialogue", "jp": "…な、なんか恥ずかしく@nなってきたわね。@nもう気だるいのはやめよ、やめ！", "en": "...Th-this is embarrassing. That's it! I'm done feeling sluggish!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
 ]

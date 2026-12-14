@@ -52,7 +52,7 @@
 {"id": "2546:0BD5", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2546:0BED", "box": "dialogue", "jp": "別に好きであなたに、@n協力しているんじゃないのよ？", "en": "It's not like I'm helping you because I want to, okay?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2546:0C37", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2546:0C4F", "box": "dialogue", "jp": "だから！@nあなたがあんまり頼むから、@n仕方なく……。", "en": "I said! You begged me so much that I had no choice...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2546:0C4F", "box": "dialogue", "jp": "だから！@nあなたがあんまり頼むから、@n仕方なく……。", "en": "Look! You kept begging me, so I had no choice...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2546:0CAB", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2546:0CC3", "box": "dialogue", "jp": "別に？　優しいとか、@nそういうんじゃないのよ。@nただちょっと……その……。", "en": "What? It's not that I'm kind or anything like that. It's just, um... well...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2546:0D3D", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
@@ -62,7 +62,7 @@
 {"id": "2546:0E1C", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2546:0E34", "box": "dialogue", "jp": "生徒会長と@n両立するなんてすごい？", "en": "It's amazing I can do that and be Student Council President too?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2546:0E76", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2546:0E8E", "box": "dialogue", "jp": "あら、@nこのぐらいは当然よ。", "en": "Oh, this much is only natural.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2546:0E8E", "box": "dialogue", "jp": "あら、@nこのぐらいは当然よ。", "en": "Oh, that's nothing special.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2546:0EBE", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2546:0ED6", "box": "dialogue", "jp": "あなたも何か@nスポーツでも@nやればいいのに。", "en": "You should take up a sport or something too.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2546:0F2A", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
@@ -110,5 +110,5 @@
 {"id": "2546:1704", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2546:1714", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
 {"id": "2546:1744", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2546:175C", "box": "dialogue", "jp": "疲れてるのよね。@n……きっと。", "en": "I must be tired. ...Surely.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
+{"id": "2546:175C", "box": "dialogue", "jp": "疲れてるのよね。@n……きっと。", "en": "I'm just tired. ...That must be it.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
 ]

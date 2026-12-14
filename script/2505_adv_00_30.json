@@ -22,7 +22,7 @@
 {"id": "2505:05DD", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2505:0601", "box": "dialogue", "jp": "そんなわけだから、@n変な誤解はするなよ。", "en": "So that's how it is. Don't get any weird ideas.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:0663", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2505:0677", "box": "dialogue", "jp": "アニメの魔法少女が@n使いそうな必殺技なんて、@n面白そうじゃないか？", "en": "Wouldn't a special move like an anime magical girl's be fun?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2505:0677", "box": "dialogue", "jp": "アニメの魔法少女が@n使いそうな必殺技なんて、@n面白そうじゃないか？", "en": "Wouldn't it be fun to have a special move straight out of a magical girl anime?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:06CF", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2505:06E3", "box": "dialogue", "jp": "もちろんステッキは必須だぞ。", "en": "A wand is a must, of course.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:0721", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
@@ -48,7 +48,7 @@
 {"id": "2505:0B6E", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2505:0B82", "box": "dialogue", "jp": "「私の右手が輝き叫ぶ！@n唸れ、必殺の…！」", "en": "\"My right hand glows and cries out! Roar, my deadly...!\"", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:0BC4", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2505:0BD8", "box": "dialogue", "jp": "とか言ってもキャラ違いだろう？@nそんなスポ根キャラじゃないし。", "en": "Even if I said that, it's not my character, right? I'm not some sports-drama hothead.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2505:0BD8", "box": "dialogue", "jp": "とか言ってもキャラ違いだろう？@nそんなスポ根キャラじゃないし。", "en": "That'd be totally out of character for me, wouldn't it? I'm not some hot-blooded sports anime hero.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:0C2E", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2505:0C52", "box": "dialogue", "jp": "…ん？@nそれはスポーツじゃない？", "en": "...Hm? That's not a sport?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:0C98", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
@@ -88,11 +88,11 @@
 {"id": "2505:1355", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2505:1369", "box": "dialogue", "jp": "未来の私の姿を@n見せてやりたいものだ。", "en": "and show you what I'll look like in the future.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:13C2", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2505:13D6", "box": "dialogue", "jp": "おまえは私のどこらへんが@n怖がりだと言うのだ？", "en": "What part of me is a scaredy-cat, exactly?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2505:13D6", "box": "dialogue", "jp": "おまえは私のどこらへんが@n怖がりだと言うのだ？", "en": "What exactly makes you think I'm a scaredy-cat?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:141C", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2505:1440", "box": "dialogue", "jp": "夜、一人で眠れないところ…？", "en": "That I can't sleep alone at night...?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:1482", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2505:1496", "box": "dialogue", "jp": "そ、それはいまのうちだけだ。@nそのうち一人でも全然@n大丈夫になるんだからなっ！", "en": "Th-that's only for now. Someday I'll be totally fine on my own!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2505:14F0", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2505:1504", "box": "dialogue", "jp": "そんな疑うような目で@n私を見るなっ！", "en": "Don't look at me with those doubtful eyes!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"}
+{"id": "2505:1504", "box": "dialogue", "jp": "そんな疑うような目で@n私を見るなっ！", "en": "Don't give me that look! You don't believe me, do you?!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"}
 ]

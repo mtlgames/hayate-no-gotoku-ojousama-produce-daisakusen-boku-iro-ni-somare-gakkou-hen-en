@@ -6,7 +6,7 @@
 {"id": "2501:021D", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2501:0239", "box": "dialogue", "jp": "別に悔しいなどと@n思ってないって言ってるだろ！", "en": "I told you, I'm not frustrated or anything!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2501:027F", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2501:02AB", "box": "dialogue", "jp": "でも、悔しいわけじゃないが…。", "en": "But, it's not that I'm frustrated, but...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2501:02AB", "box": "dialogue", "jp": "でも、悔しいわけじゃないが…。", "en": "It's not that I'm upset about losing, but...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2501:02E7", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2501:0313", "box": "dialogue", "jp": "…おまえには@n申し訳ないと思ってる…。", "en": "...I do feel bad about letting you down...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2501:0351", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

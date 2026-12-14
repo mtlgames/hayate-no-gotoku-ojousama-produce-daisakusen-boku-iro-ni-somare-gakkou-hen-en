@@ -34,7 +34,7 @@
 {"id": "2574:0755", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2574:0783", "box": "dialogue", "jp": "…う、うれしくないです…。", "en": "...I-I'm not happy about this...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2574:07BB", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2574:07C5", "box": "dialogue", "jp": "ハヤ太君のおかげで、@n最近はいじめたい人の気持ちが@nなんとなくわかってきたよ～♪", "en": "Thanks to you, Hayata-kun, lately I kinda get how people who like bullying feel~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2574:07C5", "box": "dialogue", "jp": "ハヤ太君のおかげで、@n最近はいじめたい人の気持ちが@nなんとなくわかってきたよ～♪", "en": "Thanks to you, Hayata-kun, I'm starting to see why people wanna pick on someone~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2574:0835", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2574:0853", "box": "dialogue", "jp": "もう勘弁してくださいよ～！", "en": "Please, give me a break already~!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2574:0883", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

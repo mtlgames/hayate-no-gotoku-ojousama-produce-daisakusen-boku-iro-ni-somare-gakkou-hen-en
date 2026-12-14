@@ -1,6 +1,6 @@
 [
 {"id": "2576:0454", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2576:045E", "box": "dialogue", "jp": "ここであったが６回目！@nいざ勝負♪", "en": "Here we meet for the sixth time! En garde♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2576:045E", "box": "dialogue", "jp": "ここであったが６回目！@nいざ勝負♪", "en": "For the sixth time,@nwe meet at last! En garde♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2576:04A0", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2576:04B4", "box": "dialogue", "jp": "それを言うなら@n「百年目」じゃないか？", "en": "Isn't the line \"After a hundred years, we meet at last\"?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2576:04E6", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
@@ -32,7 +32,7 @@
 {"id": "2576:0890", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
 {"id": "2576:08A4", "box": "dialogue", "jp": "バレンタインやなー。", "en": "It's Valentine's, huh.", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2576:08C4", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2576:08CE", "box": "dialogue", "jp": "そうだね～。@nそんな日に闘うなんて、@nバレンタイン少佐もご立腹だね。", "en": "Sure is~. Fighting on a day like this, Major Valentine must be furious.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2576:08CE", "box": "dialogue", "jp": "そうだね～。@nそんな日に闘うなんて、@nバレンタイン少佐もご立腹だね。", "en": "Sure is~. Major Valentine must be furious with us for fighting on a day like this!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2576:0932", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
 {"id": "2576:0956", "box": "dialogue", "jp": "誰の話や！@n少佐やのうて、司祭やろが！", "en": "Who's that?! He wasn't a major, he was a priest!", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2576:099A", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
@@ -98,7 +98,7 @@
 {"id": "2576:1270", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2576:128E", "box": "dialogue", "jp": "早く元の姿に@n戻りたいですからね。@n毎日特訓してるんです。", "en": "I want to get back to my normal self as soon as I can. I train every day.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2576:12E0", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2576:12EA", "box": "dialogue", "jp": "ということは、@n日ごとにお嬢様らしく@nなっていくってことだよね～♪", "en": "So that means you get more ojousama-like every day, right~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2576:12EA", "box": "dialogue", "jp": "ということは、@n日ごとにお嬢様らしく@nなっていくってことだよね～♪", "en": "So you're becoming more of a proper young lady every day, huh~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2576:1344", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2576:136A", "box": "dialogue", "jp": "…………うっ！", "en": "......Urk!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
 ]

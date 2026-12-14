@@ -26,5 +26,5 @@
 {"id": "2544:0571", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2544:0581", "box": "dialogue", "jp": "えっと、つまり……。", "en": "Um, what I mean is...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2544:05B3", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2544:05C3", "box": "dialogue", "jp": "私、あなたが…@n…………。", "en": "I... you... ......", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
+{"id": "2544:05C3", "box": "dialogue", "jp": "私、あなたが…@n…………。", "en": "I... I think I'm in...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
 ]

@@ -6,5 +6,5 @@
 {"id": "2679:01DC", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2679:01EA", "box": "dialogue", "jp": "うかうかしていられませんね。@n相手の力量を見極めるためにも@nしっかり調べておかないと！", "en": "We can't sit around, either. We'd better have a good look, so we can size up our opponents!", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2679:02FA", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2679:0308", "box": "dialogue", "jp": "このように、学院内のどこかに@nお嬢様がいますので、行きたい@n場所をタッチしてみてください。", "en": "There are young ladies somewhere on campus like this, so touch the place you want to go.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"}
+{"id": "2679:0308", "box": "dialogue", "jp": "このように、学院内のどこかに@nお嬢様がいますので、行きたい@n場所をタッチしてみてください。", "en": "As you can see, the young ladies are scattered around campus. Touch the place you'd like to visit.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"}
 ]

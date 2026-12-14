@@ -22,7 +22,7 @@
 {"id": "2629:0581", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2629:059F", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
 {"id": "2629:05C7", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2629:05E5", "box": "dialogue", "jp": "ぜぺっどのばかやろ～～～！！！", "en": "Geppetto, You Big Jerk~~~!!!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2629:05E5", "box": "dialogue", "jp": "ぜぺっどのばかやろ～～～！！！", "en": "Geppetto, You Jerk~~~!!!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2629:061B", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2629:0639", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
 {"id": "2629:0661", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -60,7 +60,7 @@
 {"id": "2629:0CEA", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2629:0D08", "box": "dialogue", "jp": "何か、僕に出来るお仕事は@nありませんか？", "en": "Isn't there some work I could do?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2629:0D44", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2629:0D62", "box": "dialogue", "jp": "いつも通りの事をしていないと、@n落ち着かないんですけど……。", "en": "I can't settle down unless I'm doing my usual stuff...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2629:0D62", "box": "dialogue", "jp": "いつも通りの事をしていないと、@n落ち着かないんですけど……。", "en": "I can't relax unless I'm doing my usual duties...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2629:0DB6", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2629:0DD4", "box": "dialogue", "jp": "え？@nお嬢様が働く必要はない？", "en": "Huh? An ojousama doesn't need to work?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2629:0E12", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -86,7 +86,7 @@
 {"id": "2629:11BE", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2629:11DC", "box": "dialogue", "jp": "だって、@n本物のお嬢様というのは、", "en": "I mean, a real ojousama", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2629:1212", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2629:1230", "box": "dialogue", "jp": "人に評価されるようなものでは@nないじゃないですか？", "en": "isn't something to be judged by other people, right?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2629:1230", "box": "dialogue", "jp": "人に評価されるようなものでは@nないじゃないですか？", "en": "isn't someone other people should be judging, right?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2629:1282", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2629:12A0", "box": "dialogue", "jp": "お嬢様に優劣をつける事自体が@n間違いなんですよ！　きっと！", "en": "Ranking ojousamas in the first place is a mistake! I'm sure of it!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2629:130D", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -106,5 +106,5 @@
 {"id": "2629:161C", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2629:163A", "box": "dialogue", "jp": "とはいえ……、", "en": "That said...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2629:1668", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2629:1686", "box": "dialogue", "jp": "これまでの人生、@n平穏に過ごした時間の方が@n少ないんですけどね……。", "en": "in my life so far, I've spent less time in peace than not...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
+{"id": "2629:1686", "box": "dialogue", "jp": "これまでの人生、@n平穏に過ごした時間の方が@n少ないんですけどね……。", "en": "I've hardly had a moment's peace in my whole life...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
 ]

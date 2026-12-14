@@ -1,6 +1,6 @@
 [
 {"id": "2509:0127", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2509:013D", "box": "dialogue", "jp": "はぁ…もう４回目ですか。", "en": "Sigh... This is the fourth one already?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2509:013D", "box": "dialogue", "jp": "はぁ…もう４回目ですか。", "en": "*Sigh*... Is this really our fourth contest already?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2509:0169", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2509:017F", "box": "dialogue", "jp": "まさかこんなに続けるとは@n思いませんでしたねぇ。", "en": "I never thought we'd keep going this long.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2509:01C7", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
@@ -20,7 +20,7 @@
 {"id": "2509:0437", "box": "speaker", "jp": "サキ", "en": "Saki", "max": 14},
 {"id": "2509:044B", "box": "dialogue", "jp": "あ、マリアさん…。", "en": "Oh, Maria-san...", "speaker": "Saki", "max": 30, "speaker_jp": "サキ"},
 {"id": "2509:046F", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2509:047D", "box": "dialogue", "jp": "ふふっ、少し落ち着かれた方が@nいいんじゃないですか？", "en": "Heh, maybe you should calm down a little?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2509:047D", "box": "dialogue", "jp": "ふふっ、少し落ち着かれた方が@nいいんじゃないですか？", "en": "My, perhaps you should take a moment to calm down?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2509:04D3", "box": "speaker", "jp": "サキ", "en": "Saki", "max": 14},
 {"id": "2509:04E7", "box": "dialogue", "jp": "そ、そうは言いますけど…", "en": "Y-you say that, but...", "speaker": "Saki", "max": 30, "speaker_jp": "サキ"},
 {"id": "2509:0513", "box": "speaker", "jp": "サキ", "en": "Saki", "max": 14},

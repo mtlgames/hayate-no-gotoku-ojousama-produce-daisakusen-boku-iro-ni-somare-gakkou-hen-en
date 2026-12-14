@@ -18,7 +18,7 @@
 {"id": "2627:0443", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2627:0461", "box": "dialogue", "jp": "私は、旅に出ます……。", "en": "I'm going on a journey...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2627:0483", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2627:04A1", "box": "dialogue", "jp": "また次なる@n呪いをとく方法を求めて……。", "en": "In search of the next way to break the curse...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2627:04A1", "box": "dialogue", "jp": "また次なる@n呪いをとく方法を求めて……。", "en": "In search of another way to break the curse...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2627:04E9", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2627:0507", "box": "dialogue", "jp": "あなたに出会えて、@n本当によかった……。", "en": "I'm truly glad I met you...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2627:0543", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

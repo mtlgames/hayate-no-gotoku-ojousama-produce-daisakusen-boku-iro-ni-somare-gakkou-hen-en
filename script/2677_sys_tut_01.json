@@ -2,7 +2,7 @@
 {"id": "2677:0104", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2677:0112", "box": "dialogue", "jp": "借りてきたビデオは、装備を@nしている時だけコンテストで@n使用できます。", "en": "Rented videos can only be used in a contest while they're equipped.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2677:0164", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2677:0172", "box": "dialogue", "jp": "その数は、最高で５本まで。", "en": "You can equip up to 5 at most.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2677:0172", "box": "dialogue", "jp": "その数は、最高で５本まで。", "en": "You can equip up to 5 videos.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2677:01C8", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2677:01D6", "box": "dialogue", "jp": "ビデオは自動で『スロット』に@n装備されますが、５本以上@n借りてしまっている場合、", "en": "Videos are equipped in 'Slots' automatically, but if you've rented 5 or more,", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2677:0232", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},

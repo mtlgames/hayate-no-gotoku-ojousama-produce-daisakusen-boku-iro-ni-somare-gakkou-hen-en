@@ -10,7 +10,7 @@
 {"id": "2523:02D9", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2523:02EF", "box": "dialogue", "jp": "でも、@nコンテストも終わってこれで…", "en": "But now that the contest is over...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2523:0333", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2523:0349", "box": "dialogue", "jp": "私が、あなただけの@nお嬢様でいてあげるのも@n…終わりです。", "en": "...my being your very own ojousama... is over too.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2523:0349", "box": "dialogue", "jp": "私が、あなただけの@nお嬢様でいてあげるのも@n…終わりです。", "en": "...I won't be your very own ojousama anymore.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2523:03A1", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2523:03AF", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2523:03CD", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

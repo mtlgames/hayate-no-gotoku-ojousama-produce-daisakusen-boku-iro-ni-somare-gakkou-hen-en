@@ -64,7 +64,7 @@
 {"id": "2575:0E21", "box": "speaker", "jp": "ワタル", "en": "Wataru", "max": 14},
 {"id": "2575:0E37", "box": "dialogue", "jp": "悪いけど、@nさっさと終わらせるぜ。", "en": "Sorry, but I'm gonna wrap this up quick.", "speaker": "Wataru", "max": 30, "speaker_jp": "ワタル"},
 {"id": "2575:0E65", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2575:0E6F", "box": "dialogue", "jp": "ふっふっふ～。@nそーはいかないよ～？", "en": "Fufufu~. It won't go that way~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2575:0E6F", "box": "dialogue", "jp": "ふっふっふ～。@nそーはいかないよ～？", "en": "Fufufu~. Not so fast~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2575:0EB1", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2575:0EBB", "box": "dialogue", "jp": "宇宙かぁ…。@nやっぱり広いね～。", "en": "Space, huh... It sure is big~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2575:0EFB", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

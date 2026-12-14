@@ -21,7 +21,7 @@
 {"id": "2540:05DE", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2540:05F6", "box": "dialogue", "jp": "……ちょっと。@n何その反応？", "en": "...Hey. What's with that reaction?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2540:0630", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2540:0648", "box": "dialogue", "jp": "え？@n口笛はなぜ遠くから@n聞こえるのか、の実験？", "en": "Huh? You're testing that line from the Heidi theme about hearing a whistle from so far away?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2540:0648", "box": "dialogue", "jp": "え？@n口笛はなぜ遠くから@n聞こえるのか、の実験？", "en": "Huh? You're testing why you can hear a whistle from so far away?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2540:0698", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2540:06B0", "box": "dialogue", "jp": "……なに言ってるのか@nわからないんだけど……。", "en": "...I have no idea what you're talking about...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2540:0706", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
@@ -53,8 +53,8 @@
 {"id": "2540:0C46", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2540:0C56", "box": "dialogue", "jp": "もらいっぱなしってのも@nなんか負けた気がするから", "en": "Just taking without giving feels like losing somehow, so...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2540:0C92", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2540:0CA2", "box": "dialogue", "jp": "だから……@nちゃ、ちゃんと@n受け取ってよね……", "en": "So... m-make sure you accept it properly...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2540:0CA2", "box": "dialogue", "jp": "だから……@nちゃ、ちゃんと@n受け取ってよね……", "en": "So... y-you'd better take it, okay...?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2540:0CDC", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2540:0CEC", "box": "dialogue", "jp": "つ、次は@n私からチョコを@n渡すんだから！", "en": "N-next time, I'll be the one giving you chocolate!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2540:0CEC", "box": "dialogue", "jp": "つ、次は@n私からチョコを@n渡すんだから！", "en": "N-now it's my turn to give you chocolate!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2540:0D6C", "box": "narration", "jp": "@jお嬢様は@n{style3}有能シスター{close}@nをマスターした！", "en": "@j-ojousama has mastered {style3}Capable Sister{close}!", "max": 30}
 ]

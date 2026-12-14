@@ -18,7 +18,7 @@
 {"id": "2555:07A6", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2555:07BE", "box": "dialogue", "jp": "私はいつでも本気よっ！@nさあ、かかって来なさいっ！", "en": "I'm always serious! Now, come at me!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2555:0822", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
-{"id": "2555:0836", "box": "dialogue", "jp": "う～ん……。@nなんや、庶民が相手やと@n気が乗らんなぁ～。", "en": "Hmm... Y'know, I just can't get excited about takin' on a commoner.", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
+{"id": "2555:0836", "box": "dialogue", "jp": "う～ん……。@nなんや、庶民が相手やと@n気が乗らんなぁ～。", "en": "Hmm... Y'know, taking on a commoner just doesn't do it for me.", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2555:087A", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2555:0884", "box": "dialogue", "jp": "そ、そんな言い方って@nないんじゃないかなっ？@nバカにしないでよねっ！", "en": "Th-that's no way to put it, is it? Don't make fun of me!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2555:08E8", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
@@ -28,7 +28,7 @@
 {"id": "2555:09C4", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2555:09CE", "box": "dialogue", "jp": "いや……その……@n奇遇っていうわけじゃ@nないんじゃないかなっ？", "en": "Um... well... I don't think it's really a coincidence, is it?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2555:0A18", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2555:0A22", "box": "dialogue", "jp": "（……な、なんだかとっても@n　やりづらいわ……っ）", "en": "(...Th-this is kinda really hard to deal with...)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2555:0A22", "box": "dialogue", "jp": "（……な、なんだかとっても@n　やりづらいわ……っ）", "en": "(...H-how am I supposed to compete with her...?)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2555:0A86", "box": "speaker", "jp": "サキ", "en": "Saki", "max": 14},
 {"id": "2555:0AAA", "box": "dialogue", "jp": "あら……西沢さん。@nまだコンテストを諦めて@nなかったのですか？", "en": "Oh my... Nishizawa-san. You still haven't given up on the contest?", "speaker": "Saki", "max": 30, "speaker_jp": "サキ"},
 {"id": "2555:0AFA", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
@@ -38,7 +38,7 @@
 {"id": "2555:0BD6", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2555:0BE0", "box": "dialogue", "jp": "……ワタル君。@n相手が男の子だからって@n手加減はしないからね！", "en": "...Wataru-kun. Just because you're a boy, don't think I'll go easy on you!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2555:0C3E", "box": "speaker", "jp": "ワタル", "en": "Wataru", "max": 14},
-{"id": "2555:0C64", "box": "dialogue", "jp": "……おまえが手加減して@nどーすんだよ。@n逆だろ、逆。", "en": "...What're YOU goin' easy on ME for? It's the other way around, dummy.", "speaker": "Wataru", "max": 30, "speaker_jp": "ワタル"},
+{"id": "2555:0C64", "box": "dialogue", "jp": "……おまえが手加減して@nどーすんだよ。@n逆だろ、逆。", "en": "...Since when are YOU the one who goes easy on ME? You've got it backwards, dummy.", "speaker": "Wataru", "max": 30, "speaker_jp": "ワタル"},
 {"id": "2555:0CAA", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2555:0CB4", "box": "dialogue", "jp": "う、うるさいわねっ。@nいいから、早く@n始めましょうっ！", "en": "Sh-shut up! Never mind that, let's just get started!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2555:0D26", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
@@ -60,5 +60,5 @@
 {"id": "2555:103E", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2555:1048", "box": "dialogue", "jp": "あ～っ、ハヤテ君まで@nそーいうこと言うかなっ？@n自分だって……。", "en": "Aw, even you're saying that, Hayate-kun? Look who's talking...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2555:10A8", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2555:10C6", "box": "dialogue", "jp": "そ、そうですねっ、@n人のこと言えないですよね。@nは、ははは……はぁ～。", "en": "Y-you're right, I'm in no position to talk, am I? Ha, hahaha... sigh~", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
+{"id": "2555:10C6", "box": "dialogue", "jp": "そ、そうですねっ、@n人のこと言えないですよね。@nは、ははは……はぁ～。", "en": "Y-you're right, I'm in no position to talk, am I? Ha, hahaha... *Sigh*", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
 ]

@@ -46,7 +46,7 @@
 {"id": "2487:09C6", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2487:09D2", "box": "dialogue", "jp": "…………。", "en": "............", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2487:09F4", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2487:0A08", "box": "dialogue", "jp": "だけど……@nコンテストに出るなんて、@n私のキャラじゃないし…", "en": "But... entering a contest just isn't my character...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2487:0A08", "box": "dialogue", "jp": "だけど……@nコンテストに出るなんて、@n私のキャラじゃないし…", "en": "But...@nentering a contest just@n isn't like me...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2487:0A5C", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2487:0A7C", "box": "dialogue", "jp": "……へ？", "en": "......Huh?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2487:0A90", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

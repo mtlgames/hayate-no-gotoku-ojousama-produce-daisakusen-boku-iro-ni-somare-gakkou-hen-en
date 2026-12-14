@@ -54,7 +54,7 @@
 {"id": "2508:0BC2", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2508:0BD0", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2508:0BE6", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2508:0C04", "box": "dialogue", "jp": "はぁ…もうわかりました。", "en": "Sigh... Fine, I understand.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2508:0C04", "box": "dialogue", "jp": "はぁ…もうわかりました。", "en": "*Sigh*... Oh, very well.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2508:0C3E", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2508:0C54", "box": "dialogue", "jp": "それじゃあ試しに@nやってみることにしますか。", "en": "Well then, shall we give it a try?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"}
 ]

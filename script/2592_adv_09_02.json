@@ -36,11 +36,11 @@
 {"id": "2592:08AC", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2592:08C8", "box": "dialogue", "jp": "で、コンテストを勝ち抜くと@nなんと！　願いが叶う伝説の樹に願いがかけられるってわけよ！", "en": "And if we win the contest, get this! I get to make a wish on the Legendary Tree that grants wishes!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2592:092A", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2592:094E", "box": "dialogue", "jp": "そしたら、あんなシャンパンも@nこんなコニャックも@n飲み放題って寸法よ！！", "en": "Then it's all-you-can-drink of that champagne and this cognac, that's the plan!!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2592:094E", "box": "dialogue", "jp": "そしたら、あんなシャンパンも@nこんなコニャックも@n飲み放題って寸法よ！！", "en": "Then it's all the champagne@n and cognac I can drink!@nThat's the plan!!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2592:09A8", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2592:09C4", "box": "dialogue", "jp": "ってわけで説明終わり！@nほんじゃまあヨロシク！", "en": "And that's the end of the explanation! So, nice to have ya!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2592:0A1C", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2592:0A38", "box": "dialogue", "jp": "ま、この私がついてんだから@n優勝間違いなし！", "en": "Well, with me on the team, victory's in the bag!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2592:0A70", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2592:0A9C", "box": "dialogue", "jp": "そうと決まれば、@nさっそく前祝いよ前祝い！", "en": "Now that it's settled, let's have a pre-victory party, pre-victory party!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"}
+{"id": "2592:0A9C", "box": "dialogue", "jp": "そうと決まれば、@nさっそく前祝いよ前祝い！", "en": "Now that's settled, let's celebrate early! Party time!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"}
 ]

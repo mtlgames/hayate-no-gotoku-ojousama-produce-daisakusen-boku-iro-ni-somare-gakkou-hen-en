@@ -10,7 +10,7 @@
 {"id": "2522:0275", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2522:0283", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2522:0299", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2522:02B7", "box": "dialogue", "jp": "コンテストの事から@n私の仕事のお手伝いまで、@n本当にご苦労様でした。", "en": "From the contest to helping with my work, thank you so much for all your hard work.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2522:02B7", "box": "dialogue", "jp": "コンテストの事から@n私の仕事のお手伝いまで、@n本当にご苦労様でした。", "en": "Thank you so much for everything, from the contest to helping me with my duties.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2522:0313", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2522:0329", "box": "dialogue", "jp": "一生懸命やってくださった@nあなたの事を思うと、少し残念な@n結果だったかもしれませんけど…", "en": "Thinking of how hard you worked, the result may have been a bit disappointing, but...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2522:038D", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

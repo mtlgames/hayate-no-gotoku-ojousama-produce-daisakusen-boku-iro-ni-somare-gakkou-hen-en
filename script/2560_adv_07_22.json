@@ -71,7 +71,7 @@
 {"id": "2560:0FCE", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2560:0FE8", "box": "dialogue", "jp": "そ、そんな感じで、@nこれからもよろしくねっ！", "en": "S-so, uh, keep it up from here on, okay?!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2560:103D", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2560:1057", "box": "dialogue", "jp": "……けど、こうやって@n慣れないカッコしてると@nすっごく疲れるのよね。", "en": "...But dressing up all unfamiliar like this is super tiring.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2560:1057", "box": "dialogue", "jp": "……けど、こうやって@n慣れないカッコしてると@nすっごく疲れるのよね。", "en": "...But wearing stuff I'm not used to is super tiring.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2560:10A7", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2560:10B9", "box": "dialogue", "jp": "やっぱり、お嬢様ぶるのは@nコンテストの時だけにして@nおこうかな。", "en": "I guess I'll save the ojousama act for contest time.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2560:1111", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

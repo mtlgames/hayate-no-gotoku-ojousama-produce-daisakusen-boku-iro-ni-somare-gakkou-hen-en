@@ -26,7 +26,7 @@
 {"id": "2607:05F9", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2607:060D", "box": "dialogue", "jp": "さあ！@nさっさと準備してー！", "en": "C'mon! Hurry up and get ready!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2607:0687", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2607:0693", "box": "dialogue", "jp": "次は、@n大金を降らせてくれる、@n黄金の狸像伝説に行くわよ！", "en": "Next, we're off to the legend of the Golden Tanuki Statue that rains down big money!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2607:0693", "box": "dialogue", "jp": "次は、@n大金を降らせてくれる、@n黄金の狸像伝説に行くわよ！", "en": "Next up, the legendary Golden Tanuki Statue! They say it rains cash!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2607:06EB", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2607:06F7", "box": "dialogue", "jp": "どんな道でもついて来～い！", "en": "Follow me wherever the road goes~!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"}
 ]

@@ -50,7 +50,7 @@
 {"id": "2584:09B1", "box": "speaker", "jp": "伝説の樹", "en": "Legendary Tree", "max": 14},
 {"id": "2584:09C1", "box": "dialogue", "jp": "…く、くそう！@n覚えてやがれ！", "en": "...D-damn it! You'll pay for this!", "speaker": "Legendary Tree", "max": 30, "speaker_jp": "伝説の樹"},
 {"id": "2584:0A15", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2584:0A2F", "box": "dialogue", "jp": "「伝説の樹」なのに、@nセリフが何かの悪役っぽいね～。しかも下っ端の。", "en": "For a \"Legendary Tree,\" its lines sound like some villain's~. A lowly henchman's, even.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2584:0A2F", "box": "dialogue", "jp": "「伝説の樹」なのに、@nセリフが何かの悪役っぽいね～。しかも下っ端の。", "en": "For a \"Legendary Tree,\" it sure sounds like a villain~. And a small-time goon at that.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2584:0A7F", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2584:0AA1", "box": "dialogue", "jp": "…あれ？@n表情が暗いけど、@nどーかしたの？", "en": "...Huh? You look gloomy. What's up?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2584:0ADD", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

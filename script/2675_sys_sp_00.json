@@ -2,5 +2,5 @@
 {"id": "2675:012A", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2675:0142", "box": "dialogue", "jp": "発売日に買ってくれたのね。@n嬉しいわ。", "en": "You bought it on release day. I'm really happy.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2675:0184", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2675:019C", "box": "dialogue", "jp": "ホワイトデーのお返しにくれた@nこの衣装も……@nちょっと恥ずかしいけど……", "en": "And this outfit you gave me as a White Day return gift... It's a little embarrassing, but...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
+{"id": "2675:019C", "box": "dialogue", "jp": "ホワイトデーのお返しにくれた@nこの衣装も……@nちょっと恥ずかしいけど……", "en": "And this outfit you gave me for White Day... It's a little embarrassing, but...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
 ]

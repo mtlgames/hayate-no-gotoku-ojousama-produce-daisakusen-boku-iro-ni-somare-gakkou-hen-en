@@ -75,7 +75,7 @@
 {"id": "2499:0D21", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2499:0D35", "box": "dialogue", "jp": "……うん？", "en": "...Hm?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2499:0D4B", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2499:0D5F", "box": "dialogue", "jp": "ダイナマイトセクシーは@n非常に魅力的だけれども、", "en": "Dynamite Sexy is very attractive, but,", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2499:0D5F", "box": "dialogue", "jp": "ダイナマイトセクシーは@n非常に魅力的だけれども、", "en": "Sexy Dynamites is very attractive, but...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2499:0DA7", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2499:0DBB", "box": "dialogue", "jp": "ここの流れでは……、@n私みたいな小さな女の子を@n登場させた方が…いいって？", "en": "at this point in the story... it'd be better to bring in a small girl like me?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2499:0E25", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

@@ -6,7 +6,7 @@
 {"id": "2635:0159", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2635:0167", "box": "dialogue", "jp": "できれば@n勘弁して欲しかったなぁ～…@nなんて。", "en": "I was kind of hoping you'd let me off the hook~... ahaha.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2635:01A1", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2635:01AF", "box": "dialogue", "jp": "コホン！@n失礼しました。@n……えっと。", "en": "*ahem*! Excuse me. ...So, um.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2635:01AF", "box": "dialogue", "jp": "コホン！@n失礼しました。@n……えっと。", "en": "*Ahem!* Excuse me. ...So, um.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2635:01EB", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2635:01F9", "box": "dialogue", "jp": "執事の仕事は大変ですが、@nお嬢様が喜んでくださった時の@n喜びは何ものにも勝りますよね！", "en": "A butler's job is hard, but nothing beats the joy of seeing your ojousama happy, right?", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2635:025B", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
@@ -35,7 +35,7 @@
 {"id": "2635:064F", "box": "narration", "jp": "…それは白皇学院の数ある@n伝統行事の中の一つ。", "en": "...One of the many traditional events of Hakuo Academy.", "max": 30},
 {"id": "2635:0689", "box": "narration", "jp": "優勝者のお嬢様には、@n特典として……", "en": "As a prize, the winning ojousama...", "max": 30},
 {"id": "2635:06B9", "box": "narration", "jp": "どんな願いも叶う「伝説の樹」に願いをかける権利が与えられるという。", "en": "is granted the right to make a wish on the \"Legendary Tree,\" which grants any wish.", "max": 30},
-{"id": "2635:0707", "box": "narration", "jp": "執事はお嬢様を優勝させるため、そして輝かせるために、@n主人を正しき方向へ導く。", "en": "To make his lady win, and to make her shine, a butler guides his master down the right path.", "max": 30},
+{"id": "2635:0707", "box": "narration", "jp": "執事はお嬢様を優勝させるため、そして輝かせるために、@n主人を正しき方向へ導く。", "en": "To lead his lady to victory and let her shine, a butler guides her down the right path.", "max": 30},
 {"id": "2635:0761", "box": "narration", "jp": "己の全てを捧げ奉仕する、@nそれが執事の務め―。", "en": "To devote all that he is to service: such is a butler's duty.", "max": 30},
 {"id": "2635:079B", "box": "narration", "jp": "キミは栄えある使命を果たすため苦難の道を行くのだ！", "en": "To fulfill this glorious mission, you shall walk the path of hardship!", "max": 30}
 ]

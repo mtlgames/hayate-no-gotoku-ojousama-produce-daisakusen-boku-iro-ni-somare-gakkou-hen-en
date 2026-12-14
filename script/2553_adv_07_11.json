@@ -6,7 +6,7 @@
 {"id": "2553:020D", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2553:021F", "box": "dialogue", "jp": "バレンタインデーには@n毒入りチョコによって@n犠牲者が続出……。", "en": "a string of victims on Valentine's Day from poisoned chocolate...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2553:027D", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2553:028F", "box": "dialogue", "jp": "……なんてお約束の展開には@nならなかったけど、@nとにかく、いろいろあったわ。", "en": "...none of those usual plot twists actually happened, but anyway, a lot went on.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2553:028F", "box": "dialogue", "jp": "……なんてお約束の展開には@nならなかったけど、@nとにかく、いろいろあったわ。", "en": "...Okay, it didn't get quite THAT crazy, but we sure went through a lot!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2553:02FB", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2553:030D", "box": "dialogue", "jp": "でも……@nここで頑張らないと、今までの@n努力が無駄になっちゃうのよね。", "en": "But... if I don't give it my all now, all my hard work so far goes to waste.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2553:0373", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

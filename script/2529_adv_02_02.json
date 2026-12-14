@@ -24,7 +24,7 @@
 {"id": "2529:06D4", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2529:06EC", "box": "dialogue", "jp": "やっと起きたわね。@nていうか、お腹が空いて@n倒れちゃうだなんて…", "en": "You're finally awake. I mean, collapsing because you're hungry...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2529:0754", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2529:076C", "box": "dialogue", "jp": "え？　執事の仕事がなくて@n帰る場所がない？", "en": "Huh? You have no butler job and nowhere to go home to?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2529:076C", "box": "dialogue", "jp": "え？　執事の仕事がなくて@n帰る場所がない？", "en": "Huh? You're out of work as a butler and have nowhere to go?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2529:07B4", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2529:07CC", "box": "dialogue", "jp": "で、お嬢様コンテストに出て@n就職先を探すつもり？", "en": "So you're entering the Ojousama Contest to find a job?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2529:082E", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

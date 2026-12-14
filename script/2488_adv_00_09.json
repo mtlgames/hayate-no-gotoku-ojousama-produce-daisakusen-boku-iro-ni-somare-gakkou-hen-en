@@ -10,7 +10,7 @@
 {"id": "2488:02BD", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2488:02D1", "box": "dialogue", "jp": "おかしな波動とか出てたら@n連中が向かって来るぞ。", "en": "If we start giving off strange waves, they'll come right for us.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2488:0313", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2488:0321", "box": "dialogue", "jp": "…何をブツブツと@n期待交じりに言ってるんですか。", "en": "...What are you muttering about, sounding half hopeful?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2488:0321", "box": "dialogue", "jp": "…何をブツブツと@n期待交じりに言ってるんですか。", "en": "...What are you muttering about? You sound almost excited.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2488:038D", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2488:03A1", "box": "dialogue", "jp": "う、うわっ！", "en": "Wh-whoa!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2488:0453", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

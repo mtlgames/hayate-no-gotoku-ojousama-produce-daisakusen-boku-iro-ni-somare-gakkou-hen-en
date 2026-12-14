@@ -4,7 +4,7 @@
 {"id": "2586:01B9", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2586:01CB", "box": "dialogue", "jp": "みんなで騒いで、@n闘って…。", "en": "Making a ruckus with everyone, fighting...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:01FB", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2586:020D", "box": "dialogue", "jp": "今度こそ、@nホントに終わりなんだね～。", "en": "This time it's really over for real, huh~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2586:020D", "box": "dialogue", "jp": "今度こそ、@nホントに終わりなんだね～。", "en": "It's really over this time, huh~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:0257", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2586:0269", "box": "dialogue", "jp": "……ところで、@nコンテスト終わっちゃったけど、@nきみはこの後どーするの？", "en": "......By the way, the contest's over now, so what'll you do next?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:02CF", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
@@ -36,11 +36,11 @@
 {"id": "2586:074D", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2586:075F", "box": "dialogue", "jp": "じつは…", "en": "The thing is...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:0791", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2586:07A3", "box": "dialogue", "jp": "うちの執事は鉄ちゃんなのだ！", "en": "Our butler Kotetsu's a total train nut!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2586:07A3", "box": "dialogue", "jp": "うちの執事は鉄ちゃんなのだ！", "en": "We've already got Tetsu-chan for a butler!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:080B", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2586:081D", "box": "dialogue", "jp": "にゃはは～知ってたか！@nナイスリアクション！", "en": "Nyahaha~ you knew?! Nice reaction!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:08BB", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2586:08C5", "box": "dialogue", "jp": "きみきみ、@nところで", "en": "Hey, you, by the way...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2586:08C5", "box": "dialogue", "jp": "きみきみ、@nところで", "en": "Hey, hey, one more thing...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:08F7", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2586:0901", "box": "dialogue", "jp": "執事じゃなくて、@n彼になってみるのは@nどーだろ～？", "en": "Instead of being my butler, how about being my boyfriend~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"}
 ]

@@ -43,7 +43,7 @@ def main():
     polish = ROOT / "docs/polish.md"
     head = f"<!-- {name} -->"
     text = polish.read_text("utf8") if polish.exists() else "# Polish pass\n\nMinor review notes; tick each when fixed or waived.\n"
-    if head not in text and minors:
+    if head not in text and minors and "--no-minors" not in sys.argv:  # story pass: qa_gate.py verdict files them
         text += f"\n{head}\n" + "".join(f"- [ ] {i} - {n}\n" for i, n in minors)
         polish.write_text(text, "utf8")
     fix = path.with_suffix(".fix.tsv")

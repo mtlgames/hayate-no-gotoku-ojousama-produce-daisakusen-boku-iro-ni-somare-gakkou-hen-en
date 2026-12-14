@@ -1,6 +1,6 @@
 [
 {"id": "2585:0139", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2585:0153", "box": "dialogue", "jp": "にゃはは♪@nコンテスト、おしかったね～。", "en": "Nyahaha♪ We almost had the contest, huh~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2585:0153", "box": "dialogue", "jp": "にゃはは♪@nコンテスト、おしかったね～。", "en": "Nyahaha♪ We came sooo close to winning, huh~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2585:0193", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2585:01B5", "box": "dialogue", "jp": "はへ？@n何で謝るのかな～？", "en": "Huh? Why are you apologizing~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2585:01ED", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

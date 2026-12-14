@@ -8,7 +8,7 @@
 {"id": "2613:02D2", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2613:02F0", "box": "dialogue", "jp": "……って、ああーん！@n間違えて押しちゃった…！", "en": "...Wait, aaah! I pressed the wrong button...!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2613:0340", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2613:035E", "box": "dialogue", "jp": "「ビタミンおしるこ・@nレモン果汁入り」@nって何なの～……！", "en": "What even is \"Vitamin Oshiruko with Lemon Juice\"~...?!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2613:035E", "box": "dialogue", "jp": "「ビタミンおしるこ・@nレモン果汁入り」@nって何なの～……！", "en": "What on earth is \"Vitamin Red Bean Soup with Lemon Juice\"...?!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2613:03BC", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2613:03DA", "box": "dialogue", "jp": "ついてないときって、@nトコトンついてないなぁ……。", "en": "When your luck's bad, it's really, truly bad...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2613:0454", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

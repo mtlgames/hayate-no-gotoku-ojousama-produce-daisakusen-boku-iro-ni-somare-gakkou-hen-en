@@ -12,7 +12,7 @@
 {"id": "2489:0378", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2489:0384", "box": "dialogue", "jp": "…………。", "en": "............", "speaker": "Nagi", "max": 30, "same": "2487:09D2", "speaker_jp": "ナギ"},
 {"id": "2489:03B8", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2489:03CC", "box": "dialogue", "jp": "そ…そのなんだ！@n少し外に行ってくる！！", "en": "Th-that is...! I'm going outside for a bit!!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2489:03CC", "box": "dialogue", "jp": "そ…そのなんだ！@n少し外に行ってくる！！", "en": "W-well, anyway! I'm going outside for a bit!!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2489:046F", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2489:0483", "box": "dialogue", "jp": "教会……。", "en": "A church...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2489:04AD", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

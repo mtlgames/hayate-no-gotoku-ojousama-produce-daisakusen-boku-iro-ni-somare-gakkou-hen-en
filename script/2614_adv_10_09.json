@@ -28,7 +28,7 @@
 {"id": "2614:0623", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2614:0641", "box": "dialogue", "jp": "地球上ですらないし……。", "en": "It's not even on Earth...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2614:0665", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2614:0683", "box": "dialogue", "jp": "グスン……。@nこれって……、", "en": "Sniff... Does this mean...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2614:0683", "box": "dialogue", "jp": "グスン……。@nこれって……、", "en": "\\*Sniff...\\* Does this mean...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2614:06C3", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2614:06E1", "box": "dialogue", "jp": "僕の願いは決して、@nかなわないという事……？", "en": "that my wish will never come true...?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2614:071F", "box": "speaker", "jp": "？？？", "en": "???", "max": 14},
