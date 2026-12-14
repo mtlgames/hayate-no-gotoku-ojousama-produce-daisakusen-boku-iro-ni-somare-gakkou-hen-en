@@ -12,4 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [Layout](layout.md) | Prior work, header, NitroFS, compression, space | Verified dump map, expansion untested |
+| [Text](text.md) | HuneX VM, script and ARM9 ranges, controls, font hook, banner | Verified literal forms and label targets, some token semantics inferred |
+| [Graphics](graphics.md) | Background, sprite and model lettering, title and name-entry proof | Static inventory with provisional source assignments |
+
+Run `python -X utf8 tools/recon.py` from the root. The check reads the original dump and validates evidence. It does not rebuild the script, test relocation or prove a screen reachable. Regenerate the art with `python -X utf8 tools/survey.py` (ndspy, numpy, Pillow). Keep the contact sheets and states under ignored `work/`.
