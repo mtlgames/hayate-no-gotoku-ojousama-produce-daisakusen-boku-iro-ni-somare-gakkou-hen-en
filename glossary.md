@@ -131,6 +131,12 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 - Moods: Happy, Fair, Normal, Grumpy, Upset
 - Contest stances: All-Out, Defense, Balance, Flair; counters: Current Fans; rounds: Rd. N
 - Shop episode banners: Episode N, Finale; ending: THE END
+- Buttons: OK (決定), Back (戻る), Yes/No (はい/いいえ), Done (完了), Next (進む), Prev/Next (前ページ/次ページ), Rent (借りる), Buy (買う), Restore Defaults (デフォルトに戻す)
+- Labels: Name (名前), Date (日付), Current Fans (現在ファン数), To Contest (大会まで), Profile (プロフィール), Age/yr/Ht./Wt. (年齢/歳/身長/体重), Skip Scenes (演出スキップ), Details (詳細), Stats (能力), Appeal Skill (アピール技), Owned (所持数), Outfit (着ている服), Rented (レンタル中), Rules (ルール説明), Rewards (入手アイテム), Scores (結果発表)
+- Shops: Equipped Appeal Video, Rent this video?, Buy this item?, How many to buy?, Use this item?; series logos use the chapter titles in script/arm.json (Ojousama Rangers TsunBuster, The Ojousama Ace, Afternoon Ojousama, Ojousama? Maid Corps, The Strangest Legend)
+- Move videos (vtr): Normal / Special V / Unique (通常/必殺V/固有), Move (ワザ); titles = each move's `en` in script/arm.json
+- Minigames: Tsundere Bell (ツンデレベル), canopy bike (屋形自転車), After All Garden Quest (けっきょく難局庭冒険)
+- Signs: HAKUO (school gate), VIDEO RENTAL / TACHIBANA (video shop)
 
 ## Decisions from earlier batches
 - <batch> <JP> -> <EN> (reason)

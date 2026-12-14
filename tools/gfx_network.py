@@ -48,6 +48,55 @@ def _fill(a, x, y, w, h, mode):
                 a[yy, xx] = left if k < w / 2 else right
 
 
+#   flat:V:a,b,c  every pixel of the rect with palette index a, b or c becomes V (a plate with a flat body)
+def _erase_col(a, rect, spec):
+    """fill "col:a,b,c[:dN]": like gfx_plate's `ink:` (palette indices a,b,c in the rect, grown by N), but each
+    erased pixel takes the nearest kept pixel of its own column (stripes that run along the text stay straight);
+    columns with nothing kept fall back to the plate inpaint."""
+    x, y, w, h = rect
+    parts = spec[4:].split(":")
+    idxs = [int(v) for v in parts[0].split(",")]
+    grow = int(parts[1][1:]) if len(parts) > 1 else 0
+    mask = np.zeros(a.shape, bool)
+    mask[y:y + h, x:x + w] = np.isin(a[y:y + h, x:x + w], idxs)
+    for _ in range(grow):
+        g = mask.copy()
+        g[1:] |= mask[:-1]; g[:-1] |= mask[1:]; g[:, 1:] |= mask[:, :-1]; g[:, :-1] |= mask[:, 1:]
+        mask = np.zeros(a.shape, bool)
+        mask[y:y + h, x:x + w] = g[y:y + h, x:x + w]
+    out = a.copy()
+    rest = np.zeros(a.shape, bool)
+    for xx in range(x, x + w):
+        keep = [yy for yy in range(y, y + h) if not mask[yy, xx]]
+        for yy in range(y, y + h):
+            if mask[yy, xx]:
+                if keep:
+                    out[yy, xx] = a[min(keep, key=lambda k: abs(k - yy)), xx]
+                else:
+                    rest[yy, xx] = True
+    return gfx_plate.inpaint(out, rest) if rest.any() else out
+
+
+def _without_row(rom, ncgr, part, row):
+    """base "rm:N": the cell as drawn by every OAM tile except those using palette row N (4 bpp art whose lettering
+    is a layer of its own tiles over a plate): erasing the lettering = leaving that layer empty."""
+    f = rom.files[ncgr]
+    t = gfx.tiles(f)
+    blocks, w, h = gfx.layout(rom, ncgr, part)
+    canvas = np.zeros((h, w), np.int32)
+    shallow = not gfx.deep(f)
+    for x, y, tile, hf, vf, pal in blocks:
+        if pal == row or tile >= len(t):
+            continue
+        px = t[tile][:, ::-1] if hf else t[tile]
+        px = px[::-1] if vf else px
+        val = px.astype(np.int32) + (pal * 16 if shallow else 0)
+        canvas[y:y + 8, x:x + 8][px != 0] = val[px != 0]
+    return canvas
+
+
+#   base rm:N[:x,y,w,h]  rebuild the cell without the tiles of palette row N (the lettering layer), see
+#                        _without_row; the optional rect keeps its original pixels (an icon in the same row)
 def _mask(r, rect):
     """gfx.text_mask with the `fit` squeeze (reading direction = rect height when rot 90, else width)."""
     xs = str(r.get("xscale") or "1")
@@ -75,11 +124,23 @@ def draw_rows(rom, ncgr, part, rows):
     img, idx, _ = gfx.render(rom, ncgr, part)
     a = idx.copy()
     for r in rows:
-        if r.get("base") not in (None, "", "-"):
+        if str(r.get("base")).startswith("rm:"):
+            spec = r["base"][3:].split(":")
+            a = _without_row(rom, ncgr, part, int(spec[0]))
+            if len(spec) > 1:  # "rm:N:x,y,w,h": that rect keeps its original pixels (an icon in the same palette row)
+                rx, ry, rw, rh = map(int, spec[1].split(","))
+                a[ry:ry + rh, rx:rx + rw] = idx[ry:ry + rh, rx:rx + rw]
+        elif r.get("base") not in (None, "", "-"):
             # 'under' and 'cN:row' as in gfx.py: delegate by drawing a text-less row.
             _, a = _orig(rom, ncgr, part, [dict(r, text="", fill="-", rect="0,0,1,1")])
         x, y, w, h = map(int, r["rect"].split(","))
-        if str(r["fill"]).startswith("ink:"):
+        if str(r["fill"]).startswith("flat:"):
+            _, v, spec = r["fill"].split(":")
+            sub = a[y:y + h, x:x + w]
+            sub[np.isin(sub, [int(t) for t in spec.split(",")])] = int(v)
+        elif str(r["fill"]).startswith("col:"):
+            a = _erase_col(a, (x, y, w, h), r["fill"])
+        elif str(r["fill"]).startswith("ink:"):
             a = gfx_plate.erase(a, r["rect"], r["fill"])
         elif r["fill"] in ("ey", "ex", "ep"):
             _fill(a, x, y, w, h, r["fill"])
