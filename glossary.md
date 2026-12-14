@@ -126,5 +126,11 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 | ファン | fans | | | |
 | 観客 | audience | | | |
 
+## Graphics labels (drawn text in gfx/*.tsv; reuse these exact words in new redraws)
+- Room menu: Next Day, Town, Shops, Arcade, Duty Room, Attic Room, Actions left:, Hakuo Campus
+- Moods: Happy, Fair, Normal, Grumpy, Upset
+- Contest stances: All-Out, Defense, Balance, Flair; counters: Current Fans; rounds: Rd. N
+- Shop episode banners: Episode N, Finale; ending: THE END
+
 ## Decisions from earlier batches
 - <batch> <JP> -> <EN> (reason)
