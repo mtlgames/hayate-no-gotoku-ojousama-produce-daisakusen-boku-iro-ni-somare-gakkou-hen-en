@@ -129,7 +129,12 @@ def cell_file(rom, ncgr):
 
 
 def layout(rom, ncgr, part):
-    """(blocks, w, h): every 8x8 block of the image and the tile it shows."""
+    """(blocks, w, h): every 8x8 block of the image and the tile it shows. Part "raw": the NCGR's own tile grid
+    in file order (for tiles no screen places, e.g. strips a program draws)."""
+    if part == "raw":
+        f = rom.files[ncgr]
+        th, tw = struct.unpack_from("<HH", f, 24)
+        return [((k % tw) * 8, (k // tw) * 8, k, False, False, 0) for k in range(tw * th)], tw * 8, th * 8
     if part.startswith("s"):
         b, w, h = blocks_bg(rom.files[int(part[1:])])
         return b, w, h
@@ -475,6 +480,14 @@ def import_bg(rom, ncgr, images, t):
 
 def imported(rom, ncgr, part, a, t):
     """Write image values `a` back into tile array t. Returns conflicts [(tile, x, y, why)]."""
+    if part == "raw":  # every block is its own tile
+        shallow = not deep(rom.files[ncgr])
+        orig = render(rom, ncgr, part)[1]
+        for x, y, tile, hf, vf, pal in layout(rom, ncgr, part)[0]:
+            new = a[y:y+8, x:x+8]
+            if new.shape == (8, 8) and not (new == orig[y:y+8, x:x+8]).all():
+                t[tile] = (new % 16 if shallow else new % 256).astype(np.uint8)
+        return []
     if part.startswith("c"):
         conflicts, _ = imported_obj(rom, ncgr, part, a, t)
         return conflicts
