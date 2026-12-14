@@ -1,0 +1,27 @@
+ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
+845	s847	8,80,240,8		Silkscreen-Regular.ttf	8	3	-	-	15	c	1	0	-	0
+845	s847	8,88,176,8		Silkscreen-Regular.ttf	8	3	-	-	15	c	1	0	-	0
+845	s847	192,88,56,8		Silkscreen-Regular.ttf	8	3	-	-	15	c	1	0	-	0
+845	s847	8,82,240,8	© Kenjiro Hata / Shogakukan /	Silkscreen-Regular.ttf	8	3	-	-	-	c	1	0	-	0
+845	s847	8,90,96,8	Sanzenin House	Silkscreen-Regular.ttf	8	3	-	-	-	r	1	0	-	0
+845	s847	112,90,72,8	Butler Dept. /	Silkscreen-Regular.ttf	8	3	-	-	-	l	1	0	-	0
+845	s847	192,90,48,8	TV Tokyo	Silkscreen-Regular.ttf	8	3	-	-	-	l	1	0	-	0
+1096	s1097	104,92,24,100	Can't show	MochiyPopOne-Regular.ttf	15	98	-	-	111	c	0.9	90	-	0
+1096	s1097	96,160,8,8		MochiyPopOne-Regular.ttf	14	117	-	-	111	c	1	90	-	0
+1096	s1097	72,112,24,40		MochiyPopOne-Regular.ttf	14	117	-	-	127	c	1	90	-	0
+1096	s1097	80,152,16,24		MochiyPopOne-Regular.ttf	14	117	-	-	127	c	1	90	-	0
+1096	s1097	72,176,16,8		MochiyPopOne-Regular.ttf	14	117	-	-	127	c	1	90	-	0
+1096	s1097	72,184,24,8		MochiyPopOne-Regular.ttf	14	117	-	-	127	c	1	90	-	0
+1096	s1097	72,160,8,16		MochiyPopOne-Regular.ttf	14	117	-	-	127	c	1	90	-	0
+1096	s1097	128,88,8,24		MochiyPopOne-Regular.ttf	14	117	-	-	111	c	1	90	-	0
+1096	s1097	128,120,8,16		MochiyPopOne-Regular.ttf	14	117	-	-	111	c	1	90	-	0
+1096	s1097	128,144,8,32		MochiyPopOne-Regular.ttf	14	117	-	-	111	c	1	90	-	0
+1096	s1097	80,112,16,64	you this!	MochiyPopOne-Regular.ttf	13	117	-	-	127	c	0.94	90	-	0
+1372	c6	0,0,24,100	Contest in	MochiyPopOne-Regular.ttf	15	8	1	13	0	c	1	90	-	0
+1372	c6	0,112,24,24	days	MochiyPopOne-Regular.ttf	15	8	1	-	0	c	0.45	90	-	0
+1372	c7	0,0,24,64	D-Day	MochiyPopOne-Regular.ttf	17	8	1	13	0	c	1	90	-	0
+1372	c26	0,0,32,24	Tue	MochiyPopOne-Regular.ttf	19	8	1	-	0	c	0.5	90	-	0
+1372	c27	0,0,32,24	Wed	MochiyPopOne-Regular.ttf	19	8	1	-	0	c	0.5	90	-	0
+1372	c28	0,0,32,24	Thu	MochiyPopOne-Regular.ttf	19	8	1	-	0	c	0.5	90	-	0
+1372	c29	0,0,32,24	Fri	MochiyPopOne-Regular.ttf	19	8	1	-	0	c	0.5	90	-	0
+1372	c30	0,0,32,24	Sat	MochiyPopOne-Regular.ttf	19	8	1	-	0	c	0.5	90	-	0

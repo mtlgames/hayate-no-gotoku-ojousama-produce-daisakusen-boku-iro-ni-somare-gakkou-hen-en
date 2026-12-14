@@ -1,0 +1,244 @@
+ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
+612	c0	12,10,12,12	SW	Silkscreen-Bold.ttf	8	28	-	-	24	c	1	90	-	0
+612	c0	12,28,12,12	AP	Silkscreen-Bold.ttf	8	28	-	-	23	c	1	90	-	0
+612	c1	10,10,12,12	SW	Silkscreen-Bold.ttf	8	28	-	-	24	c	1	90	-	0
+612	c1	10,28,12,12	AP	Silkscreen-Bold.ttf	8	28	-	-	23	c	1	90	-	0
+612	c3	12,10,12,12	G	Silkscreen-Bold.ttf	8	28	-	-	24	c	1	90	-	0
+612	c3	12,28,12,12	O	Silkscreen-Bold.ttf	8	28	-	-	23	c	1	90	-	0
+612	c4	10,10,12,12	G	Silkscreen-Bold.ttf	8	28	-	-	24	c	1	90	-	0
+612	c4	10,28,12,12	O	Silkscreen-Bold.ttf	8	28	-	-	23	c	1	90	-	0
+612	c2	12,10,12,12	SW	Silkscreen-Bold.ttf	8	60	-	-	56	c	1	90	-	0
+612	c2	12,28,12,12	AP	Silkscreen-Bold.ttf	8	60	-	-	55	c	1	90	-	0
+612	c5	12,10,12,12	G	Silkscreen-Bold.ttf	8	60	-	-	56	c	1	90	-	0
+612	c5	12,28,12,12	O	Silkscreen-Bold.ttf	8	60	-	-	55	c	1	90	-	0
+612	c6	0,0,16,80	Nagi	MochiyPopOne-Regular.ttf	11	11	1	-	0	c	1	90	-	0
+612	c7	0,0,16,48	Maria	MochiyPopOne-Regular.ttf	11	11	1	-	0	c	1	90	-	0
+612	c8	0,0,16,80	Hinagiku	MochiyPopOne-Regular.ttf	11	11	1	-	0	c	1	90	-	0
+612	c9	0,0,16,80	Isumi	MochiyPopOne-Regular.ttf	11	11	1	-	0	c	1	90	-	0
+612	c10	0,0,16,64	Sakuya	MochiyPopOne-Regular.ttf	11	11	1	-	0	c	1	90	-	0
+612	c11	0,0,16,64	Wataru	MochiyPopOne-Regular.ttf	11	11	1	-	0	c	1	90	-	0
+612	c12	0,0,16,64	Saki	MochiyPopOne-Regular.ttf	11	11	1	-	0	c	1	90	-	0
+612	c13	0,0,16,48	Yukiji	MochiyPopOne-Regular.ttf	11	11	1	-	0	c	1	90	-	0
+612	c14	0,0,16,48	Ayumu	MochiyPopOne-Regular.ttf	11	11	1	-	0	c	1	90	-	0
+612	c15	0,0,16,48	Izumi	MochiyPopOne-Regular.ttf	11	11	1	-	0	c	1	90	-	0
+612	c16	0,0,16,96	Hermione	MochiyPopOne-Regular.ttf	11	11	1	-	0	c	1	90	-	0
+612	c143	3,10,10,28	KEY	Silkscreen-Bold.ttf	8	42	-	-	47	c	1	90	-	0
+612	c144	3,10,10,28	KEY	Silkscreen-Bold.ttf	8	42	-	-	47	c	1	90	-	0
+580	s582	126,122,9,37		Silkscreen-Regular.ttf	8	6	-	-	15	c	1	90	-	0
+580	s582	126,122,9,37	FANS	PressStart2P-Regular.ttf	8	6	-	-	-	c	1	90	-	0
+585	s587	126,32,9,37		Silkscreen-Regular.ttf	8	6	-	-	15	c	1	90	-	0
+585	s587	126,32,9,37	FANS	PressStart2P-Regular.ttf	8	6	-	-	-	c	1	90	-	0
+612	c28	0,0,16,16		MochiyPopOne-Regular.ttf	10	8	-	-	0	c	1	90	-	0
+612	c40	0,0,16,16		MochiyPopOne-Regular.ttf	10	8	-	-	0	c	1	90	-	0
+617	s618	155,200,13,144		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+617	s618	168,200,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+617	s618	168,208,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+617	s618	168,216,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+617	s618	168,224,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+617	s618	168,232,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+617	s618	168,240,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+617	s618	168,248,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+617	s618	168,256,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+617	s618	168,264,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+617	s618	168,272,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+617	s618	168,280,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+617	s618	155,203,13,135	Hakuo Academy Hall	MochiyPopOne-Regular.ttf	12	239	-	-	-	c	0.9	90	-	0
+617	s618	76,203,12,23		MochiyPopOne-Regular.ttf	10	239	-	-	181	c	1	90	-	0
+617	s618	76,205,12,19	Info	MochiyPopOne-Regular.ttf	10	239	-	-	-	c	0.9	90	-	0
+617	s618	38,208,37,168		Silkscreen-Regular.ttf	8	1	-	-	237	c	1	90	-	0
+617	s618	65,209,5,142	The Ojousama legend begins	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+617	s618	57,209,5,126	today! With appeals that	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+617	s618	49,209,6,120	only you can use, keep	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+617	s618	41,209,5,119	on making new history!	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+619	s620	155,200,13,110		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,200,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,208,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,216,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,224,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,232,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,240,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,248,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,256,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,264,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,272,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,288,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,296,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	168,304,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+619	s620	155,203,13,80	Event Stage	MochiyPopOne-Regular.ttf	12	239	-	-	-	c	0.9	90	-	0
+619	s620	76,203,12,23		MochiyPopOne-Regular.ttf	10	239	-	-	181	c	1	90	-	0
+619	s620	76,205,12,19	Info	MochiyPopOne-Regular.ttf	10	239	-	-	-	c	0.9	90	-	0
+619	s620	38,208,37,168		Silkscreen-Regular.ttf	8	1	-	-	237	c	1	90	-	0
+619	s620	65,209,5,121	Because we're all girls!	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+619	s620	57,209,5,147	Dress up and transform like	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+619	s620	49,209,5,140	crazy - it's the Ojousama's	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+619	s620	41,209,5,134	seventy transformations!	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+621	s622	155,200,13,110		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,200,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,208,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,216,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,224,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,232,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,240,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,248,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,256,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,264,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,272,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,288,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,296,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	168,304,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+621	s622	155,203,13,80	Event Stage	MochiyPopOne-Regular.ttf	12	239	-	-	-	c	0.9	90	-	0
+621	s622	76,203,12,23		MochiyPopOne-Regular.ttf	10	239	-	-	181	c	1	90	-	0
+621	s622	76,205,12,19	Info	MochiyPopOne-Regular.ttf	10	239	-	-	-	c	0.9	90	-	0
+621	s622	38,208,37,168		Silkscreen-Regular.ttf	8	1	-	-	237	c	1	90	-	0
+621	s622	65,209,5,123	Let's do it together with	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+621	s622	57,209,5,131	the ojousama! Miraculous	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+621	s622	49,209,5,126	White Magic! When it gets	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+621	s622	41,209,6,134	fun, you just can't stop?	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+623	s624	155,200,13,128		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+623	s624	168,200,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+623	s624	168,208,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+623	s624	168,216,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+623	s624	168,224,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+623	s624	168,232,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+623	s624	168,240,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+623	s624	168,248,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+623	s624	168,256,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+623	s624	168,264,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+623	s624	168,272,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+623	s624	155,203,13,119	Maya's Spaceship	MochiyPopOne-Regular.ttf	12	239	-	-	-	c	0.9	90	-	0
+623	s624	76,203,12,23		MochiyPopOne-Regular.ttf	10	239	-	-	181	c	1	90	-	0
+623	s624	76,205,12,19	Info	MochiyPopOne-Regular.ttf	10	239	-	-	-	c	0.9	90	-	0
+623	s624	38,208,37,168		Silkscreen-Regular.ttf	8	1	-	-	237	c	1	90	-	0
+623	s624	65,209,5,30	Off we	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+623	s624	57,209,6,113	go, to the stars! Make	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+623	s624	49,209,5,148	a space  fantasy! Every girl	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+623	s624	41,209,5,131	is tomorrow's ojousama!?	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+625	s626	155,200,13,88		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	168,200,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	168,208,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	168,216,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	168,224,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	168,232,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	168,240,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	168,248,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	168,256,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	168,264,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	168,272,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	168,280,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+625	s626	155,203,13,72	Hakuo Hall	MochiyPopOne-Regular.ttf	12	239	-	-	-	c	0.9	90	-	0
+625	s626	76,203,12,23		MochiyPopOne-Regular.ttf	10	239	-	-	181	c	1	90	-	0
+625	s626	76,205,12,19	Info	MochiyPopOne-Regular.ttf	10	239	-	-	-	c	0.9	90	-	0
+625	s626	38,208,37,168		Silkscreen-Regular.ttf	8	1	-	-	237	c	1	90	-	0
+625	s626	65,209,5,119	"Idols are the pinnacle	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+625	s626	57,209,6,127	of Japanese culture," he	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+625	s626	49,209,6,141	said, so Feb. 6 is when they	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+625	s626	41,209,5,124	signed the Naval Treaty	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+627	s628	155,200,13,149		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,200,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,208,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,216,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,224,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,232,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,240,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,248,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,256,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,264,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,272,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,280,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,288,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,296,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,304,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,312,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,320,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	168,328,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+627	s628	155,203,13,140	Alexan Marco Church	MochiyPopOne-Regular.ttf	12	239	-	-	-	c	0.9	90	-	0
+627	s628	76,203,12,23		MochiyPopOne-Regular.ttf	10	239	-	-	181	c	1	90	-	0
+627	s628	76,205,12,19	Info	MochiyPopOne-Regular.ttf	10	239	-	-	-	c	0.9	90	-	0
+627	s628	38,208,37,168		Silkscreen-Regular.ttf	8	1	-	-	237	c	1	90	-	0
+627	s628	65,209,6,138	Shalala, shalala! A lovely	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+627	s628	57,209,5,121	kiss! It's a once-a-year	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+627	s628	49,209,6,125	chance, so hand-deliver	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+627	s628	41,209,5,132	sweets in the chapel (lol)	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+629	s630	155,200,13,128		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+629	s630	168,200,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+629	s630	168,208,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+629	s630	168,216,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+629	s630	168,224,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+629	s630	168,232,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+629	s630	168,240,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+629	s630	168,248,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+629	s630	168,256,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+629	s630	168,264,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+629	s630	168,272,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+629	s630	168,280,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+629	s630	155,203,13,120	Hakuo Academy Hall	MochiyPopOne-Regular.ttf	12	239	-	-	-	c	0.8	90	-	0
+629	s630	76,203,12,23		MochiyPopOne-Regular.ttf	10	239	-	-	181	c	1	90	-	0
+629	s630	76,205,12,19	Info	MochiyPopOne-Regular.ttf	10	239	-	-	-	c	0.9	90	-	0
+629	s630	38,208,37,168		Silkscreen-Regular.ttf	8	1	-	-	237	c	1	90	-	0
+629	s630	65,209,6,15	MS,	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+629	s630	57,209,6,95	PS, GK and so on...	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+629	s630	49,209,5,88	I hate to admit it:	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+629	s630	41,209,5,96	the generation gap	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+631	s632	155,200,13,101		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	168,200,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	168,208,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	168,216,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	168,224,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	168,232,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	168,240,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	168,248,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	168,256,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	168,264,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	168,272,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	168,280,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	168,288,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+631	s632	155,203,13,92	Naginagi Land	MochiyPopOne-Regular.ttf	12	239	-	-	-	c	0.9	90	-	0
+631	s632	76,203,12,23		MochiyPopOne-Regular.ttf	10	239	-	-	181	c	1	90	-	0
+631	s632	76,205,12,19	Info	MochiyPopOne-Regular.ttf	10	239	-	-	-	c	0.9	90	-	0
+631	s632	38,208,37,168		Silkscreen-Regular.ttf	8	1	-	-	237	c	1	90	-	0
+631	s632	65,209,5,153	Come to the Sanzenin family's	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+631	s632	57,209,5,127	Naginagi Land! You might	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+631	s632	49,209,5,140	meet a wonderful ojousama	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+631	s632	41,209,5,121	in this amusement park!	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+633	s634	155,200,13,144		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+633	s634	168,200,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+633	s634	168,208,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+633	s634	168,216,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+633	s634	168,224,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+633	s634	168,232,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+633	s634	168,240,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+633	s634	168,248,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+633	s634	168,256,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+633	s634	168,264,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+633	s634	168,272,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+633	s634	168,280,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+633	s634	155,203,13,135	Hakuo Academy Hall	MochiyPopOne-Regular.ttf	12	239	-	-	-	c	0.9	90	-	0
+633	s634	76,203,12,23		MochiyPopOne-Regular.ttf	10	239	-	-	181	c	1	90	-	0
+633	s634	76,205,12,19	Info	MochiyPopOne-Regular.ttf	10	239	-	-	-	c	0.9	90	-	0
+633	s634	38,208,37,168		Silkscreen-Regular.ttf	8	1	-	-	237	c	1	90	-	0
+633	s634	65,209,6,92	When winter ends,	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+633	s634	57,209,5,120	ditch the doujinshi and	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+633	s634	49,209,5,78	go out to town!	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+633	s634	41,209,6,127	It's not easy, but still...	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+635	s636	155,200,13,124		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,200,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,208,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,216,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,224,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,232,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,240,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,248,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,256,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,264,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,272,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,280,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,288,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	168,296,1,8		MochiyPopOne-Regular.ttf	12	239	-	-	178	c	1	90	-	0
+635	s636	155,203,13,115	Hakuo Grand Hall	MochiyPopOne-Regular.ttf	12	239	-	-	-	c	0.9	90	-	0
+635	s636	76,203,12,23		MochiyPopOne-Regular.ttf	10	239	-	-	181	c	1	90	-	0
+635	s636	76,205,12,19	Info	MochiyPopOne-Regular.ttf	10	239	-	-	-	c	0.9	90	-	0
+635	s636	38,208,37,168		Silkscreen-Regular.ttf	8	1	-	-	237	c	1	90	-	0
+635	s636	65,209,5,110	This is truly the last	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+635	s636	57,209,6,138	contest! Little friends, big	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+635	s636	49,209,5,135	friends - everyone gather	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+635	s636	41,209,5,143	beneath the Legendary Tree!	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0

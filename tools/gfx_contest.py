@@ -1,0 +1,92 @@
+"""gfx.py for the contest group (also used by room): empty OBJ cells export as blank, exp_bg10/11 (637, 639) borrow
+contest_exp_bg_s.NCLR for the preview, and the `base` column accepts `under:cN[:row]` = the shared (plate) tiles of
+ANOTHER cell cN of the same NCGR, placed by OAM origin, optionally recoloured to palette row `row`. Use it when the
+cell's own plate tiles are also its lettering tiles (so plain `under` keeps Japanese).
+Usage: python -X utf8 tools/gfx_contest.py export|draw|check ... (same arguments as tools/gfx.py)."""
+import sys
+from pathlib import Path
+
+import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gfx  # noqa: E402
+
+for _n in (637, 639):
+    gfx.PALETTES[_n] = "Bg/contest_exp_bg_s.NCLR"
+for _n in (1103, 1104):  # room OBJ banks share myroom_obj.NCLR
+    gfx.PALETTES[_n] = "Bg/myroom_obj.NCLR"
+
+_orig_blocks = gfx.blocks_obj
+
+
+def blocks_obj(cell, n):
+    try:
+        return _orig_blocks(cell, n)
+    except ValueError:
+        return [], 8, 8, (0, 0)
+
+
+gfx.blocks_obj = blocks_obj
+
+_orig_draw_rows = gfx.draw_rows
+
+
+def _under_other(rom, ncgr, part, src, row, src_ncgr=None):
+    """Plate-only pixels of cell `src` (tiles shared with other cells; of another NCGR if src_ncgr), shifted to
+    `part`'s OAM origin."""
+    img_, idx, _ = gfx.render(rom, ncgr, part)
+    a = np.zeros_like(idx)
+    sn = src_ncgr or ncgr
+    share = gfx.users(rom, sn)
+    f = rom.files[sn]
+    t = gfx.tiles(f)
+    (sx, sy) = gfx.blocks_obj(rom.files[gfx.cell_file(rom, sn)], int(src[1:]))[3]
+    (tx, ty) = gfx.blocks_obj(rom.files[gfx.cell_file(rom, ncgr)], int(part[1:]))[3]
+    dx, dy = sx - tx, sy - ty
+    for x, y, tile, hf, vf, pal in gfx.layout(rom, sn, src)[0]:
+        if tile < len(t) and len(share.get(tile, ())) > 1:
+            px = t[tile][:, ::-1] if hf else t[tile]
+            px = px[::-1] if vf else px
+            val = px.astype(np.uint16) + ((pal if row is None else row) * 16 if not gfx.deep(f) else 0)
+            yy, xx = y + dy, x + dx
+            if 0 <= yy and 0 <= xx and yy + 8 <= a.shape[0] and xx + 8 <= a.shape[1]:
+                a[yy:yy+8, xx:xx+8][px != 0] = val[px != 0]
+    return a
+
+
+def draw_rows(rom, ncgr, part, rows):
+    if not any(str(r.get("base", "")).startswith(("under:", "plate:")) for r in rows):
+        return _orig_draw_rows(rom, ncgr, part, rows)
+    # Rows with an `under:`/`plate:` base: paint the plate first, then run the remaining rows through the original.
+    plain = []
+    plate = None
+    for r in rows:
+        b = str(r.get("base", ""))
+        if b.startswith("under:"):
+            bits = b.split(":")
+            plate = _under_other(rom, ncgr, part, bits[1], int(bits[2]) if len(bits) > 2 else None)
+            r = dict(r, base="-")
+        elif b.startswith("plate:"):
+            bits = b.split(":")
+            plate = _under_other(rom, ncgr, part, bits[2], int(bits[3]) if len(bits) > 3 else None, int(bits[1]))
+            r = dict(r, base="-")
+        plain.append(r)
+    orig_render = gfx.render
+
+    def render(rom_, n, p):
+        img_, idx, blocks = orig_render(rom_, n, p)
+        if p == part and n == ncgr:
+            idx = plate.copy()
+        return img_, idx, blocks
+
+    gfx.render = render
+    try:
+        return _orig_draw_rows(rom, ncgr, part, plain)
+    finally:
+        gfx.render = orig_render
+
+
+gfx.draw_rows = draw_rows
+
+if __name__ == "__main__":
+    sys.exit(gfx.main(sys.argv[1:]))

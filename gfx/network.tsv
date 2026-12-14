@@ -1,0 +1,28 @@
+ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
+971	c0	17,4,13,5		MochiyPopOne-Regular.ttf	13	8	1	12	0	c	1	90	-	0
+971	c0	17,41,13,5		MochiyPopOne-Regular.ttf	13	8	1	12	0	c	1	90	-	0
+971	c0	10,9,19,32	Yes	MochiyPopOne-Regular.ttf	15	8	1	12	0	c	0.9	90	-	0
+971	c1	17,4,13,5		MochiyPopOne-Regular.ttf	13	8	1	12	0	c	1	90	-	0
+971	c1	17,41,13,5		MochiyPopOne-Regular.ttf	13	8	1	12	0	c	1	90	-	0
+971	c1	10,9,19,32	Yes	MochiyPopOne-Regular.ttf	15	8	1	12	0	c	0.9	90	-	0
+971	c2	17,4,13,5		MochiyPopOne-Regular.ttf	13	24	17	28	0	c	1	90	-	0
+971	c2	17,41,13,5		MochiyPopOne-Regular.ttf	13	24	17	28	0	c	1	90	-	0
+971	c2	10,9,19,32	Yes	MochiyPopOne-Regular.ttf	15	24	17	28	0	c	0.9	90	-	0
+971	c3	17,4,13,5		MochiyPopOne-Regular.ttf	13	8	1	12	0	c	1	90	-	0
+971	c3	17,41,13,5		MochiyPopOne-Regular.ttf	13	8	1	12	0	c	1	90	-	0
+971	c3	10,9,19,32	No	MochiyPopOne-Regular.ttf	15	8	1	12	0	c	1	90	-	0
+971	c4	17,4,13,5		MochiyPopOne-Regular.ttf	13	8	1	12	0	c	1	90	-	0
+971	c4	17,41,13,5		MochiyPopOne-Regular.ttf	13	8	1	12	0	c	1	90	-	0
+971	c4	10,9,19,32	No	MochiyPopOne-Regular.ttf	15	8	1	12	0	c	1	90	-	0
+971	c5	17,4,13,5		MochiyPopOne-Regular.ttf	13	24	17	28	0	c	1	90	-	0
+971	c5	17,41,13,5		MochiyPopOne-Regular.ttf	13	24	17	28	0	c	1	90	-	0
+971	c5	10,9,19,32	No	MochiyPopOne-Regular.ttf	15	24	17	28	0	c	1	90	-	0
+971	c6	17,4,13,5		MochiyPopOne-Regular.ttf	13	8	1	12	0	c	1	90	-	0
+971	c6	17,41,13,5		MochiyPopOne-Regular.ttf	13	8	1	12	0	c	1	90	-	0
+971	c6	10,9,19,32	Next	MochiyPopOne-Regular.ttf	15	8	1	12	0	c	0.8	90	-	0
+971	c7	17,4,13,5		MochiyPopOne-Regular.ttf	13	8	1	12	0	c	1	90	-	0
+971	c7	17,41,13,5		MochiyPopOne-Regular.ttf	13	8	1	12	0	c	1	90	-	0
+971	c7	10,9,19,32	Next	MochiyPopOne-Regular.ttf	15	8	1	12	0	c	0.8	90	-	0
+971	c8	17,4,13,5		MochiyPopOne-Regular.ttf	13	24	17	28	0	c	1	90	-	0
+971	c8	17,41,13,5		MochiyPopOne-Regular.ttf	13	24	17	28	0	c	1	90	-	0
+971	c8	10,9,19,32	Next	MochiyPopOne-Regular.ttf	15	24	17	28	0	c	0.8	90	-	0

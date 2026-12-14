@@ -140,7 +140,10 @@ def layout(rom, ncgr, part):
 def render(rom, ncgr, part):
     f = rom.files[ncgr]
     t = tiles(f)
-    rgb, _ = palette(rom, ncgr)
+    try:
+        rgb, _ = palette(rom, ncgr)
+    except SystemExit:  # no NCLR found: grey ramp (the index values, which the import uses, are still right)
+        rgb = np.repeat(np.arange(256, dtype=np.uint8)[:, None], 3, 1)
     blocks, w, h = layout(rom, ncgr, part)
     shallow = not deep(f)
     idx = np.zeros((h, w), np.uint16)  # palette row * 16 + index (4 bpp) or index (8 bpp)
@@ -352,11 +355,130 @@ def imported_obj(rom, ncgr, part, a, t):
     return conflicts, set(new_tiles)
 
 
+def bg_parts(rom, ncgr):
+    """Every screen known to draw with BG bank ncgr: work/survey/index.tsv pairs, gfx/*.tsv rows and gfx/out
+    images for it, and gfx/pairs.tsv (`ncgr<TAB>screen id`, for screens the survey paired with another bank)."""
+    parts = set()
+    index = ROOT / "work/survey/index.tsv"
+    if index.is_file():
+        for line in index.read_text("utf8").splitlines()[1:]:
+            c = line.split("\t")
+            if c[0] == str(ncgr) and len(c) > 2 and c[2].isdigit():
+                parts.add("s" + c[2])
+    for tsv in GFX.glob("*.tsv"):
+        for line in tsv.read_text("utf8").splitlines()[1:]:
+            c = line.split("\t")
+            if len(c) > 1 and c[0] == str(ncgr) and c[1].startswith("s"):
+                parts.add(c[1])
+    for npy in (GFX / "out").glob(f"*/{ncgr}_s*.npy"):
+        parts.add(npy.stem.split("_", 1)[1])
+    pairs = GFX / "pairs.tsv"
+    if pairs.is_file():
+        for line in pairs.read_text("utf8").splitlines():
+            c = line.split("\t")
+            if len(c) > 1 and c[0].strip() == str(ncgr) and c[1].strip().isdigit():
+                parts.add("s" + c[1].strip())
+    # gfx/banks.tsv `screen<TAB>bank`: the bank a screen really draws with (verified by rendering), which
+    # overrides the survey's pairing: the screen is dropped from every other bank.
+    banks = GFX / "banks.tsv"
+    if banks.is_file():
+        for line in banks.read_text("utf8").splitlines():
+            c = line.split("\t")
+            if len(c) > 1 and c[0].strip().isdigit() and c[1].strip().isdigit():
+                if c[1].strip() == str(ncgr):
+                    parts.add("s" + c[0].strip())
+                else:
+                    parts.discard("s" + c[0].strip())
+    return parts
+
+
+def banks_verified(ncgr):
+    """True when gfx/banks.tsv names this bank (its rows were found by rendering every screen with every bank)."""
+    banks = GFX / "banks.tsv"
+    return banks.is_file() and any(line.split("\t")[1:2] == [str(ncgr)] for line in banks.read_text("utf8").splitlines())
+
+
+def import_bg(rom, ncgr, images, t):
+    """Re-tile the BG screens `images` ({part: image values}) drawn with bank ncgr, writing into tile array t.
+
+    Unchanged blocks keep their tile. A changed block points at a tile that already holds its pixels (any flip)
+    and that nothing rewrites, or gets a tile from the pool: tiles that only the changed blocks of these screens
+    showed, plus tiles no known screen shows (bg_parts) that are blank. Returns (conflicts, {screen id: bytes})."""
+    f = rom.files[ncgr]
+    shallow = not deep(f)
+    orig = tiles(f)
+    n = len(t)
+    refs = {}  # tile -> number of block uses that stay (other screens, unchanged blocks)
+    changed_refs = set()
+    layouts = {}
+    for p in bg_parts(rom, ncgr):
+        try:
+            blocks, w, h = layout(rom, ncgr, p)
+        except Exception:
+            continue
+        a = images.get(p)
+        if a is not None:
+            layouts[p] = (blocks, w, h)
+            o = render(rom, ncgr, p)[1]
+        for x, y, tile, hf, vf, pal in blocks:
+            if a is not None and a[y:y+8, x:x+8].shape == (8, 8) and not (a[y:y+8, x:x+8] == o[y:y+8, x:x+8]).all():
+                changed_refs.add(tile)
+            else:
+                refs[tile] = refs.get(tile, 0) + 1
+    stable = set(refs)
+    pool = sorted(tile for tile in changed_refs if tile not in stable and 0 < tile < n)
+    verified = banks_verified(ncgr)  # every screen of this bank is in gfx/banks.tsv: unused tiles are truly unused
+    pool += [tile for tile in range(1, n)
+             if tile not in stable and tile not in changed_refs and (verified or not orig[tile].any())]
+    known = {}
+    for tile in sorted(stable):
+        if tile < n:
+            for hf in (False, True):
+                for vf in (False, True):
+                    px = orig[tile][:, ::-1] if hf else orig[tile]
+                    px = px[::-1] if vf else px
+                    known.setdefault(px.tobytes(), (tile, hf, vf))
+    fresh, conflicts, screens = {}, [], {}
+    for p, (blocks, w, h) in sorted(layouts.items()):
+        a, o = images[p], render(rom, ncgr, p)[1]
+        sid = int(p[1:])
+        scr = bytearray(rom.files[sid])
+        for k, (x, y, tile, hf, vf, pal) in enumerate(blocks):
+            new = a[y:y+8, x:x+8]
+            if new.shape != (8, 8) or (new == o[y:y+8, x:x+8]).all():
+                continue
+            if shallow:
+                rows = set((new[new % 16 != 0] // 16).tolist())
+                if len(rows) > 1:
+                    conflicts.append((tile, x, y, "colours from more than one palette row in one tile"))
+                    continue
+                pal = rows.pop() if rows else pal
+                px = (new % 16).astype(np.uint8)
+            else:
+                px = (new % 256).astype(np.uint8)
+            key = px.tobytes()
+            if key in known:
+                nt, nhf, nvf = known[key]
+            elif key in fresh:
+                nt, nhf, nvf = fresh[key], False, False
+            elif pool:
+                nt, nhf, nvf = pool.pop(0), False, False
+                t[nt] = px
+                fresh[key] = nt
+            else:
+                conflicts.append((tile, x, y, "no free tile left in the bank"))
+                continue
+            struct.pack_into("<H", scr, 36 + 2*k, nt | (1024 if nhf else 0) | (2048 if nvf else 0) | (pal << 12))
+        screens[sid] = bytes(scr)
+    return conflicts, screens
+
+
 def imported(rom, ncgr, part, a, t):
     """Write image values `a` back into tile array t. Returns conflicts [(tile, x, y, why)]."""
     if part.startswith("c"):
         conflicts, _ = imported_obj(rom, ncgr, part, a, t)
         return conflicts
+    return import_bg(rom, ncgr, {part: a}, t)[0]
     f = rom.files[ncgr]
     shallow = not deep(f)
     blocks, w, h = layout(rom, ncgr, part)
@@ -415,7 +537,10 @@ def linear_twin(rom, ncgr, t):
         return out
 
     old = flat(g)
-    assert (objects(tiles(f), old.copy()) == old).all(), f"{twin} is not the linear twin of {ncgr}"
+    if not (objects(tiles(f), old.copy()) == old).all():
+        # Not the 1364/1365 layout: left as is, so check in-game which of the two files the screen loads.
+        print(f"warning: {twin} is not the linear twin of {ncgr}; NCBR left unchanged")
+        return None
     new = objects(t, old.copy()).astype(np.uint8)
     data = (new[0::2] & 15) | (new[1::2] << 4) if shallow else new
     out = bytearray(g)
@@ -425,14 +550,25 @@ def linear_twin(rom, ncgr, t):
 
 def apply(rom):
     """build.py: import every drawn image under gfx/out/."""
-    changed = {}
+    changed, bg = {}, {}
     for npy in sorted((GFX / "out").glob("*/*.npy")):
         ncgr, part = npy.stem.split("_", 1)
         ncgr = int(ncgr)
         t = changed.setdefault(ncgr, tiles(rom.files[ncgr]))
+        if part.startswith("s"):
+            bg.setdefault(ncgr, {})[part] = np.load(npy)
+            continue
         bad = imported(rom, ncgr, part, np.load(npy), t)
         if bad:
             raise SystemExit(f"{npy}: {len(bad)} conflicting tiles, first {bad[0]}")
+    screens = {}
+    for ncgr, images in bg.items():  # every screen of one bank together: they share its free tiles
+        bad, scr = import_bg(rom, ncgr, images, changed[ncgr])
+        if bad:
+            raise SystemExit(f"BG bank {ncgr}: {len(bad)} conflicting tiles, first {bad[0]}")
+        screens.update(scr)
+    for sid, data in screens.items():
+        rom.files[sid] = data
     twins = 0
     for ncgr, t in changed.items():
         old = bytes(rom.files[ncgr])
@@ -449,6 +585,29 @@ def apply(rom):
         rom.files[ncgr] = bytes(new)
     if changed:
         print(f"{len(changed)} graphics files re-imported, {twins} identical twins")
+
+
+def check(rom, group):
+    """Every image of GROUP re-imports cleanly; BG screens are checked with every drawn screen of their bank
+    (all groups), since they share its free tiles."""
+    bad = 0
+    banks = set()
+    for npy in sorted((GFX / "out" / group).glob("*.npy")):
+        ncgr, part = npy.stem.split("_", 1)
+        if part.startswith("s"):
+            banks.add(int(ncgr))
+            continue
+        conflicts = imported(rom, int(ncgr), part, np.load(npy), tiles(rom.files[int(ncgr)]))
+        for c in conflicts[:5]:
+            print(f"{npy.name}: tile {c[0]} at {c[1]},{c[2]}: {c[3]}")
+        bad += bool(conflicts)
+    for ncgr in sorted(banks):
+        images = {p.stem.split("_", 1)[1]: np.load(p) for p in (GFX / "out").glob(f"*/{ncgr}_s*.npy")}
+        conflicts, _ = import_bg(rom, ncgr, images, tiles(rom.files[ncgr]))
+        for c in conflicts[:5]:
+            print(f"BG bank {ncgr}: tile {c[0]} at {c[1]},{c[2]}: {c[3]}")
+        bad += bool(conflicts)
+    return 1 if bad else 0
 
 
 def main(argv):
@@ -481,14 +640,7 @@ def main(argv):
         return 0
     if a.cmd == "check":
         draw(a.arg, rom)
-        bad = 0
-        for npy in sorted((GFX / "out" / a.arg).glob("*.npy")):
-            ncgr, part = npy.stem.split("_", 1)
-            conflicts = imported(rom, int(ncgr), part, np.load(npy), tiles(rom.files[int(ncgr)]))
-            for c in conflicts[:5]:
-                print(f"{npy.name}: tile {c[0]} at {c[1]},{c[2]}: {c[3]}")
-            bad += bool(conflicts)
-        return 1 if bad else 0
+        return check(rom, a.arg)
 
 
 if __name__ == "__main__":
