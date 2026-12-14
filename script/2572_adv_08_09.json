@@ -1,6 +1,6 @@
 [
 {"id": "2572:013B", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2572:0155", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2572:0155", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2572:0171", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2572:0183", "box": "dialogue", "jp": "…地球は青かった…。", "en": "...The Earth was blue...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2572:01AF", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
@@ -34,7 +34,7 @@
 {"id": "2572:06BF", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2572:06D3", "box": "dialogue", "jp": "いじられキャラの瀬川さんは、@n「あの二人」とセットでこそ@nキャラが生きるというもの！", "en": "You're the one who gets teased, Segawa-san! Your character only comes alive as a set with \"those two\"!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2572:0733", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2572:0747", "box": "dialogue", "jp": "そう！@nあなたは@nエビス○なのよ！", "en": "That's right! You're the Ebisumaru of the group!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2572:0747", "box": "dialogue", "jp": "そう！@nあなたは@nエビス○なのよ！", "en": "That's right! You're the Ebisu-*bleep* of the group!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2572:077D", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2572:0791", "box": "dialogue", "jp": "ハンバーガーと@nセットのフライドポテト@nと言い換えてもいい！", "en": "Or put another way, you're the fries that come in the hamburger set!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2572:07D9", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

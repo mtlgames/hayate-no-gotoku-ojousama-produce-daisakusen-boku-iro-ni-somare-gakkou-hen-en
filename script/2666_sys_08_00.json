@@ -85,7 +85,7 @@
 {"id": "2666:1266", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2666:127A", "box": "dialogue", "jp": "あ、いや、なんでもないっ。", "en": "Ah, no, never mind!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2666:12D7", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2666:12EB", "box": "dialogue", "jp": "……？", "en": "", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2666:12EB", "box": "dialogue", "jp": "……？", "en": "...?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2666:12FD", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2666:1311", "box": "dialogue", "jp": "何が素晴らしいんだ？", "en": "What's so wonderful?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2666:1345", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

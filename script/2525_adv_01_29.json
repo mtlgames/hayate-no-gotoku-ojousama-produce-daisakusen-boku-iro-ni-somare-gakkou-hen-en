@@ -24,7 +24,7 @@
 {"id": "2525:05EA", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2525:0600", "box": "dialogue", "jp": "え、だって…見た目が@n美しくないじゃないですか。", "en": "Well, because... it doesn't look beautiful, does it?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2525:064E", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2525:065C", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
+{"id": "2525:065C", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2525:0696", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2525:06AC", "box": "dialogue", "jp": "大切な事だと思います…けど？", "en": "I think that matters... doesn't it?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2525:071F", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

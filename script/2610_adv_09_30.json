@@ -60,7 +60,7 @@
 {"id": "2610:0E80", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2610:0E94", "box": "dialogue", "jp": "…なに？@n冷蔵庫の中のものが腐ってた？@n洗濯物が干しっぱなしだった…？", "en": "...What? The stuff in the fridge went bad? The laundry was left hanging out...?", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2610:0EFA", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2610:0F1E", "box": "dialogue", "jp": "う、うるさい！@n小姑めー！@nアンタに仕事作ってやったのよ！", "en": "Sh-shut up! You nagging mother-in-law! I made work for you, that's all!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2610:0F1E", "box": "dialogue", "jp": "う、うるさい！@n小姑めー！@nアンタに仕事作ってやったのよ！", "en": "Sh-shut up! You nagging sister-in-law! I was just giving you some work to do!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2610:0F91", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2610:0FA5", "box": "dialogue", "jp": "この前なんか、@nバレエの練習中に@nうっかり鏡割ったでしょ…。", "en": "The other day, I accidentally broke a mirror during ballet practice, right...?", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2610:0FF9", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

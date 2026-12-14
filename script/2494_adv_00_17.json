@@ -62,7 +62,7 @@
 {"id": "2494:0F83", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2494:0F8F", "box": "dialogue", "jp": "べ、別に勝負なんだから@n仕方のない事だろう？", "en": "W-well, it's a match, so it can't be helped, right?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2494:0FCD", "box": "speaker", "jp": "伊澄", "en": "Isumi", "max": 14},
-{"id": "2494:0FD9", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
+{"id": "2494:0FD9", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
 {"id": "2494:1013", "box": "speaker", "jp": "伊澄", "en": "Isumi", "max": 14},
 {"id": "2494:1027", "box": "dialogue", "jp": "それもそうですね。", "en": "That's true, I suppose.", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
 {"id": "2494:1062", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
@@ -94,7 +94,7 @@
 {"id": "2494:14A1", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2494:14AD", "box": "dialogue", "jp": "負けた！　この私が…。", "en": "I lost! Me, of all people...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2494:14ED", "box": "speaker", "jp": "サキ", "en": "Saki", "max": 14},
-{"id": "2494:14F9", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Saki", "max": 30, "speaker_jp": "サキ"},
+{"id": "2494:14F9", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Saki", "max": 30, "speaker_jp": "サキ"},
 {"id": "2494:1541", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2494:154D", "box": "dialogue", "jp": "…………。", "en": "............", "speaker": "Nagi", "max": 30, "same": "2487:09D2", "speaker_jp": "ナギ"},
 {"id": "2494:1563", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
@@ -284,5 +284,5 @@
 {"id": "2494:380A", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2494:3816", "box": "dialogue", "jp": "…………。", "en": "............", "speaker": "Nagi", "max": 30, "same": "2487:09D2", "speaker_jp": "ナギ"},
 {"id": "2494:3852", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2494:3866", "box": "dialogue", "jp": "…………ぞ！", "en": "............I mean it!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"}
+{"id": "2494:3866", "box": "dialogue", "jp": "…………ぞ！", "en": "......Scratch the \"lulz\"!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"}
 ]

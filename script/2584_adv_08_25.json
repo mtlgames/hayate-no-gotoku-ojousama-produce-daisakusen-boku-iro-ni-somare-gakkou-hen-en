@@ -42,7 +42,7 @@
 {"id": "2584:0845", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2584:085F", "box": "dialogue", "jp": "にゃはは～、ゴメンね～♪", "en": "Nyahaha~, sorry~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2584:088F", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2584:08B1", "box": "dialogue", "jp": "…せっかく優勝したのに？@n何も願わなくていいのかって？", "en": "...You won, so don't I want to wish for something, you ask?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2584:08B1", "box": "dialogue", "jp": "…せっかく優勝したのに？@n何も願わなくていいのかって？", "en": "...After I went and won the whole thing? Am I sure I don't want to make a wish?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2584:0905", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2584:091F", "box": "dialogue", "jp": "いーのいーの♪@nお嬢様コンテストが@nとっても面白かったし、", "en": "It's fine, it's fine♪ The Ojousama Contest was super fun,", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2584:0965", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

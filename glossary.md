@@ -64,6 +64,12 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | お嬢様コンテスト | Ojousama Contest | | | Lady Contest |
+| 執事コンテスト | Butler Contest | | Izumi's imagined contest for butlers | |
+| ケレ・ナグーレ | Kere Nagure | | Naginagi Land mascot / forest fairy; gloss the 蹴れ/殴れ pun as "Kick 'em, Punch 'em" where the joke needs it | Kickem Punchem |
+| ナギナギランド | Naginagi Land | | amusement park on the Sanzenin grounds | |
+| 謎のカベ | Mystery Wall | | contest effect (謎の空間 -> mystery void) | |
+| 乙女ロード | Otome Road | | Ikebukuro street | |
+| 太公望 | Taikoubou | | | |
 | お嬢様プロデュース大作戦 | Operation Ojousama Produce | | the game's title | |
 | ボク色にそまれっ | Take On My Colors | | title subtitle (ボク色にそまれっ！ -> Take On My Colors!) | |
 | ハムスター | Hamster | | Nagi's nickname for Ayumu (capitalised as a name) | |

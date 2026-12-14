@@ -6,7 +6,7 @@
 {"id": "2544:0213", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2544:022B", "box": "dialogue", "jp": "……もう私たち、@n執事とお嬢様じゃ@nないのよね。", "en": "...We aren't butler and ojousama anymore, are we?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2544:0267", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2544:0277", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
+{"id": "2544:0277", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
 {"id": "2544:02A5", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2544:02BD", "box": "dialogue", "jp": "それで、その……。", "en": "So, um...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2544:02DB", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

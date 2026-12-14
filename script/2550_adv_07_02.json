@@ -26,7 +26,7 @@
 {"id": "2550:066B", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2550:0685", "box": "dialogue", "jp": "あ、違うんだ。ごめんね。@nちょっと幼少の頃の@n刷り込みが……。", "en": "Oh, it isn't? Sorry. It's just something drilled into me as a little kid...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2550:06DB", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2550:06F5", "box": "dialogue", "jp": "ま、まあ立ち話もアレだから、@n続きはＷｅｂで……じゃなくて@n私の家で聞くわ。", "en": "W-well, chatting standing up is kinda meh, so the rest is on the web... I mean, I'll hear it at my house.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2550:06F5", "box": "dialogue", "jp": "ま、まあ立ち話もアレだから、@n続きはＷｅｂで……じゃなくて@n私の家で聞くわ。", "en": "`W-well, we can't just stand here talking. For more details, visit my website... I mean, my house!`", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2550:07D7", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2550:07F1", "box": "dialogue", "jp": "……へえ～。@nお嬢様コンテストか～。", "en": "...Wow~ An Ojousama Contest, huh~", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2550:0821", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

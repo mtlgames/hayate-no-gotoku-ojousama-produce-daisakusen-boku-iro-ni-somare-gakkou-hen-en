@@ -8,7 +8,7 @@
 {"id": "2558:058D", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2558:0597", "box": "dialogue", "jp": "く、悔しいっ、@n負けちゃった……。", "en": "S-so frustrating... I lost...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2558:05D9", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2558:05ED", "box": "dialogue", "jp": "ふっ。@nハムとは違うのだよ…。", "en": "Hmph. I'm not some Ham, you know... not some Ham.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2558:05ED", "box": "dialogue", "jp": "ふっ。@nハムとは違うのだよ…。", "en": "Heh. This is no Hamster, girl! No Hamster!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2558:0617", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2558:0621", "box": "dialogue", "jp": "……角もないのにいばるなっ！！", "en": "...Don't act so big when you don't even have a horn!!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2558:0671", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

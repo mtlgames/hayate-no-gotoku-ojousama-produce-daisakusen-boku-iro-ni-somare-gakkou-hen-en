@@ -67,7 +67,7 @@
 {"id": "2499:0BDF", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2499:0BFB", "box": "dialogue", "jp": "……ほ、本当か？", "en": "...R-really?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2499:0C17", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2499:0C33", "box": "dialogue", "jp": "セクシーダイナマイツよりも、@nわ、私の方が……。", "en": "More than Sexy Dynamites, y-you like me...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2499:0C33", "box": "dialogue", "jp": "セクシーダイナマイツよりも、@nわ、私の方が……。", "en": "You mean... m-me, more than Sexy Dynamites...?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2499:0C6F", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2499:0C93", "box": "dialogue", "jp": "す、すす、す、スキ……なのか？", "en": "Y-y-you l-l-like me...?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2499:0CCF", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

@@ -26,7 +26,7 @@
 {"id": "2616:0651", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2616:0667", "box": "dialogue", "jp": "あ、ワタル君……！", "en": "Ah, Wataru-kun...!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2616:0685", "box": "speaker", "jp": "ワタル", "en": "Wataru", "max": 14},
-{"id": "2616:0693", "box": "dialogue", "jp": "………。", "en": "", "speaker": "Wataru", "max": 30, "speaker_jp": "ワタル"},
+{"id": "2616:0693", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Wataru", "max": 30, "speaker_jp": "ワタル"},
 {"id": "2616:06AF", "box": "speaker", "jp": "ワタル", "en": "Wataru", "max": 14},
 {"id": "2616:06C5", "box": "dialogue", "jp": "おまえも、@nマジで苦労してるみたいだな。", "en": "Looks like you're having a seriously rough time too.", "speaker": "Wataru", "max": 30, "speaker_jp": "ワタル"},
 {"id": "2616:06F9", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -50,9 +50,9 @@
 {"id": "2616:0A0D", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2616:0A23", "box": "dialogue", "jp": "じゃあ、僕も@nそのビデオを使って、@n次も勝たせてもらいますよ！", "en": "Then I'll use that video too, and win the next one!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2616:0A81", "box": "speaker", "jp": "ワタル", "en": "Wataru", "max": 14},
-{"id": "2616:0A8F", "box": "dialogue", "jp": "………。", "en": "", "speaker": "Wataru", "max": 30, "same": "2616:0693", "speaker_jp": "ワタル"},
+{"id": "2616:0A8F", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Wataru", "max": 30, "same": "2616:0693", "speaker_jp": "ワタル"},
 {"id": "2616:0AA3", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2616:0AB9", "box": "dialogue", "jp": "………。", "en": "", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
+{"id": "2616:0AB9", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
 {"id": "2616:0ACD", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2616:0AE3", "box": "dialogue", "jp": "いや、やっぱり、@nこれでコンテストは@n最後にしたい……かな。", "en": "No, actually, I'd like this to be my last contest... I think.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
 ]

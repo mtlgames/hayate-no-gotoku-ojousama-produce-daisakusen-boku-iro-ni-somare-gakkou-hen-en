@@ -32,7 +32,7 @@
 {"id": "2500:0605", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2500:0631", "box": "dialogue", "jp": "うるさいっ！@nなんでもいいから早くだっ！！", "en": "Shut up! Just go, hurry!!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2500:0679", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2500:069D", "box": "dialogue", "jp": "ん？@n人に聞かれたらマズイ願いは@nこのゲームに年齢制限が付く？", "en": "Hm? If it's a wish nobody can overhear, this game will get an age rating?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2500:069D", "box": "dialogue", "jp": "ん？@n人に聞かれたらマズイ願いは@nこのゲームに年齢制限が付く？", "en": "Hm? If my wish is too embarrassing to say out loud, they'll slap an age restriction on this game?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2500:06F9", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2500:0715", "box": "dialogue", "jp": "このバカがっ！@n誰がゾンビを吹っ飛ばしたり@nハーレムを作ったりするかっ！", "en": "You idiot! As if I'd wish to blast away zombies or build myself a harem!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2500:0769", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
@@ -52,7 +52,7 @@
 {"id": "2500:0963", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2500:097F", "box": "dialogue", "jp": "……大人の雰囲気の@n女にしてくれ！", "en": "...into a woman with a grown-up air!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2500:09AD", "box": "speaker", "jp": "伝説の樹", "en": "Legendary Tree", "max": 14},
-{"id": "2500:09BD", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Legendary Tree", "max": 30, "speaker_jp": "伝説の樹"},
+{"id": "2500:09BD", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Legendary Tree", "max": 30, "speaker_jp": "伝説の樹"},
 {"id": "2500:09D3", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2500:09DF", "box": "dialogue", "jp": "…………。", "en": "............", "speaker": "Nagi", "max": 30, "same": "2487:09D2", "speaker_jp": "ナギ"},
 {"id": "2500:09F5", "box": "speaker", "jp": "伝説の樹", "en": "Legendary Tree", "max": 14},
@@ -92,5 +92,5 @@
 {"id": "2500:0F91", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2500:0F9D", "box": "dialogue", "jp": "大人っぽくなったら…、@nおまえが喜んでくれるかなって。", "en": "I thought if I looked more grown-up... maybe you'd be happy.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2500:0FDF", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2500:0FEB", "box": "dialogue", "jp": "だっておまえ……@n大人な雰囲気の女が@n好きなんだろ…？", "en": "Because you... like grown-up women... don't you...?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"}
+{"id": "2500:0FEB", "box": "dialogue", "jp": "だっておまえ……@n大人な雰囲気の女が@n好きなんだろ…？", "en": "Because you... like women who seem mature... don't you...?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"}
 ]

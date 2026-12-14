@@ -40,5 +40,5 @@
 {"id": "2489:0909", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2489:0915", "box": "dialogue", "jp": "お、覚えてろーっ！！", "en": "Y-you'll pay for this!!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2489:0951", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2489:0961", "box": "dialogue", "jp": "…………？", "en": "", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
+{"id": "2489:0961", "box": "dialogue", "jp": "…………？", "en": "...?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
 ]

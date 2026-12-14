@@ -75,7 +75,7 @@
 {"id": "2497:0E95", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2497:0EB1", "box": "dialogue", "jp": "うん、おまえの意見を聞くのも@n参考になるかもしれないな。", "en": "Yeah, hearing your opinion might be useful to me.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2497:0EF5", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2497:0F11", "box": "dialogue", "jp": "これから、おまえを@n読者一号にしてやってもいいぞ？", "en": "From now on, I might just make you my Reader No. 1, you know?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2497:0F11", "box": "dialogue", "jp": "これから、おまえを@n読者一号にしてやってもいいぞ？", "en": "From now on, I might just let you be my very first reader!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2497:0F5B", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2497:0F6F", "box": "dialogue", "jp": "あ！@nお、おまえがどうしてもって@n言うのなら、だけどな！", "en": "Ah! O-only if you really insist, that is!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2497:0FBF", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

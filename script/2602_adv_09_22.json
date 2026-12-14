@@ -41,7 +41,7 @@
 {"id": "2602:08D5", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2602:08E9", "box": "dialogue", "jp": "…………@n私だって、@n女の子なんだから。", "en": "............I'm a girl too, you know.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2602:091D", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2602:0931", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2602:0931", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2602:0953", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2602:0967", "box": "dialogue", "jp": "おえ！　とか言うなーーー！！！", "en": "Don't go \"blegh!\" at me!!!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2602:09D3", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
@@ -61,7 +61,7 @@
 {"id": "2602:0C97", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2602:0CB3", "box": "dialogue", "jp": "というわけで、@n服とか小道具を買うので@nお金を貸しなさい。", "en": "So I'm buying clothes and props. Lend me some money.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2602:0D05", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2602:0D11", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Yukiji", "max": 30, "same": "2602:0931", "speaker_jp": "雪路"},
+{"id": "2602:0D11", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Yukiji", "max": 30, "same": "2602:0931", "speaker_jp": "雪路"},
 {"id": "2602:0D33", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2602:0D5F", "box": "dialogue", "jp": "…って、こら！@nどこいくのよ！？@n逃げるなあああああ！", "en": "...Hey, you! Where are you going?! Don't you ruuun!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2602:0DEB", "box": "narration", "jp": "@jお嬢様は@n{style3}ビューティフルマネー！！{close}@nをマスターした！", "en": "@j-ojousama has mastered {style3}Beautiful Money!!{close}!", "max": 30}

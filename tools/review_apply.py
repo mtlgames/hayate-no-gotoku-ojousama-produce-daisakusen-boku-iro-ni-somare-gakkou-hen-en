@@ -26,7 +26,7 @@ def parse(text):
         m = ID.match(line.strip())
         if m and level:
             parts = m.group(2).split(" - ")
-            out.append((level, m.group(1), parts[-1].strip() if len(parts) >= 3 else "", m.group(2)))
+            out.append((level, m.group(1), parts[-1].strip().strip("`") if len(parts) >= 2 else "", m.group(2)))
     return out
 
 

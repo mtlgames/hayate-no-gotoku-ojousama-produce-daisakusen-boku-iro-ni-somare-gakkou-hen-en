@@ -1,10 +1,10 @@
 [
 {"id": "2681:0104", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2681:0112", "box": "dialogue", "jp": "いよいよ、お嬢様コンテストの@n開始です！", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2681:0112", "box": "dialogue", "jp": "いよいよ、お嬢様コンテストの@n開始です！", "en": "At last, the Ojousama Contest begins!", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2681:0146", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2681:0154", "box": "dialogue", "jp": "コンテストは、お嬢様とお嬢様のプライドを賭けた一騎打ち方式で行われます。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2681:0154", "box": "dialogue", "jp": "コンテストは、お嬢様とお嬢様のプライドを賭けた一騎打ち方式で行われます。", "en": "The contest is a one-on-one duel, with young ladies staking their pride against each other.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2681:01D0", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2681:01DE", "box": "dialogue", "jp": "あなたが戦いたい、勝ちたい@nお嬢様は、@nいったいどなたですか？", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2681:01DE", "box": "dialogue", "jp": "あなたが戦いたい、勝ちたい@nお嬢様は、@nいったいどなたですか？", "en": "So which young lady do you want to face and defeat?", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2681:0228", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2681:0236", "box": "dialogue", "jp": "さあ、指名をしてください。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"}
+{"id": "2681:0236", "box": "dialogue", "jp": "さあ、指名をしてください。", "en": "Go ahead, name your opponent.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"}
 ]

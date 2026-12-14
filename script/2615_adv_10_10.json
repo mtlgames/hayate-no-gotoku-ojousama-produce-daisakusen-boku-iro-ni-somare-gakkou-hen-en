@@ -6,7 +6,7 @@
 {"id": "2615:01F6", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2615:0214", "box": "dialogue", "jp": "とにかく、@nあと半分をこなせば@n念願の元の姿に……！", "en": "Anyway, once I get through the remaining half, I'll finally be back to my original form...!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2615:0260", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2615:0276", "box": "dialogue", "jp": "………。", "en": "", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
+{"id": "2615:0276", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
 {"id": "2615:029E", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2615:02BC", "box": "dialogue", "jp": "いや、その前に僕、@n優勝できるんでしょうかね…？", "en": "No, wait, before that... can I even win?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2615:031C", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -54,5 +54,5 @@
 {"id": "2615:0BE3", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2615:0BF7", "box": "dialogue", "jp": "後で酒代貸してくれないかな？", "en": "could you lend me some booze money later?", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2615:0C25", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2615:0C3B", "box": "dialogue", "jp": "………。", "en": "", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"}
+{"id": "2615:0C3B", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"}
 ]

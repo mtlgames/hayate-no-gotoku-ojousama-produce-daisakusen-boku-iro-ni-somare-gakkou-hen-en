@@ -26,7 +26,7 @@
 {"id": "2609:062F", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2609:0643", "box": "dialogue", "jp": "そろそろ、@n「酒とお金とギャンブル一代！」@nの秘密を教えてやるかー。", "en": "Guess it's time I taught you the secret of \"A Life of Booze, Cash and Gambling!\"", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2609:069F", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2609:06B3", "box": "dialogue", "jp": "あの技のコツは、@n極貧体験なのよ！", "en": "The trick to that move is dirt-poor experience!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2609:06B3", "box": "dialogue", "jp": "あの技のコツは、@n極貧体験なのよ！", "en": "The trick to that move is knowing what it's like to be flat broke!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2609:06F3", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2609:0707", "box": "dialogue", "jp": "つら～くくらぁ～い毎日を@nまぶたの裏に思い起こし…@nそして放つ！", "en": "Picture all those miserable, gloomy days behind your eyelids... and then let it rip!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2609:075F", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-TOKEN = re.compile(r"@[A-Za-z0-9]|\{(?:style3|close|lf|page)\}|%0?[0-9]*[a-z]|&[a-z0-9]")
+TOKEN = re.compile(r"@[A-Za-z0-9]|\{(?:style3|close|lf|page)\}|%0?[0-9]*[a-z]|%[0-9]|&[a-z0-9]")
 BREAKS = ("@n", "@N", "{lf}")
 PAGE = "{page}"
 # Non-ASCII glyphs the game font has: drawn as full-width CP932, two cells each.

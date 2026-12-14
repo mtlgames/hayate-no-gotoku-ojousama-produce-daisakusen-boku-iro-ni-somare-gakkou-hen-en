@@ -12,7 +12,7 @@
 {"id": "2533:062C", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2533:0642", "box": "dialogue", "jp": "私も初めてなんですが、@n何かその……、@nちょっと心配ですよね。", "en": "It's my first time too, but somehow... it's a little worrying, isn't it?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2533:068C", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2533:06A4", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
+{"id": "2533:06A4", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
 {"id": "2533:06CA", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2533:06E0", "box": "dialogue", "jp": "どうかしました？@n……もしかして、@n震えてます？", "en": "What's wrong? ......Could it be, you're trembling?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2533:0722", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

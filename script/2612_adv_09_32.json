@@ -72,7 +72,7 @@
 {"id": "2612:0FB9", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2612:0FCD", "box": "dialogue", "jp": "執事だったら！@nお嬢様が変わってようが@n何が好きだろうが…", "en": "If you're a butler! No matter how weird your ojousama is or what she likes...", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2612:1013", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2612:1027", "box": "dialogue", "jp": "そういうお嬢様が大好きです！@n…とか言ったって@nいいじゃないのよー！", "en": "You could at least say \"I love an ojousama like that!\", couldn't you?!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2612:1027", "box": "dialogue", "jp": "そういうお嬢様が大好きです！@n…とか言ったって@nいいじゃないのよー！", "en": "You could at least say, \"I love you just the way you are, Ojousama!\" Couldn't you?!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2612:108B", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2612:109F", "box": "dialogue", "jp": "ま、まあアンタに言われても@n嬉しくないかも@nしんないけどさぁー！", "en": "W-well, maybe it wouldn't make me happy coming from you, though!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2612:1112", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

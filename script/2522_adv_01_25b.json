@@ -8,7 +8,7 @@
 {"id": "2522:0215", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2522:0233", "box": "dialogue", "jp": "こうして終わってみると、@nなんだか寂しい気もしますね。", "en": "Now that it's over, I feel a little lonely somehow.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2522:0275", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2522:0283", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
+{"id": "2522:0283", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2522:0299", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2522:02B7", "box": "dialogue", "jp": "コンテストの事から@n私の仕事のお手伝いまで、@n本当にご苦労様でした。", "en": "From the contest to helping with my work, thank you so much for all your hard work.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2522:0313", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

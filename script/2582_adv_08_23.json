@@ -2,7 +2,7 @@
 {"id": "2582:012D", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2582:0147", "box": "dialogue", "jp": "ふっふっふ～、@n突然ですが問題です♪", "en": "Fufufu~, pop quiz, out of nowhere♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2582:0177", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2582:0181", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Izumi", "max": 30, "same": "2572:0155", "speaker_jp": "泉"},
+{"id": "2582:0181", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Izumi", "max": 30, "same": "2572:0155", "speaker_jp": "泉"},
 {"id": "2582:01A3", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2582:01BD", "box": "dialogue", "jp": "…それより？@nそのマントは何かって？", "en": "...Never mind that? What's with the cape?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2582:01F9", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
@@ -47,11 +47,11 @@
 {"id": "2582:08F1", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2582:0903", "box": "dialogue", "jp": "本当は？@n適当に言ってみただけ？", "en": "Actually? You just said whatever came to mind?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2582:093B", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2582:0945", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Izumi", "max": 30, "same": "2572:0155", "speaker_jp": "泉"},
+{"id": "2582:0945", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Izumi", "max": 30, "same": "2572:0155", "speaker_jp": "泉"},
 {"id": "2582:0967", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2582:0981", "box": "dialogue", "jp": "もうちょっと@n真剣に考えてよ～！@nまったくもーー！！", "en": "Think about it a little more seriously~! Jeez, honestly!!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2582:09CD", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2582:09F7", "box": "dialogue", "jp": "それより？@n当たっているかって？", "en": "Never mind that? Am I right, you ask?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2582:09F7", "box": "dialogue", "jp": "それより？@n当たっているかって？", "en": "Never mind that? You wanna know if you guessed right?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2582:0A40", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2582:0A5A", "box": "dialogue", "jp": "ぶーー！　はずれ～！！@n残念でした～♪", "en": "Bzzzt! Wrong~!! Too bad~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2582:0A98", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
@@ -74,5 +74,5 @@
 {"id": "2582:0D08", "box": "dialogue", "jp": "それじゃ♪", "en": "See ya♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2582:0D56", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2582:0D60", "box": "dialogue", "jp": "…あー、面白い顔だった！@nミキちゃんとリサちんに@n報告しよーっと♪", "en": "...Ahh, that was a funny face! Gotta go tell Miki-chan and Risa-chin♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
-{"id": "2582:0DC2", "box": "narration", "jp": "@jお嬢様は@n{style3}サンキュースパッツ！{close}@nをマスターした！", "en": "@j-ojousama mastered {style3}Thank You, Spats!{close}!", "max": 30}
+{"id": "2582:0DC2", "box": "narration", "jp": "@jお嬢様は@n{style3}サンキュースパッツ！{close}@nをマスターした！", "en": "@j-ojousama mastered {style3}Thanks, Bike Shorts!{close}!", "max": 30}
 ]

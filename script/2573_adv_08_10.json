@@ -8,7 +8,7 @@
 {"id": "2573:0231", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2573:0243", "box": "dialogue", "jp": "そんな深刻そうな顔しなくても@n大丈夫だよ♪@nリラ～ックス♪", "en": "No need to make such a serious face, it's fine♪ Relaaax♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2573:0295", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2573:02AF", "box": "dialogue", "jp": "…………？", "en": "", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2573:02AF", "box": "dialogue", "jp": "…………？", "en": "...?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2573:02DF", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2573:02F1", "box": "dialogue", "jp": "…おやおや？@nもう一人、深刻そうな@n顔してる人がいるね～。", "en": "...Oh-ho? There's someone else making a serious face~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2573:03DF", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

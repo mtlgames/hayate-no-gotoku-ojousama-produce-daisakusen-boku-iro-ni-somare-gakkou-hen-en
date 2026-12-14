@@ -36,7 +36,7 @@
 {"id": "2617:0A18", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
 {"id": "2617:0A2C", "box": "dialogue", "jp": "自分…、そのスカートの下は@nどうなってるん？", "en": "So... what's goin' on under that skirt of yours?", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2617:0A70", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2617:0A86", "box": "dialogue", "jp": "……！", "en": "", "speaker": "Hermione", "max": 30, "same": "2614:0A0D", "speaker_jp": "ハーマイオニー"},
+{"id": "2617:0A86", "box": "dialogue", "jp": "……！", "en": "...!", "speaker": "Hermione", "max": 30, "same": "2614:0A0D", "speaker_jp": "ハーマイオニー"},
 {"id": "2617:0AAC", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
 {"id": "2617:0AC0", "box": "dialogue", "jp": "ゴメンゴメン、冗談やって！", "en": "Sorry, sorry, just kiddin'!", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2617:0AE6", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -62,7 +62,7 @@
 {"id": "2617:0E5E", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2617:0E74", "box": "dialogue", "jp": "ぼ、僕だって負けませんよ！", "en": "I-I won't lose either!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2617:0EAE", "box": "speaker", "jp": "ワタル", "en": "Wataru", "max": 14},
-{"id": "2617:0EC4", "box": "dialogue", "jp": "これは、@n自分をいかに捨てれるかの@n勝負になりそうだな……。", "en": "This is gonna come down to how much of yourself you can throw away...", "speaker": "Wataru", "max": 30, "speaker_jp": "ワタル"},
+{"id": "2617:0EC4", "box": "dialogue", "jp": "これは、@n自分をいかに捨てれるかの@n勝負になりそうだな……。", "en": "This is gonna come down to which of us can ditch more of his dignity...", "speaker": "Wataru", "max": 30, "speaker_jp": "ワタル"},
 {"id": "2617:0F0C", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2617:0F22", "box": "dialogue", "jp": "ですね……。", "en": "Looks like it...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2617:0F4C", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -92,7 +92,7 @@
 {"id": "2617:13EA", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2617:13FE", "box": "dialogue", "jp": "ふっ……。", "en": "Heh...", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2617:1428", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2617:1434", "box": "dialogue", "jp": "この気持ちは、私と同じ@n“金銭感覚”に“棲んでる”@nヤツにしかわからないわ！", "en": "Only someone who \"dwells\" in the same \"sense of money\" as me could understand this feeling!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2617:1434", "box": "dialogue", "jp": "この気持ちは、私と同じ@n“金銭感覚”に“棲んでる”@nヤツにしかわからないわ！", "en": "Only someone who \"lives\" in the same \"financial universe\" as me could understand!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2617:1498", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2617:14AE", "box": "dialogue", "jp": "わ、わかりたくも@nありません……。", "en": "I-I don't even want to understand...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
 ]

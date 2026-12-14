@@ -1,10 +1,10 @@
 [
 {"id": "2679:0104", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2679:0112", "box": "dialogue", "jp": "今日は土曜日にもかかわらず、@nライバルのお嬢様たちが、学校@nに来ているようですね。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2679:0112", "box": "dialogue", "jp": "今日は土曜日にもかかわらず、@nライバルのお嬢様たちが、学校@nに来ているようですね。", "en": "Even though it's Saturday, it looks like the rival young ladies have come to school.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2679:0170", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2679:017E", "box": "dialogue", "jp": "他の学校に通われているお嬢様@nまで来ているのは、対戦相手を@n偵察するためでしょう。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2679:017E", "box": "dialogue", "jp": "他の学校に通われているお嬢様@nまで来ているのは、対戦相手を@n偵察するためでしょう。", "en": "Even young ladies from other schools are here, probably to scout out their opponents.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2679:01DC", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2679:01EA", "box": "dialogue", "jp": "うかうかしていられませんね。@n相手の力量を見極めるためにも@nしっかり調べておかないと！", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2679:01EA", "box": "dialogue", "jp": "うかうかしていられませんね。@n相手の力量を見極めるためにも@nしっかり調べておかないと！", "en": "We can't sit around, either. We'd better have a good look, so we can size up our opponents!", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2679:02FA", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2679:0308", "box": "dialogue", "jp": "このように、学院内のどこかに@nお嬢様がいますので、行きたい@n場所をタッチしてみてください。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"}
+{"id": "2679:0308", "box": "dialogue", "jp": "このように、学院内のどこかに@nお嬢様がいますので、行きたい@n場所をタッチしてみてください。", "en": "There are young ladies somewhere on campus like this, so touch the place you want to go.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"}
 ]

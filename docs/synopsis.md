@@ -498,3 +498,129 @@ begins: she enters the Ojousama Contest reluctantly "just this once" but means t
 Maria produce talk (sys_08_01), continued. Reactions to "what is an ojousama to you", a quiz on what Maria wants
 from the butler (help / a playmate / stay by her side), musings on how butlers changed from shadowy servants (a
 "butler comedy" meta choice, her 17-years-old gag, butler cafes), and her remark that a maid contest would be easier.
+
+### b089
+sys_08 (2669) end of Ayumu's produce talk: after-school visits to the empty school/classroom/courtyard (teasing about
+being alone together, ghost joke) and a video-rental outing with three choices (tearjerker, horror, moe anime) and
+parody movie reactions (Ring, Titanic-like, Hayate's own premise, a hamster documentary).
+Then 2670 starts Izumi's park talk: the Ojousama Contest is about fun; "win while we're at it" choice; what an ojousama is.
+
+### b090
+sys_08 (2670) Izumi's produce talk, continued: reactions to "what is an ojousama" (class, teatime, chocolate parfait),
+then "what favor do I want?" (homework / a date / something crazy, bear-wrestling joke), her image of a butler as
+"tough and sturdy" (American car, beard gags, Hayata-kun's mileage) and the idea of a Butler Contest.
+
+### b091
+sys_08 (2670) Izumi's produce talk, continued: the imagined Butler Contest (combat power, cheering with packed lunches),
+guessing her Legendary Tree wish (love / world domination / grades; "Class Rep Red" is on justice's side), and whether
+she's glad she entered the contest (thanks to you / more fun / I'm having fun too).
+
+### b092
+sys_08 (2670) Izumi's produce talk, continued: what reward she'd want for winning (homemade cake / super-spicy curry /
+a secret), why the player stays a butler despite tigers and robots (for all / for my ojousama / no deep reason), then
+the start of a Naginagi Land outing (hide-and-seek, the murderous haunted house, picking an attraction).
+
+### b049
+Hermione produce talk, end (2630-2632): he insists gender is decided by the soul and then realises that argues against changing back; looks for easy ways to win (rivals withdrawing, a pro-cheat story proving nothing comes easy); tries a new move "Lovey-Dovey☆Hermione♪" (rejected: Magical★Destroy already has the star).
+He practises dainty poses and a skirt twirl, muses on why his curse is a maid outfit (player suggests a China dress), slips into butler mode ("I will protect you, my lady"), and gets jealous when the player praises the other ladies' femininity.
+
+### b050
+
+### b051
+Opening (2635): Hayate as host finishes his welcome (a butler's joy, enter the Ojousama Contest, costumes/Pathos/fans carried over from the last game, "Let the producing begin!"), then the mock-heroic narrator introduces the contest and the Legendary Tree.
+Contest announcer (cont_mesage 2654): tutorial lines (audience colours white/yellow/green/light blue/blue/pink/purple and which appeal type each falls for, scolding for tapping "Next" mid-explanation), contest openings ("Ojousama Contest No. %d"), versus intros, audience-entry hype, fan-majority commentary (&a / &b fans) and mid-match play-by-play.
+
+### b052
+Contest announcer, continued (cont_mesage 2654): venue call-outs (%a), midgame and endgame hype, per-lady appeal play-by-play aimed at fan types (&h/&i/&f/&g/&6), double-target appeals, clashes over the same fans, misses, ties and leads (@3 ahead / @4 behind, incl. a Gundam "Is it a monster?!" riff and "the Sanzenin family's power"), audience refresh lines, special-move call-outs (&v/&w), Mystery Wall blocks, mystery-void fan steals, sharp/off-form appeals, seals on Special V Appeal and Unique Appeal, Ojousama Points thefts and %m combos.
+
+### b097
+sys_08_09 tail: Yukiji's produce-mode outing talk (classroom, hot spring tease, shopping street / video store / item shop picks with liquor-store and beer-sale gags). A run of lines tagged Yukiji (DABA-E135 lost in Nagi's forest; F4AB-FB10 shopping with a polite girl) reads like another heroine's template text; translated in a polite girl voice as written.
+sys_08_10 start: Hermione's produce-mode talk at the park: Hayate, cursed into entering as a girl, frets that the contest is hopeless and he isn't even a girl; the player's choices encourage him; then "what is an ojousama?" choices.
+
+### b098
+sys_08_10, Hermione's produce-mode talk continued: reactions to "what is an ojousama?" (ultimate lady / my pride / never thought about it), then Hermione quizzes the player on what he wants (advice / lighten the mood / nothing).
+Then "should a butler be obedient?" and "if only it were a Butler Contest" (rivals / two butlers / escapism), ending on a butler comedy-duo joke.
+
+### b099
+sys_08_10, Hermione's talk continued: Butler Contest daydream reactions, then her wish at the Legendary Tree (pay off the debt / change back / become a real girl) and her girlish-face worries.
+Then "are you glad you entered?" (fun / really? / smile) and the player's reward offer (violin / Art of War scroll), which she politely turns down or teases.
+
+### b100
+sys_08_10, Hermione's talk continued: reward follow-ups (strategy scroll, Taikoubou's book), then "how many super special moves can you use?" (666 / none / secret).
+Hermione invites the player to Naginagi Land (mascot "Kickem Punchem", Newtype gag), then to the Sanzenin mansion, where Hayate admits he misses serving Nagi, now his rival in the contest, and has been losing confidence.
+
+### b077
+Maria produce talk (sys_08_01), continued. Maria's replies on a hypothetical maid contest (she'd win by a landslide, a cleaning showdown would leave the venue spotless), then her wish for the Legendary Tree (choices: world domination, Nagi-ojousama's future, a new home karaoke set).
+Ends with whether she's glad she entered the contest: she's "just keeping you company", but admits she's enjoying it in her own way.
+
+### b078
+Maria produce talk (sys_08_01), continued. End of the "glad you entered?" talk, then the player offers Maria a reward (choices: 10 shoulder-rub coupons, a bouquet of roses, gazing at her), and Maria asks why the player became a butler (to meet you / times were hard / it's my calling; she alludes to someone who carries every misfortune, i.e. Hayate).
+Ends with Maria taking the player to the amusement park on the mansion grounds, insisting it's "just a break", not a date.
+
+### b079
+Maria produce talk (sys_08_01), end. Outings with the player: the amusement park on the mansion grounds (forest fairies such as "Kere Nagure"), a trip to Hakuo Academy, her alma mater, on an "errand" that may not exist (she wears the uniform as a "fresh-faced 17-year-old"), and a shopping trip where the player carries her bags (newlyweds tease; the SPs take over the bags).
+Last lines start Hinagiku's produce talk (sys_08_02, file 2668): in the park, she says she isn't that interested in the Ojousama Contest but won't lose if she enters.
+
+### b080
+Hinagiku produce talk (sys_08_02, file 2668). Her replies on the Ojousama Contest (as Student Council President she can't lose, though it isn't her specialty; asks the player to stay beside her at the contest), then on being an ojousama (it "isn't her", she nearly lets something slip; "Don't think. Feel!" Bruce Lee quote).
+Ends with what she'd like the player to do (help / listen / study): student council backlog, tsundere "you came begging me", and a half-said "having you by my side is so much...".
+
+### b081
+Hinagiku produce talk (sys_08_02), continued. The rest of the "what do you want me to do" replies (help / listen / study; a ghost-chain-story gag where the butler runs off). Then "what do you think of butlers" (cool / lots of weirdos / hard to say; Otome Road, "if you value your life don't ask why"). Then her wish that it were a cooking contest (good cook / want your cooking / girly; curry and hamburg steak, a "perfect heroine who can't cook is out of fashion" meta gag). Ends on the Legendary Tree wish choices (a boyfriend / overcoming a weakness / becoming a wizard).
+
+### b082
+Hinagiku produce talk (sys_08_02). Her replies to the wish choices (boyfriend: flustered, "classified information" Haruhi gag; weakness: secret; wizard: broom, magical girl). A "glad I entered the contest" talk (all's well / fun first / smile), with a Sazae-san "never-ending show" gag. Then which reward she'd want from the butler (a kitten, which her allergic mom won't allow / a supreme bamboo sword / homemade cookies).
+
+### b083
+Hinagiku produce talk (sys_08_02). Does a butler have a special move (want to see it / of course not / a "sure-kill" move pun). A trip to Naginagi Land on Nagi's estate (Ferris wheel, which scares her because of heights / merry-go-round / haunted house). An errand at school for the student council (come along / feigned "old cramps", which she lectures on medically / wait for me). Mixed in are polite desu/masu lines about getting lost in the forest on Nagi's estate. They are tagged Hinagiku but sound like a different, maid-like speaker.
+
+### b084
+The end of sys_08_02: more polite "lost in the forest" and fridge/magazine/shopping lines tagged Hinagiku, plus Hinagiku's movie-rental choice (ojousama literary epic / pure-love butler romance / animal film). Ayumu's produce talk (sys_08_07) begins at the park. Can an ordinary girl like her do well in the Ojousama Contest (of course / hopeless / nothing to lose)? Then what an ojousama needs (just money, so she thinks of marrying rich / elegance / every talent there is), with her mangled fake-posh speech gag.
+
+### b085
+Ayumu's sys_08 produce talk (2669), continued. End of the "What does an ojousama need?" topic (only money / elegance / every quality) across several affection tiers, then "I want to ask you something" (date / massage / all-you-can-eat BBQ) and "You don't seem like a butler" (that's wrong / butlers vary / grow a mustache), each with cold-to-fond reactions.
+Running gags: Ayumu's garbled fake-posh speech, "Hamster" self-pity, foot-massage scream.
+
+### b086
+Ayumu's sys_08 talk continues: end of the butler/mustache topic (references: combat butler, Ranma, Suikoden True Rune), then "a contest I could win" (Miss Commoner / Cycling Race / Rodent Contest), then "What would you wish for on the Legendary Tree?" (then I won't ask / please tell me / afraid you won't win?). She never reveals her wish (money, a boyfriend, a bigger chest when fond).
+
+### b087
+Ayumu's sys_08 talk: "Glad you entered the contest?" (if it's fun, okay / it's not a game / drop out?), then a reward for winning the next contest (hamster plushie / alarm clock / sweatshirt; トレーナー = sweatshirt), then "It's thanks to you" (your own skill / my hard work / just luck). Fond tiers get shy (matching outfits, hundred plushies).
+
+### b088
+Ayumu's sys_08 talk: end of the "thanks to you" topic, then an outing to the always-empty Naginagi Land with free tickets (coaster / animal park / Ferris wheel; Laputa "people look like trash" gag), then a night visit to Hakuo Academy (courtyard stroll / classroom chat / go home).
+
+### b093
+End of Izumi's produce talk (sys_08_09): the empty Sanzenin amusement park (sneaking in, "partner in crime"), a dreaded
+school errand (an overdue printout she must hide from Katsura-chan; cheer her on / postpone / ask someone), and the
+shopping street (three choices: "Shopping street rules!!" / it gets me down / feel nothing). Yukiji's produce talk
+(sys_08_10) begins: she vows to win the Ojousama Contest spending less than anyone -- out of the butler's wallet.
+
+### b094
+Yukiji's produce talk (sys_08_10), continued: her penny-pinching contest plan (gear without spending money), what an
+ojousama is to a butler (someone who pays me / like a little sister / beyond words), a "Grade 4 Butler Exam" quiz on
+what she wants right now (pocket money / silence / a head pat; real answer: being treated to dinner), and whether a
+butler needs strength most (yes / money over strength / "amateurs...").
+
+### b095
+Yukiji's produce talk (sys_08_10), continued: "if only it were a Butler Contest" (I'll do my best / as is / a Thrift
+Contest), her Legendary Tree wish (money / a rich boyfriend / the world), whether she's glad she entered the contest
+(keep going / how long can I last / tears), and what reward she wants (a 1000-yen bill / just saying / "adventure,
+dreams and hope", which she reads as a pile of money).
+
+### b096
+Yukiji's produce talk (sys_08_10), continued: her reactions to the reward choices, what a butler won't give up (a
+"Killer Tickle" skill / nothing / "are you serious?"), an amusement-park outing she calls date-like (Ferris wheel,
+haunted house), and a trip to the big bath at Nagi's mansion (pass / somewhere else / love baths). Lines C1B3-C812
+(polite, Naginagi Land) and D332-D6DD (gentle, student council room) are tagged Yukiji but read like other heroines.
+
+### b101
+b101: End of Hermione's sys_08 produce talk: the visit to the Sanzenin mansion (Hermione misses Nagi and his butler job, hopes to work there again with the player as fellow butlers) and a shopping-street date where passers-by stare and the player picks how they look (butler and lady / two butlers / a couple).
+Then sys_map_01a/02b (rental wrap-up, town shop menu with Sakuya, Saki and Ayumu as shopkeepers), sys_sp_00 (Hinagiku release-day bonus), and Hayate's tutorials sys_tut_00-06 (produce commands and face icons, video Slots, status screen, Saturday scouting, Rental Shop Tachibana and Special Video Appeals, picking a contest opponent, going into town).
+
+### b102
+b102: End of tutorial sys_tut_06 (town: 3 actions a day, park dates, minigames), then the start of sys_uranai: Hayate's one-line "fortunes", a mix of real gameplay tips (Special Video Appeals, Unique Appeals, Neutral fans, the minigames Mayanbee, Antic Garden Adventure, Road Fighter Hayate, Haayan, Yie Ar Butler) and gag advice about the cast (Nagi's notebooks, Hinagiku and heights, Sakuya's broken windows, lost Isumi, clumsy Saki, Klaus and Tama).
+
+### b103
+b103: Rest of sys_uranai, Hayate's "Hayate Help Call" fortunes. Gag advice (Nerima land, attic rooms, newspaper for warmth, Hinagiku = daisy, Yukiji after your money) plus real system hints: which two parameters lead to each type (Tsundere, Lively, Lovely, Cool, Moe, Mystic), Produce Command levels (10, up every 5 uses, Gold success stage), mood and touch/slide/blow reactions, arcade minigame prizes.
+Parameter names follow script/arm.json: Strength, Pride, Stamina, Freshness, Etiquette, Kindness, Smarts, Diligence, Expression, Cuddliness, Imagination, Cuteness.

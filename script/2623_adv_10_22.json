@@ -8,7 +8,7 @@
 {"id": "2623:02A1", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2623:02BF", "box": "dialogue", "jp": "ただ、元の姿に戻りたい@nだけなのに……。", "en": "I just want to go back to my original form...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2623:02FF", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2623:0315", "box": "dialogue", "jp": "………。", "en": "", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
+{"id": "2623:0315", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
 {"id": "2623:0335", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2623:0353", "box": "dialogue", "jp": "あ……す、すいません。", "en": "Ah... S-sorry.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2623:0381", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -22,7 +22,7 @@
 {"id": "2623:050B", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2623:0529", "box": "dialogue", "jp": "そんなこと考えてはいけない？", "en": "I shouldn't think like that?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2623:055D", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2623:0573", "box": "dialogue", "jp": "………。", "en": "", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
+{"id": "2623:0573", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
 {"id": "2623:059B", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2623:05B9", "box": "dialogue", "jp": "そうでしたね……。", "en": "You're right...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2623:05D7", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -38,7 +38,7 @@
 {"id": "2623:07A3", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2623:07C1", "box": "dialogue", "jp": "本当は、@n泣きたくなんてないのに……。", "en": "Even though I really don't want to cry...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2623:07F3", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2623:0809", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Hermione", "max": 30, "same": "2574:0605", "speaker_jp": "ハーマイオニー"},
+{"id": "2623:0809", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2574:0605", "speaker_jp": "ハーマイオニー"},
 {"id": "2623:082B", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2623:0849", "box": "dialogue", "jp": "……あ。@nハンカチ……。", "en": "...Oh. A handkerchief...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2623:0879", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -77,7 +77,7 @@
 {"id": "2623:0EFB", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2623:0F11", "box": "dialogue", "jp": "私なら、コンテストに@n優勝できると思った…？", "en": "You thought I could win the contest...?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2623:0F49", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2623:0F5F", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Hermione", "max": 30, "same": "2574:0605", "speaker_jp": "ハーマイオニー"},
+{"id": "2623:0F5F", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2574:0605", "speaker_jp": "ハーマイオニー"},
 {"id": "2623:0F75", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2623:0F8B", "box": "dialogue", "jp": "……私の才能を@nかってくれたんですね。@n…………女の子としての。", "en": "...So you believed in my talent. ......As a girl.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2623:0FD7", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -122,5 +122,5 @@
 {"id": "2623:154A", "box": "dialogue", "jp": "こうなったら、@nコンテストに勝つためには@nなんでもします！", "en": "At this point, I'll do anything to win the contest!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2623:1590", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2623:15A6", "box": "dialogue", "jp": "ですから、これからも@nよろしくお願いしますね。", "en": "So please keep looking after me from now on.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
-{"id": "2623:162C", "box": "narration", "jp": "@jお嬢様は@n{style3}ぜぺっどのばかやろう～～！！{close}@nをマスターした！", "en": "@j-ojousama has mastered {style3}Stupid Geppetto~~!!{close}!", "max": 30}
+{"id": "2623:162C", "box": "narration", "jp": "@jお嬢様は@n{style3}ぜぺっどのばかやろう～～！！{close}@nをマスターした！", "en": "`@j-ojousama has mastered {style3}Geppetto, You Jerk~~!!{close}!`", "max": 30}
 ]

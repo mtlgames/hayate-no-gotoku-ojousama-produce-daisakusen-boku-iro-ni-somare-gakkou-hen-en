@@ -1,10 +1,10 @@
 [
 {"id": "2530:0131", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2530:0141", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
+{"id": "2530:0141", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
 {"id": "2530:016B", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2530:017B", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
+{"id": "2530:017B", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
 {"id": "2530:01BB", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2530:01CB", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
+{"id": "2530:01CB", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
 {"id": "2530:0243", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2530:024D", "box": "dialogue", "jp": "ねえねえ、ヒナちゃん！@n外行こうよ！", "en": "Hey hey, Hina-chan! Let's go outside!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2530:031D", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

@@ -136,7 +136,7 @@
 {"id": "2662:24A2", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2662:24B4", "box": "dialogue", "jp": "まるで私のことなんか@n相手にしてないって感じじゃ@nない……。", "en": "It's like she's not even counting me as a rival...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2662:256E", "box": "speaker", "jp": "サキ", "en": "Saki", "max": 14},
-{"id": "2662:257A", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Saki", "max": 30, "same": "2494:14F9", "speaker_jp": "サキ"},
+{"id": "2662:257A", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Saki", "max": 30, "same": "2494:14F9", "speaker_jp": "サキ"},
 {"id": "2662:2590", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2662:259A", "box": "dialogue", "jp": "サキさん……なんだか@nぼーっとしちゃってますけど@nどーしたんですか？", "en": "Saki-san... you seem kind of spaced out. What's wrong?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2662:25FE", "box": "speaker", "jp": "サキ", "en": "Saki", "max": 14},
@@ -256,7 +256,7 @@
 {"id": "2662:3F82", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2662:3FA0", "box": "dialogue", "jp": "…いつになったら元の姿に@n戻れるのかな、って。", "en": "...About when I'll ever get to go back to my normal self.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2662:3FDA", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2662:3FE4", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Ayumu", "max": 30, "same": "2559:29E3", "speaker_jp": "歩"},
+{"id": "2662:3FE4", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Ayumu", "max": 30, "same": "2559:29E3", "speaker_jp": "歩"},
 {"id": "2662:401E", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2662:4030", "box": "dialogue", "jp": "……ハヤテ君、@n使い古しのモップみたいな@n顔してたわね……。", "en": "...Hayate-kun had a face like a worn-out old mop...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2662:40C4", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -278,7 +278,7 @@
 {"id": "2662:441A", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2662:4424", "box": "dialogue", "jp": "そうなんだ……じゃあ@nもとの生活に戻れるのも@nもうすぐかな？", "en": "I see... Then maybe you'll get to go back to your old life soon?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2662:4480", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2662:449E", "box": "dialogue", "jp": "…………。", "en": "", "speaker": "Hermione", "max": 30, "same": "2574:0605", "speaker_jp": "ハーマイオニー"},
+{"id": "2662:449E", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2574:0605", "speaker_jp": "ハーマイオニー"},
 {"id": "2662:44B4", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2662:44BE", "box": "dialogue", "jp": "ご、ごごごめんなさいっ！@n余計なこと@n言っちゃったかなっ？", "en": "I-I-I'm so sorry! Did I say something I shouldn't have?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"}
 ]
