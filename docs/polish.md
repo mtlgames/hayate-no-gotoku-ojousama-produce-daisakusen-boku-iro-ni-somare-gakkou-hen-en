@@ -579,3 +579,557 @@ Minor review notes; tick each when fixed or waived.
 - [ ] arm:12A5F0 - 思い出すだけで泣けてくる…！ - "Just remembering it, I cry" is stiff - `"I tear up just thinking of it...!"`
 - [ ] arm:12A614 - 目で読むな！魂で感じるんだ！ - "Not eyes" is awkward and loses the emphatic instruction to feel it - `"Forget your eyes! Feel it in your soul!"`
 - [ ] arm:12AFA8 - 受信可能な相手を探しています - "Someone to receive from" sounds cumbersome in a connection message - `Searching for a sender...`
+
+<!-- b049-b050 -->
+- [ ] 2630:1F46 - 考えてみてくださいよ is a polite request - "You think about it too" sounds unusually commanding for Hermione - `Could you try to think of a way too, please?`
+- [ ] 2631:08A9 - 真剣に新しい必殺技を開発 means getting serious about developing a move - "seriously developed" reads stiffly - `You think it's time I got serious about developing a new special move?`
+- [ ] 2631:0C79 - だけでもう十分 means one star-bearing title is quite enough - "already covered by" blunts the player's dismissive joke - `You think Magical★Destroy is enough names with stars in the middle already...?`
+- [ ] 2631:10B5 - そんなに哲学的な事を言う人でしたっけ expresses amused surprise - The English is unnecessarily roundabout - `But since when were you so philosophical...?`
+- [ ] 2631:11D3 - 段々とあなたの事が読める means getting better at reading the player - Stacked qualifiers make the teasing delivery cumbersome - `I'm getting better at reading you lately.`
+- [ ] 2631:12BA - やっぱり introduces his conclusion - "I guess, after all," is awkward before the next entry - `I guess`
+- [ ] 2631:1C96 - あなたの言う事にも一理あります means conceding a point - "What you're saying does have a point" is unnatural - `Y-you do have a point, but...`
+- [ ] 2631:20ED - 真剣な目で見ないで means asking the player to stop staring so intently - "such serious eyes" sounds overly literal - `P-please don't stare at me so intently...`
+- [ ] 2631:21F8 - 絶望しました is a dramatic declaration of despair - The familiar anime catchphrase would land better in its recognizable form - `I'm in despair...`
+- [ ] 2632:03B8 - チャイナドレス means a Chinese-style dress - "China dress" is an awkward calque - `Whaaat...?! A cheongsam...!`
+- [ ] 2632:0562 - 日頃の疲れ means accumulated tiredness - "everyday fatigue" sounds clinical - `I think all that hard work is catching up with me...`
+- [ ] 2632:0B1B - 思わず、素の自分が出てしまいました means reverting to his usual self unintentionally - The current phrasing makes his true self sound like the one doing the thinking - `I slipped back into my old habits without thinking...`
+- [ ] 2632:13E8 - 自分なりに方法を考えてはいる means trying to find his own way - "thinking of ways in my own fashion" is stilted - `and I'm doing my best to figure out how, but...`
+- [ ] 2632:1EC5 - その期待には応えることが出来ない is an embarrassed rejection - The preceding entry already supplies "B-but..." and the English obscures the romantic implication - `I don't think I can give you what you're hoping for...`
+- [ ] 2633:14ED - お嬢様らしさ means the qualities of an ojousama - "being ojousama-like" sounds mechanical - `About what it means to be feminine, and what makes an ojousama.`
+- [ ] 2633:1900 - どんな小さな事でもいいので is an earnest offer to help - The comma splice disrupts the plea - `So please, let me help too! Even if it's just something small!`
+- [ ] 2633:2B42 - 努力してくださいね playfully extends the vow to the player - "You strive too" sounds stiff and commanding - `You'll strive to help me win too, won't you?`
+- [ ] 2634:02DC - この introduces the game's title - "in this" before the quoted title is awkward - `Because in "Operation Ojousama Produce: Take On My Colors!",`
+- [ ] 2634:036E - １億５千万の借金 means owing 150 million yen - "150 million yen of debt" is unidiomatic - `After all, unlike me, you don't owe 150 million yen!`
+
+<!-- b051-b052 -->
+- [ ] 2635:01AF - 「コホン！」 is a polite throat-clearing sound. Match the glossary's sound-effect capitalization and punctuation. - `*Ahem!* Excuse me. ...So, um.`
+- [ ] 2635:0707 - 「主人を正しき方向へ導く」 refers to the same young lady throughout. Switching from “his lady” to “his master” unnecessarily suggests two people. - `To lead his lady to victory and let her shine, a butler must guide her down the right path.`
+- [ ] 2654:09E2 - 「第%d回」 can be written in full without abbreviating “number.” - `And we're off! It's@nOjousama Contest@nnumber %d!`
+- [ ] 2654:0A54 - 「恒例となった…今回で%d回目」 reads awkwardly as “Now No.” and needlessly abbreviates the term. - `A grand tradition!@nOjousama Contest@nnumber %d!`
+- [ ] 2654:0A88 - 「%d回目」 can likewise use the full word. - `It's time for@nOjousama Contest@nnumber %d!`
+- [ ] 2654:0EED - 「待ちくたびれた様子もなく」 means the newcomers show no sign of being tired from waiting. The existing narration sounds clinical. - `Tired of waiting?@nHardly! More fans@ncome running in!`
+- [ ] 2654:0F2D - 「熱い観客たちが魂の入場」 calls for exuberant sports commentary. “Enters, soul ablaze” sounds stiff. - `Here come more!@nThese fans are on@nfire, body and soul!`
+- [ ] 2654:136A - 「狙いどころは…&aファン」 identifies a plural target. “The one to aim for” clashes with “fans.” - `Who should they@naim for? Maybe...@n&a fans?`
+- [ ] 2654:176E - 「一点集中で狙える」 means concentrating entirely on one group. “Focus all on” sounds incomplete. - `Here's a chance to@nfocus entirely on@n&a fans!`
+- [ ] 2654:17A6 - 「会場を蹂躙」 is hyperbolic domination of the venue. “An overwhelming mass ... trample” has awkward agreement. - `Total domination!@n&a fans have@noverrun the hall!`
+- [ ] 2654:1CC9 - 「どちらも応援してます」 needs the idiomatic “cheering for.” - `@1@n@2@nI back both of you!`
+- [ ] 2654:1E2B - 「２人のアピール」 reads unnaturally as “the two's appeals.” - `A howling gale!@nTheir appeals heat@nup the hall!`
+- [ ] 2654:1E65 - 「２人のアピール」 has the same awkward possessive. - `Their appeals will@nstrike the hall@nlike lightning!`
+- [ ] 2654:1F7B - 「熱い視線が突き刺さる」 describes intense gazes through flashing cameras. “Hot gazes pierce the ladies” sounds excessively literal. - `Cameras flash! All@neyes are fixed on@nthe ladies!`
+- [ ] 2654:22CF - 「終盤戦」 means the closing stretch. “Endgame stretch” is redundant. - `What twists await@nus in the final@nstretch?`
+- [ ] 2654:250C - 「手堅く」 means playing it safe strategically. “Safely appeals” suggests physical safety. - `@1@nplays it safe with@nthe &h fans!`
+- [ ] 2654:2F9C - 「一気に決めるのか」 needs an auxiliary verb after expanding the contestant's name. - `Will@n@3@nend it in one go?!`
+- [ ] 2654:301A - 「なのでしょうか！」 is an excited rhetorical question. Restore the question mark. - `Overwhelming!@nIs this the power of@nthe Sanzenin family?!`
+- [ ] 2654:3113 - 「今までのお客さん」 refers to the current guests. “The guests so far” sounds unnatural. - `Time to say goodbye@nto our current@nguests!`
+- [ ] 2654:378E - 「本来の調子ではない」 means the contestant is off form. “In usual form” needs a determiner. - `@1@nseems off form@ntoday?!`
+- [ ] 2654:3860 - 「本来の調子ではない」 has the same missing determiner. - `@2@nseems off form@ntoday?!`
+- [ ] 2654:3A4D - 「必殺Ｖアピールの封印効果を浴びてしまった」 means the contestant can no longer use the move. The passive effect is awkwardly expressed. - `@1@ncan't use@nSpecial V Appeal!`
+- [ ] 2654:3A8F - 「必殺Ｖアピールの封印効果を浴びてしまった」 has the same awkward construction. - `@2@ncan't use@nSpecial V Appeal!`
+- [ ] 2654:3AD3 - 「固有アピールの封印効果を浴びてしまった」 has the same awkward construction. - `@1@ncan't use@nUnique Appeal!`
+- [ ] 2654:3B15 - 「固有アピールの封印効果を浴びてしまった」 has the same awkward construction. - `@2@ncan't use@nUnique Appeal!`
+- [ ] 2654:3D2B - 「%mとの組み合わせで効果倍増か」 asks whether combining with the named effect doubles the result. The current phrasing is fragmentary. - `Does pairing with@n%m@ndouble the effect?!`
+
+<!-- b053-b054 -->
+- [ ] 2658:05AE - 「私だって……」 trails off without specifying what Nagi did - "I tried too" unnecessarily completes her unfinished thought - I-I mean, even I... It couldn't be helped!
+- [ ] 2658:0F78 - 「出来ない子」 means an incompetent or hopeless kid - The literal English sounds cumbersome - Am I... really that hopeless?
+- [ ] 2658:1391 - 「執事に問題があるんじゃないのか？」 blames the butler - The English buries Nagi's accusation in awkward syntax - Isn't my butler to blame for this result?
+- [ ] 2658:2871 - 「前進あるのみだ」 is a rallying cry - "Nothing but forward!" sounds unnatural - Onward and upward!
+- [ ] 2658:2E6B - 「精神力で補えばいい」 means compensating through willpower - The English needs "make up for" - I can make up for any lack of stamina with sheer willpower.
+- [ ] 2658:3B65 - 「期待に応えられて何よりだ」 expresses personal satisfaction at meeting expectations - The English sounds like a general maxim - I'm glad I lived up to your expectations.
+- [ ] 2658:3E31 - 「ちゃんと見ていたか？」 asks whether the player was paying attention - "Properly watching me shine" is stiff - Were you paying attention when I stole the show?
+- [ ] 2658:4065 - 「どうだ、参ったか？」 is a triumphant taunt - "Do you give up?" sounds like a literal question during an ongoing match - Well? Had enough?
+- [ ] 2658:4245 - 「ぐぅの音も出ないほどだ」 means nobody could possibly object - The English fragment sounds mechanical - Perfect, perfect. You can't say a word against that!
+- [ ] 2658:4920 - 「きっとないですよね？」 seeks reassurance - "Surely, right?" is an awkward double hedge - Surely there's no wall we can't climb... Is there?
+- [ ] 2658:639A - 「なんだか疲れちゃいましたね～」 expresses mild weariness - "Somehow I've gotten tired" sounds translated - Oh dear, I'm feeling rather tired~
+- [ ] 2658:70E5 - 「これからもお任せください」 offers continued assistance - "From now on too" is awkward - You can keep counting on me.
+- [ ] 2658:748B - 「新しい紅茶」 suggests a new variety of tea - "Fresh tea" suggests another freshly brewed pot - Shall we try a new kind of tea?
+- [ ] 2658:7607 - 「出来て当然ですけどね」 says success was only to be expected - The double negative obscures Maria's quiet confidence - Of course, that's only to be expected.
+- [ ] 2658:7657 - 「一生懸命なところは…嫌いじゃない」 conveys coy approval of the player's earnestness - The literal phrasing is cumbersome - I must say... I rather like how hard you try.
+- [ ] 2658:8105 - 「お姉さんの威厳」 playfully asserts Maria's authority as an older girl - "The dignity of a big sister" sounds overly literal - Now you know why you should look up to your big sister!
+- [ ] 2658:83A7 - 「お見事でしたよ？」 compliments the player's performance - The English turns the compliment into a general observation - You did splendidly, you know?
+
+<!-- b055-b056 -->
+- [ ] 2658:8BF1 - 「この苦しみの果てには、きっと喜びが待っているわ」 Encouragement through hardship - The English sounds unusually solemn for Hinagiku - Let's do our best. I'm sure it'll all be worth it in the end.
+- [ ] 2658:935D - 「くやしいくやしい、くやしいっ！」 Repeated outburst of frustration - Repeating the full adjective sounds mechanical - Ngh... I hate this, I hate this, I hate this!
+- [ ] 2658:947C - 「こんな、かっこわるいの、私じゃない！」 She refuses to recognize herself looking so pathetic - Awkward English construction - No, no, no! I can't look this pathetic! That's not me!
+- [ ] 2658:9D8A - 「もっともっと、気合いを入れないと」 She needs to psych herself up - "Put in more and more fighting spirit" is unnatural - I've got to get myself even more fired up!
+- [ ] 2658:A5F6 - 「そういう結果だったんだから」 Resigned acceptance - "That's how the result turned out" is redundant - Well, what could I do? That's how it turned out...
+- [ ] 2658:B875 - 「もっともっと、かっこよく決めてあげる！」 She promises to look even cooler next time - "Even more coolly" sounds stiff - You haven't seen anything yet. Next time I'll make it look even cooler!
+- [ ] 2658:BBAF - 「ホームラン予告」 Calling her shot in baseball - "Call my home run shot" mixes expressions - Maybe I should call my shot? Next time, I'm hitting a home run!
+- [ ] 2658:C039 - 「やったわ、大成功ね！」 Celebrating a big success - Awkward comma splice - I did it! What a success!
+- [ ] 2658:C1E1 - 「さすが私、パーフェクトねっ！」 Smug self-congratulation - "As expected of me" is overly literal - That's more like it! Perfect!
+- [ ] 2658:CCF5 - 「努力・根性・勝利！」 A triumphant slogan - "That's the basics" is grammatically awkward - Effort! Guts! Victory! Those are the basics, right?
+- [ ] 2658:D218 - 「悔しいけど、しゃーないな」 Rueful resignation - Stiff phrasing and missing question mark - That stings, but what can ya do?
+- [ ] 2658:D3F1 - 「気合いが足りひんかったんやな」 Insufficient enthusiasm - "Have enough guts in it" is unnatural - Guess I didn't put enough oomph into it.
+- [ ] 2658:D815 - 「敗者復活戦」 Another chance for eliminated competitors - The conventional possessive is plural - Bring on the losers' bracket!
+- [ ] 2658:DCC8 - 「一発ギャグでお詫びせい！」 Demands a quick gag as an apology - "One-liner gag" is redundant - This is your fault, y'know! Make it up to me with a one-liner!
+- [ ] 2658:EAB0 - 「許容範囲っちゅーことで」 Talking herself into accepting the result - The English sounds bureaucratic for Sakuya - Hey, it wasn't bad! Let's call it good enough, huh?
+- [ ] 2658:EB6A - 「とりあえずの結果やな」 A provisional result - "A result for now" sounds incomplete - Well, that'll do for now. So cut me some slack, okay?
+- [ ] 2658:F905 - 「ウチが欲しいのは爆笑や」 A comedian wants a huge laugh - "Roaring laughter" sounds like narration - I wanna bring the house down!
+- [ ] 2658:FA83 - 「何事も真剣勝負がモットーなんや」 Her motto is to give everything her all - "In dead earnest" flattens Sakuya's patter - My motto? Give it everything you've got, no matter what!
+- [ ] 2658:FC4B - 「あともう一歩の結果やな」 Just short of the goal - The English reads like a report fragment - Just one step short, huh?
+- [ ] 2658:10835 - 「想定内の結果やな」 A casually confident boast - "A result within expectations" sounds clinical - Well, just like I figured!
+- [ ] 2658:10D81 - 「とりあえず一発ギャグやな」 Requests a gag as her reward - Same redundant wording as DCC8 - Don't I deserve a reward? Let's hear a one-liner for starters!
+- [ ] 2658:10EC5 - 「故郷に錦は飾ったな」 Bringing honor to her hometown through success - "Gone home in glory" sounds like a literal journey - Guess I've done my hometown proud!
+- [ ] 2658:11150 - 「…時のせい…」 Blaming time for the failure - "The fault of time" is awkward even for spacey Isumi - ...Th-this is... all time's fault...
+
+<!-- b057-b058 -->
+- [ ] 2658:11C6C - オロオロ expresses flustered helplessness - "Fluster, fluster" reads like a literal dictionary gloss - ...Oh dear, oh dear.
+- [ ] 2658:11D02 - しくしく represents quiet sobbing - Apply the glossary's sound-effect formatting - ...*Sniff, sniff.*
+- [ ] 2658:11DDF - 気持ちをパチンッ…切り替えます describes snapping into a new frame of mind - "Switch my mood" is awkward and redundant - I'll just... *Snap!* ...put it behind me.
+- [ ] 2658:12D0E - 来るべき次回 means the next opportunity - "When next time comes" is unnecessarily literal - Next time... I shall try my best again...
+- [ ] 2658:14307 - いつも…その…ありがとうございます expresses continuing gratitude - The opening "Always" dangles awkwardly - Um... thank you... for everything you do...
+- [ ] 2658:14C75 - たまたま調子が悪かっただけ means she happened to have an off day - "Off my game by chance" sounds translated - I just happened to be having an off day!
+- [ ] 2658:1598A - 次が良ければ全て良し adapts the familiar all's-well proverb - The current sentence labors the punchline - Even after this, all's well that ends well... next time!
+- [ ] 2658:15FEA - 今の私は、この結果が妥当 means the result reflects her current ability - "For me as I am now" is stiff - That's a fair result for my current skill level!
+- [ ] 2658:1613C - 中庸の美 means the beauty of moderation - "Beauty in the happy medium" is an awkward rendering of Grandma's maxim - Grandma always said there's beauty in moderation!
+- [ ] 2658:1651C - 継続は力なり is a proverb about persistence - "Persistence is power" sounds overly literal - Perseverance pays off.
+- [ ] 2658:1704D - うまくできました expresses delighted satisfaction - "I did it well!" is unnatural as a standalone exclamation - That went well!
+- [ ] 2658:180EB - うまくできました repeats Saki's delighted reaction - Same stiff phrasing - That went well! Were you watching?!
+- [ ] 2658:19353 - 駄目なモンは駄目なんだ is a resigned, emphatic dismissal - "No good is no good" sounds wooden - If it stinks, it stinks.
+- [ ] 2658:1956D - 何が悪かったんだろうな is casual self-questioning - The trailing "I wonder" sounds too genteel for Wataru - Where'd I go wrong?
+- [ ] 2658:197E6 - 橘グループ再建とか、言ってる場合じゃねーな is Wataru's rueful jab at his own ambitions - The formal English loses his rough delivery - How am I gonna rebuild the Tachibana Group like this?
+- [ ] 2658:19B7E - 泣いてなんかないやい is a distinctly childish denial - "Dammit" replaces the petulant little-boy punchline with anger - I'm not crying, so there!
+
+<!-- b059-b060 -->
+- [ ] 2658:19DA0 - 「人は失敗をして前に進む生き物なんだ！」 mock-philosophical encouragement - "People are creatures who fail and move forward" sounds mechanically translated - That's how people get ahead! By screwing up!
+- [ ] 2658:1A0F0 - 「こんなんじゃ、満足できねー」 rough dissatisfaction - Current phrasing is too formal for Wataru - This just ain't good enough.
+- [ ] 2658:1AAA8 - 「少しぐらい誉めてくれねぇのかよ？」 grumbling demand for recognition - "Praise me a little" sounds stiff - Can't ya give me a little credit?
+- [ ] 2658:1B8F7 - 「器のちっちぇ男じゃねーよ」 boasts about his ambition - "Small-minded guy" suggests intolerance more than limited ambition - I ain't the kind of guy who'd settle for this!
+- [ ] 2658:1BC77 - 「納得もしてねぇよ」 dissatisfied with his performance - "I'm not convinced" sounds like a judgment about an argument - It's not bad. But I ain't satisfied, either.
+- [ ] 2658:1D724 - 「これが私の実力なのかな？」 doubts her ability - The question followed by "I guess?" feels redundant - Is this really all I've got?
+- [ ] 2658:1DA49 - 「くすん…私ってダメ人間かな？」 self-deprecating sniffle - Missing sound-effect asterisks and overly literal wording - *Sniff*... Am I just hopeless?
+- [ ] 2658:1E826 - 「最後に気を緩めたのが致命的だったかな」 identifies the decisive mistake - "Fatal" sounds overly literal in a competition - I guess letting my guard down at the end cost me...
+- [ ] 2658:1EA14 - 「結果よりも、君の応援が嬉しかったわよ」 values the player's encouragement above the result - Awkward comparison in English - Having you cheer me on meant more to me than the result.
+- [ ] 2658:1ECA0 - 「これがハムスターの限界かな？」 jokes about her limitations - "The limit of a Hamster" is stiff - Is this as far as a Hamster can go?
+- [ ] 2658:218F0 - 「次行こ、次。」 eager repetition - "Next, let's go next" reads like a literal translation - Next one, next one!
+- [ ] 2658:21C66 - 「あや～、ダメダメだね～」 playful dismay - "Oh my" sounds more like Maria than Izumi - Oopsie~, that was no good at all~.
+
+<!-- b061-b062 -->
+- [ ] 2658:225C6 - 「半端」 means neither one thing nor the other - "Kinda halfway" sounds spatial - `Kinda so-so, huh~?`
+- [ ] 2658:22CFC - 「やっぱり？」 indicates she suspected the answer - "Really?" suggests surprise instead - `Normal is best~. ...No? Thought so~.`
+- [ ] 2658:23C09 - 「実力だってば」 is an emphatic protest - "It's my skill, I said" sounds translated - `Huh? Just lucky? ...That was all skill, I tell you~!`
+- [ ] 2658:24773 - 「予定どーり」 means according to plan - "Right on schedule" introduces a timing implication - `Alriiight, just as planned~!`
+- [ ] 2658:2488F - 「クラスの『いいんちょさん』」 identifies her position - "Class Rep of my class" is redundant in English - `I may not look it, but I'm the "Class Rep," y'know~.`
+- [ ] 2658:24DB1 - 「感動の名場面」 describes an unforgettable, moving moment - "Moving classic scene" sounds unnatural - `That was a real tearjerker, right~? Aw, I should've filmed it!`
+- [ ] 2658:25654 - 「ぶっ倒れる覚悟で」 means being prepared to push herself to collapse - The English sounds stiff for Yukiji - `Next time I'll give it everything I've got, even if I drop...`
+- [ ] 2658:25EFD - 「明日への幸せ貯金」 treats failure as banking happiness for tomorrow - "Happiness savings" weakens the money gag - `Yay! I blew it! That's more happiness in the bank for tomorrow! Ka-ching!`
+- [ ] 2658:26C6C - 「予想の範囲内の結果ね」 means the result was within expectations - The English reads like a status message - `Pretty much what I expected.`
+- [ ] 2658:27000 - 「上中下の中くらい？」 puts the result in the middle of three grades - The opening phrase is awkward - `High, medium or low? I'd say medium! On a traffic light, that's yellow!`
+- [ ] 2658:27AF1 - 「明日につながる」 means today's efforts will benefit her tomorrow - "Lead to tomorrow" leaves the payoff unclear - `Today's hard work is bound to pay off tomorrow...`
+- [ ] 2658:2821F - 「枝豆一気飲みくらい」 compares her effort to the absurd feat of chugging edamame - The English comparison is grammatically awkward - `I worked as hard as if I were chugging a whole bowl of edamame!`
+- [ ] 2658:283B1 - 「結果と汗臭さは比例する」 jokes that better results mean worse body odor - "Sweat stink" is clunky - `The better the results, the worse I stink! Bleh~.`
+- [ ] 2658:2A4E0 - 「グスン」 is a sound effect - Missing the glossary's asterisk formatting - `*Sniff*... Why does nothing go right...?`
+- [ ] 2658:2AB3A - 「何事も一歩ずつ」 means taking things one step at a time - "Everything takes one step at a time" mixes English constructions - `You have to take things one step at a time, right?`
+- [ ] 2658:2AD56 - 「煮え切らない結果」 describes an inconclusive result - "Wishy-washy" sounds more natural describing a person - `It's not bad, but it's hardly a decisive result.`
+
+<!-- b063-b064 -->
+- [ ] 2658:2B4AC - 「高い望みを持てば」 - "It" lacks a clear antecedent after "aim high." - If I set my sights high, I'm sure I'll get closer to my goal...!
+- [ ] 2658:2B59A - 「継続は力なり」 - The literal proverb sounds stiff. - Perseverance pays off...! Let's keep it up!
+- [ ] 2658:2BA0E - 「普通に、普通の結果」 - The repetition is intentional, but the English sounds like formal narration. - Well, that was a perfectly ordinary, ordinary result...
+- [ ] 2658:2BF0F - 「これが僕の実力ですよ！」 - "Real ability" sounds textbook-like. - Now that's what I can really do!
+- [ ] 2658:2BF67 - 「成長して来たみたいです！」 - "I'm growing" suggests physical growth in isolation. - I think I'm really improving!
+- [ ] 2658:2C0C3 - 「だんだんと、ノって来たんじゃありませんか」 - The negative question sounds stilted as an excited self-assessment. - I think I'm really getting into the swing of things...!
+- [ ] 2658:2C52F - 「やれば出来る子だったんですね！」 - The tense is awkward, and the childlike self-praise is lost. - So I really am the kind of kid who can do it if he tries!
+- [ ] 2658:2CFF9 - 「誇りに思ってくださいよね！」 - The tag needs interrogative punctuation. - Please be proud of me, okay?
+- [ ] 2658:2D1B1 - 「教えてもらった事をすべて出し切りました」 - "Gave it everything you taught me" mixes two English idioms. - I put everything you taught me into practice!
+- [ ] 2658:2D2AB - 「完璧♪　でしたね！」 - The detached tag sounds unnatural. - That was perfect, wasn't it?♪
+- [ ] 2658:2D9C9 - 「これは偶然ではありませんよ」 - In a performance assessment, "fluke" is more idiomatic than "coincidence." - That was no fluke!
+- [ ] 2658:2DB15 - 「ガムシャラさも必要」 - "Recklessly" sounds unduly negative for praise of wholehearted effort. - Sometimes you just have to give it everything you've got.
+- [ ] 2658:2E027 - 「僕の掌の中で踊っていました」 - The literal metaphor sounds peculiar in English. - I had it all in the palm of my hand...!
+- [ ] 2658:2E169 - 「本当の僕、デビュー！」 - "The real me just made my debut" has awkward agreement. - Wow! It's like the real me finally made his debut!
+- [ ] 2659:0910 - 「自信があるみたいですね？」 - Maria's teasing sounds more natural with a tag question. - So calm even before me... You're quite confident, aren't you?
+- [ ] 2659:1038 - 「勝てない気はしない」 - The English double negative is cumbersome. - Still, I think I stand a chance. Maybe we're evenly matched...
+- [ ] 2659:1456 - 「相手になんねー」 - The blunt scouting note could land more decisively. - "No match for me."......
+- [ ] 2659:1C7E - 「調子の良さでは負けてはいないぞ」 - The literal construction blunts Nagi's competitive boast. - I see. Well, I'm in just as good shape as you are!
+- [ ] 2659:219E - 「ずいぶんストレートな偵察ですね」 - "Very direct scouting" sounds technical. - Th-that's certainly a straightforward way to spy on me, Nagi-ojousama...
+- [ ] 2659:239E - 「よくいらっしゃ……」 - "Welcome, plea..." introduces an unexplained second phrase into the interrupted greeting. - Oh, Nagi-ojousama. How lovely of you to... Ah...!
+- [ ] 2659:2678 - 「もう明日なんだな。例のコンテストもさ」 - "It's already tomorrow" sounds like the date has changed. - Man, that contest's tomorrow already, huh?
+- [ ] 2659:26E0 - 「何をすりゃいいのかも良くわかんねぇ」 - Wataru's rough delivery becomes rather formal. - How am I supposed to get ready when I don't even know what the heck I'm doing?
+- [ ] 2659:2AE8 - 「伊澄は関係ないだろ伊澄はっ！！」 - The repeated full clause sounds unnatural and weakens Wataru's flustered outburst. - Wh-what was that?! Leave Isumi out of this! Isumi, of all people!!
+- [ ] 2659:2D68 - 「流石はハムスター、耳がいい」 - "As expected of the Hamster, good ears" is awkwardly fragmented. - Oh, you heard that? Just what I'd expect from the Hamster. Sharp ears.
+- [ ] 2659:395E - 「姑息にも私のことを偵察に来たのねっ！」 - "Sneakily came to scout me" lacks Yukiji's accusatory punch. - Oh, if it isn't Nagi-chan. Wait a minute! You little sneak! You're here to spy on me!
+- [ ] 2659:3A5A - 「持って行く情報がない」 - "I don't have any info to take" makes Yukiji sound like the person taking information. - 'Cause there's no dirt on me for you to dig up!!
+- [ ] 2659:40A6 - 「サラッと膿を吐き出す奴だな」 - "Spew out your festering misery" sounds grotesquely literal for Nagi's deadpan observation. - ...You really do bring up your miserable past like it's small talk.
+- [ ] 2660:0AA4 - 「ちゃ～んと教えてあげないと」 - "Teach her properly" loses Maria's deliberately sweet menace. - Hehe. I'll have to make it very clear to her that she still can't beat me.
+- [ ] 2660:12E8 - 「敵の情報収集は戦いの基本ですよ」 - "Is the basics of battle" is unidiomatic. - I-is it? Gathering information on your enemy is a basic principle of battle.
+- [ ] 2660:18AA - 「神出鬼没のスキルがデフォルト」 - "As default" is awkward and undersells the game-mechanic joke. - I come with the "Pop Up Anywhere" skill by default, y'know!
+- [ ] 2660:1BD4 - 「咲夜さんを油断させるようなボケ」 - The intention is to make Sakuya lower her guard. - Hmm, perhaps a little joke to get Sakuya-san to let her guard down...
+
+<!-- b065-b066 -->
+- [ ] 2660:2012 - 遠くから眺めていたつもりだったんですけどね～ - The trailing "you know" sounds unnecessarily conversational for Maria. - Hmm... I was under the impression I was watching from quite a distance~.
+- [ ] 2660:26B0 - 弱者たる者、どのような事でもやらなければならないんですね。 - The English tag question needs a question mark. - So when you're the underdog, you have to do whatever it takes, don't you?
+- [ ] 2660:287E - 今の私では、言い返せませんけど - "Though as I am now" sounds translated. - Sh-she really looks down on me... Though I'm hardly in a position to argue right now.
+- [ ] 2660:2B16 - 背中が寂しいですわ - "His back looks so lonely" is overly literal. - Oh, was I a little mean? He looks so forlorn walking away...
+- [ ] 2660:2D06 - わざわざ疲れる事すんなよなぁ - "Doing tiring stuff" sounds stiff for Wataru. - Why wear yourself out for nothing? Whatever... I'm outta here.
+- [ ] 2660:31D4 - 勝負の鬼 - "Competition demon" is an awkward rendering of someone ruthlessly competitive. - You're a demon! Maria-san, you're absolutely demonic when it comes to winning!!
+- [ ] 2660:3692 - どちらが強いのか分かりませんわね～ - The rhetorical question ends with a period. - Hehehe. At this rate, who can say which of us is stronger~?
+- [ ] 2660:4124 - 呪われろー！ - "Be cursed!" lacks Yukiji's loud, ridiculous delivery. - A curse on yooou!
+- [ ] 2660:427C - 教師でしたよね…あの人……。 - The Japanese afterthought sounds awkward when carried over literally. - That woman is a teacher... isn't she...?
+- [ ] 2661:0DD8 - ちょっと怖かったわね…今のマリアさん - The detached name at the end is unnatural in English. - M-Maria-san was a little scary just now...
+- [ ] 2661:1B66 - 立ち居振る舞いは、さすがのお嬢様なのよね - "Her poise is every inch an ojousama's" misuses the English idiom. - Even so, she carries herself like a true ojousama.
+- [ ] 2661:2786 - 勝負は時の運！ - The proverb conveys that either side could win. "Victory comes down to luck" sounds overly absolute. - But it's still anybody's game! I'll give it my all in the match!
+- [ ] 2661:2BF6 - 相手も意識している - "Aware of me" leaves the competitive tension vague. - I guess he's just as wary of me as I am of him.
+- [ ] 2661:2DFA - いつもの私なら - "The usual me" is an awkward calque. - That's frustrating. Normally, I'd never let him talk to me like that.
+- [ ] 2661:33FA - 明日もあるから - "I've got tomorrow too" makes Hinagiku's excuse for declining tea unclear. - Oh... I've got tomorrow's contest to think about, so I'll see you later, Ayumu.
+- [ ] 2661:3772 - 慎重にいかないとね - "Go carefully at tomorrow's contest" is unidiomatic. - I'll have to play it safe at tomorrow's contest.
+- [ ] 2661:3842 - ち、違わないけど。 - The final "but." reads like an accidental truncation rather than embarrassed hesitation. - Wh-! I'm not... Ugh... I-I mean, I am, but...
+- [ ] 2661:3C02 - 気合いで押されてる - "Beating me on spirit" sounds unnatural. - Well, if I can't even think of a comeback, I guess she's got me beat for sheer enthusiasm.
+- [ ] 2661:45C6 - 情けないことを言いながらすごい勢いで走っていった - The English is a dangling fragment that weakens the contrast between Hayate's self-pity and remarkable speed. - ...For someone sounding so pathetic, he sure ran off fast...
+- [ ] 2662:1560 - 本番でお手並みを拝見するわ - "On the real day" is unnatural and loses Hinagiku's playful challenge. - Hehe, well, let's see what you can do when it counts.
+- [ ] 2662:15E2 - 油断できる状態じゃなさそうね - "I'm in no position" and "it seems" sound too formal for Ayumu. - Hina-san... Looks like I can't let my guard down around her.
+
+<!-- b067-b068 -->
+- [ ] 2662:1CB4 - 「自分も暇やな～」 is a teasing dig at Ayumu - Sakuya's delivery could use more comic bite - Boy, you've got time to burn, huh? Shouldn't you be training instead of snooping around?
+- [ ] 2662:1DEE - 「これは……相当自信がありそう」 expresses startled realization - "Th-this is... she seems" is an awkward false start - W-wow... She's pretty darn confident, isn't she?
+- [ ] 2662:23D2 - 「遠路はるばるお疲れさま」 thanks Ayumu for making the journey - "All this long way" is unnatural - Oh my... How kind of you to come all this way...
+- [ ] 2662:356A - 「大食いキャラ」 is a self-aware character trope joke - "Big-eater character" reads literally and weakens the gag - W-wait, am I really the designated glutton here?!
+- [ ] 2663:0772 - 「調子悪そうなのに強気」 means Nagi seems off her game but remains cocky - "Out of shape" suggests poor physical fitness - Hmmm. Nagi-chan, you're awfully cocky for someone who's off her game~.
+- [ ] 2663:1E80 - 「見つかったのにずいぶんと余裕」 teases Izumi for being relaxed despite getting caught - "What's this, you got caught" is awkward - Well, look at you! Pretty relaxed for someone who just got caught, huh?
+- [ ] 2663:20BE - 「見ても自信なくすだけやで！」 warns that watching will undermine Izumi's confidence - "Watching'll" is an ungainly contraction - ...Scouting? Forget it! I'm in top form right now! One look and you'll lose all your confidence!
+- [ ] 2663:2214 - 「はぁ、さよか」 is Sakuya's deflated reaction to Izumi's empty taunt - "Sigh, is that so" sounds like a spoken stage direction - ...*Sigh* Yeah, figures...
+- [ ] 2663:277E - 「偵察、ご苦労様です」 is Isumi politely acknowledging Izumi's scouting - "Thank you for your trouble scouting" is unnatural - ...Thank you for going to all that trouble to scout me. Well then...
+- [ ] 2663:3222 - 「いつもよりテンション低かった」 means Wataru was less lively than usual - "Kinda lower-energy" sounds clinical for Izumi - He wasn't as peppy as usual~. ...Maybe he's having an off day?
+- [ ] 2663:3594 - 「あんたにゃ悪いが絶好調だぜ！」 introduces Wataru's boast - "Sorry for ya" sounds like pity and the following sentence is cumbersome - Bad news for ya! I'm in top form! I feel like I could take on anybody and win!
+- [ ] 2663:4132 - 「対戦相手を闇討ちに」 means launching a sneak attack on an opponent - "In the dark" unnecessarily commits the scene to literal darkness - Ah! ...D-don't tell me! You came to launch a sneak attack on your opponent...!
+- [ ] 2663:49AA - 「自分のコンディション、言っちゃっていいんですか？」 questions the wisdom of revealing her own form - "Tell me your own condition" sounds medical - Um~, if you're here to scout me, should you really be telling me how you're doing?
+- [ ] 2664:0E74 - 「ばっちり見ちゃったわよ～」 means she got a very good look - "Loud and clear" is an auditory idiom - I got a good look at everything~.
+- [ ] 2664:117C - 「なっ、見下しやがって」 is Yukiji's outraged realization - "Wh-she's" is a malformed stammer - ...What?! She's looking down on me~! Dammit! I'll show her what I can really do!
+
+<!-- b069-b070 -->
+- [ ] 2664:1598 - 「そんなミジンコみたいな差」 Yukiji dismisses Hinagiku's microscopic lead - The comparison sounds like an explanatory gloss - Gah, what was that?! That teeny little water-flea-sized lead?! I'll make it up the second I get home!
+- [ ] 2664:205A - 「自ら手の内をさらけ出すとは」 Yukiji is suspicious of Isumi freely revealing her strategy - "Showing me your hand of your own free will" is cumbersome for Yukiji - You're showing me all your cards just like that...?! Y-you're plotting something, aren't you?!
+- [ ] 2664:25DC - 「やるなおぬし！」 Yukiji adopts mock-period speech - "Kid" adds an age-based address and loses the theatrical joke - Whoa, you sensed my presence?! Impressive, worthy adversary!
+- [ ] 2664:273A - 「完全勝利をおさめる」 Yukiji vows a decisive victory - "Win total victory" is redundant - Whatever tricks she's got up her sleeve, I'll crush her! My mind's made up!
+- [ ] 2664:3538 - 「絶対勝利を誓ってやる！恐れなさい、明日の私を！」 Yukiji makes an absurdly grand declaration - "Swear certain victory" and "the me of tomorrow" sound translated - Fine! I swear I'll win too! Fear what I'll become tomorrow!
+- [ ] 2664:3768 - 「圧倒的な差を見せてやる！」 Yukiji promises to outclass Ayumu - "Show you an overwhelming gap" is stiff - A close match? Not a chance! I'll leave you in the dust! Time for some serious training!
+- [ ] 2664:38CE - 「裏組織の陰謀で！」 Yukiji invents a conspiracy to discourage Ayumu - The isolated noun phrase sounds awkward - Tomorrow's contest has been canceled! Some shadowy organization plotted the whole thing!
+- [ ] 2664:46A0 - 「偵察か何か知りませんが、練習続けさせてもらいますね」 Hermione politely dismisses Yukiji's spying - "Scouting or whatever" sounds unusually brusque - ...I'm not sure if you're here to scout me or what, but I'll get back to practice, if you don't mind.
+- [ ] 2665:0DCC - 「マリアさんに褒められてしまった」 Hayate is pleasantly surprised by Maria's praise - Clunky passive construction - I'm not sure what I did, but Maria-san just praised me...
+- [ ] 2665:0FAA - 「敵は強ければ強いほど、こちらとしてもやりがいがあるわ」 Maria welcomes a challenge - "The more worthwhile it is for me" lacks her teasing warmth - The stronger my opponent, the more rewarding the challenge, wouldn't you say?
+- [ ] 2665:3790 - 「女の子根性を見せてやる」 Ayumu promises to show her fighting spirit - "Real girl guts" sounds anatomical - Tomorrow I'll show you what a girl's made of, Hayate-kun!
+- [ ] 2665:37F2 - 「男の子根性を見せますよ！」 Hayate counters by insisting on his boyhood - Preserve the parallel joke in idiomatic English - I-I'll show you what a boy's made of, too!
+- [ ] 2665:38EC - 「結構、私の事が気になってるのよねぇ」 Ayumu smugly suggests Hayate has an interest in her - "Worried about me" weakens the possible romantic double meaning - Whatever you say, you're pretty interested in me, aren't you...?
+- [ ] 2665:3ADE - 「そんな事、僕に聞かれても」 Hayate is at a loss when asked how to defeat himself - "Even if you ask me that" is a literal Japanese construction - Huh...?! I'm not sure how I'm supposed to answer that...
+- [ ] 2665:3BE2 - 「瀬川さん流の宣戦布告」 Hayate interprets Izumi's question as her peculiar declaration of war - Overly literal phrasing - I-I suppose that's Segawa-san's way of declaring war...!
+- [ ] 2665:4490 - 「一段と美しさに磨きがかかった」 Yukiji boasts that she's become even more beautiful - "My looks have gotten even more polished" sounds unnatural - I've gotten even more gorgeous since I entered the Ojousama Contest, y'know...
+- [ ] 2666:05A3 - 「お前の言葉にはハートを感じないぞ！」 Nagi accuses the player of sounding insincere - Literal phrasing weakens her blunt delivery - You didn't put any heart into that!
+- [ ] 2666:0962 - 「まだ１００％中の６０％ってところだからな！」 Nagi boasts that she's only displaying a fraction of her full potential - "60 out of 100 percent" sounds like a calculation - I'm only at about 60 percent of my full power, you know!
+
+<!-- b071-b072 -->
+- [ ] 2666:0B76 - 「一緒に喜んでくれるのは私も」 Nagi trails off while admitting she's happy too - Repeated "happy with me makes me" sounds cumbersome - W-well, seeing you so happy for me makes me...
+- [ ] 2666:0C41 - 「そんな直球な」 expresses surprise at the player's bluntness - Current opening is awkward and understates her fluster - Wh-what?! That's awfully direct!
+- [ ] 2666:0EB1 - 「私の実力を出せばこんなものではないぞ」 boasts about her true abilities - Wordy and less imperious than Nagi - You haven't seen what I can really do yet!
+- [ ] 2666:0FBA - 「相手が納得できる誉め方をしろ」 demands convincing praise - Current wording sounds instructional - If you're going to praise someone, at least make it convincing!
+- [ ] 2666:158D - 「次くらいは頑張ってもいいぞ？」 grants a concession - "Maybe I could try at least for the next one" sounds hesitant - Well, I suppose I could make an effort next time.
+- [ ] 2666:1F77 - 「私への信仰を示して見せてくれ」 demands proof of devotion - Repeated "me" and questioning intonation weaken the mock-divine command - Then go on, show me your devotion!
+- [ ] 2666:2E74 - 「突然だが問題だ」 announces an unexpected quiz - "Out of nowhere, a quiz" reads like a literal gloss - Now, time for a pop quiz!
+- [ ] 2666:36CD - 「空気の読めないやつ」 means someone who cannot read the room - More idiomatic English would sharpen the jab - *Sigh...* Honestly, you really can't read the room, can you?
+- [ ] 2666:40A5 - 「早くネタを見せてくれよ」 impatiently demands a comedy routine - "Come on?" sounds uncertain - Well? Let's see your routine already!
+- [ ] 2666:52F0 - 「そこで堂々としてないのがダメ」 criticizes his lack of confidence - "Not standing tall right there" sounds like a posture correction - See? That's your problem! You never stand up for yourself!
+- [ ] 2666:59F6 - 「頼りがいのない執事など執事だとは認めない」 dismisses unreliable butlers - Literal repetition reads awkwardly - A butler you can't rely on is no butler at all!
+- [ ] 2666:6256 - 「悪かったなっ」 is a jealous, sarcastic retort - "Sorry about that" sounds too mild - Hmph! Well, excuse me for not being a maid!
+- [ ] 2666:6430 - 「主である私がこうしてやってるのに」 points out that Nagi herself is participating - "Going to the trouble of this" is awkward and vague - ...Here I am, your master, entering the contest, and that's what you have to say?
+- [ ] 2666:7146 - 「私なんかよりも、そんなにマリアやサキが見たいのか？」 expresses jealousy - Current word order blunts the punch - Wait, you'd really rather watch Maria and Saki than me?
+- [ ] 2666:7295 - 「そうなんだが」 trails off in hesitation - A period after "but" reads like broken grammar - Yeah, well... that's true, but...
+- [ ] 2666:8368 - 「金もひとつの価値観ではある」 acknowledges money as one measure of worth - "One kind of value" is unnatural English - Granted, money is one way to measure worth.
+
+<!-- b073-b074 -->
+- [ ] 2666:8915 - 「なんでそうなるんだ？」 questions the player's reasoning - "End up there" sounds spatial - `...How did you come to that conclusion?`
+- [ ] 2666:8B9F - 「それを樹に願ってどうする？」 questions the point of asking a tree - The English construction is cumbersome - `No, you've got it all wrong! What's the point of asking a tree for that?`
+- [ ] 2666:8CD4 - 「不老不死」 includes freedom from aging as well as death - "Eternal life" leaves eternal youth implicit - `Hmm. Eternal youth and immortality, huh.`
+- [ ] 2666:93D8 - 「黙ってないで何とか言えよっ！」 demands a response - The comma splice weakens the outburst - `If you've got something to say, just come out and say it! Don't just stand there! Say something!`
+- [ ] 2666:952F - 「なんだよ、その言い方…」 objects to the player's phrasing - The English sounds overly literal - `What's with that tone...?`
+- [ ] 2666:A9F2 - 「嬉しくないわけではないが」 is a reluctant acknowledgment - The English double negative is unnecessarily cumbersome - `I appreciate the thought, I suppose, but can you really sing in front of me?`
+- [ ] 2666:BC5A - 「心をぐっとつかんでみせろ」 challenges the player to capture her heart - "Grab my heart a lot harder" sounds physically painful - `Come on, show me something that'll really sweep me off my feet!`
+- [ ] 2666:BE09 - 「自分用の愛の歌に出会う」 expresses wonder at having a love song of her own - "Meet a love song" is unnatural English - `Ohh... I never thought I'd live to hear a love song written just for me!`
+- [ ] 2666:C5E2 - 「自分でも変わって来てるのは実感している」 means she can perceive the changes herself - "Changing myself" suggests deliberate self-modification - `Even I can tell I've been changing, but...`
+- [ ] 2666:D034 - 「私の勇姿」 means her impressive performance in battle - "Enjoying my heroic figure" sounds like admiration of her physique - `If you enjoy watching me in all my glory, then I'm happy too!`
+- [ ] 2666:D3EF - 「主の勇姿を喜ぶ」 similarly praises the butler for enjoying her performance - "Heroic figure" repeats the awkward phrasing - `Delighted to see your master in all her glory, eh? Not bad for a butler!`
+- [ ] 2666:DF9C - 「一緒に遊園地っていう響きを思い出にする」 emphasizes making the romantic-sounding outing a real memory - The literal English is difficult to parse - `Th-this time, I just wanted us to have a memory of "going to the amusement park together," all right?`
+- [ ] 2666:E08B - 「そんなに私と遊園地が嫌か？」 asks whether he dislikes visiting the park with her - The English attaches "with me" awkwardly - `...Do you really hate coming to the amusement park with me that much?`
+- [ ] 2666:E7F9 - 「違う環境に触れる」 means enjoying a change of scenery - "Experiencing a different setting" sounds clinical - `A change of scenery together is nice once in a while, isn't it?`
+- [ ] 2666:ECF3 - 「お互いに刺激がない」 means their usual surroundings offer little excitement - "Gets any stimulation" sounds clinical - `Neither of us gets much excitement staying in the same place all the time.`
+- [ ] 2666:F500 - 「ちゃんとたまには行ってるしな」 comically defends her occasional attendance - The trailing "properly" spoils the comic timing - `It's not like I skip school because it's boring. I do make a point of going... occasionally.`
+- [ ] 2666:FD2E - 「古典的すぎ」 calls the excuse a tired cliche - "Way too classic" sounds almost complimentary - `A sudden stomachache? Isn't that the oldest trick in the book?`
+- [ ] 2666:107AA - 「説得力がなくなる」 means losing credibility - "Loses all its punch" shifts the emphasis to rhetorical impact - `Exaggerate too much and it sounds like a joke. Who's going to believe you then?`
+
+<!-- b075-b076 -->
+- [ ] 2666:114F5 - 「もうちょっと色々なものを勉強しろよなー」 tells him to broaden his knowledge - "Study a wider range of stuff" sounds mechanical for Nagi - Broaden your horizons a little, will you?
+- [ ] 2666:117D1 - 「金があればどうこうってモノじゃないお宝ばかりだ」 describes treasures money alone cannot buy - "It's all treasures" is awkward English - This place is full of treasures money alone can't buy.
+- [ ] 2666:11B68 - 「実際にレンタルしてるかしてないかは置いといて」 sets aside whether the titles actually get rented - The opening clause is cumbersome - Whether they actually get rented or not, that's quite a selection!
+- [ ] 2666:11D68 - 「取り揃えは濃密」 praises the depth of the selection - "The selection is dense" is an unnatural collocation - Mm! It may look small from the outside, but it's packed with good stuff!
+- [ ] 2666:11DC2 - 「取り揃えの方向性がハッキリとしてる」 means the shop has a clearly defined specialty - "The stock has a clear direction" reads like a literal translation - It knows exactly what to stock, so it gets a steady stream of customers, too.
+- [ ] 2666:126FD - 「お前の眼力も侮れないな」 acknowledges his discerning eye - "Your eye is not to be underestimated" sounds stiff and oddly anatomical - Hmph. You've got a better eye than I gave you credit for.
+- [ ] 2666:1286E - 「まだお前にはちょっと早すぎた話だったか」 suggests he's not mature enough for the subject - "This talk was still a bit too early" sounds like a scheduling problem - I suppose you're still a little too young for this conversation.
+- [ ] 2667:1241 - 「あなたの期待は裏切りませんよ」 promises she won't disappoint him - "Betray your expectations" is a calque - You seem quite serious, so I won't let you down.
+- [ ] 2667:13B4 - 「ちゃんと喜ばせてあげますから」 promises to give him something to be happy about - "Make you properly happy" sounds unnatural - Once we get through this battle, I'll give you something to smile about.
+- [ ] 2667:198B - 「言葉にならない意気込みがビシビシと伝わってきますね～」 playfully acknowledges his silent determination - "The determination beyond words coming off you" buries the joke - You haven't said a word, but your determination is coming through loud and clear~.
+- [ ] 2667:2718 - 「支えと思ってもらえるくらいに信頼を勝ち得る」 means earning enough trust to be someone she can rely on - "Thought of as a support" is unnatural - Though first you'll have to earn her trust so she knows she can count on you.
+- [ ] 2667:2843 - 「正しい方向に導き、諭す」 means reasoning with her and guiding her away from mistakes - The long gerund construction makes Maria's advice cumbersome - But if she's about to go astray, I think it's just as important to talk sense into her and guide her back.
+- [ ] 2667:2E6E - 「平凡な答えなので却下です！」 is a mock verdict - The passive construction dulls the punchline - Too ordinary! Rejected!
+- [ ] 2667:342A - 「まだそんな事を言えちゃう余裕があるんだったら」 teases him about having energy to spare - "Have the leeway to say something like that" sounds bureaucratic - Well, let's see... If you've still got enough energy to say that,
+- [ ] 2667:3757 - 「その合間を縫って…とか、考えないんですか？」 hints at finding time between chores - The dangling "between, say?" is awkward - Didn't you think of... squeezing something in between chores, perhaps?
+- [ ] 2667:49F5 - 「今はこんな感じですが…」 trails off with a qualification - The English drops the implied "but" that sets up Maria's responses about his potential - I may be like this now...
+- [ ] 2667:59FF - 「変化というか進化というかすごいなぁ…と、思いまして」 marvels at how butlers have changed - The trailing "I thought" sounds like an afterthought in English - I was just thinking how remarkable the change is... or should I say, the evolution?
+
+<!-- b077-b078 -->
+- [ ] 2667:6B57 - 「ちゃんと私の力を信じていただけている」 - "Properly believe" is an unnatural collocation. - It means you really do have faith in me... doesn't it?
+- [ ] 2667:6C18 - 「ナギが散らかした後のお掃除」 - The English clause is awkward to parse. - Oh, but... cleaning up the mess Nagi leaves behind would be an awful lot of work.
+- [ ] 2667:6D8D - 「そうやってうまく焚きつけるつもりですか？」 - "Trying to cleverly egg me on" sounds stilted. - Is that your clever little way of spurring me on?
+- [ ] 2667:78F5 - 「伝説の樹への願い事ですか？」 - "A wish for the Legendary Tree" sounds as though the tree is the beneficiary. - What would I ask the Legendary Tree for? Hmm... let me think.
+- [ ] 2667:800F - 「ナギの事は置いて考えましょう」 - "With Nagi set aside" is overly literal. - For now... let's leave Nagi out of it, shall we?
+- [ ] 2667:8876 - 「自分ではどうしようもない事とか…いろいろある」 - The English trails into an awkward, grammatically disconnected question. - Surely there are all sorts of things you could wish for... things you couldn't manage on your own?
+- [ ] 2667:8E6E - 「うそですよ？冗談ですってば。」 - "It's a joke, I said" sounds brusque for Maria's teasing reassurance. - ...Oh, I'm only teasing! Really, it was just a joke.
+- [ ] 2667:9ECA - 「反省しているんですか？」 - "Reflecting on yourself" is a literal rendering that misses her teasing response to the apology. - My, are you feeling remorseful?
+- [ ] 2667:A59F - 「じゃあ逆に訊きますけど…」 - "Ask you the reverse" is unnatural English. - Then let me ask you something in return...
+- [ ] 2667:B4DF - 「そのお気持ちが嬉しいですから。」 - "I'm happy for the thought" is unidiomatic. - And more than anything... it's the thought that makes me happy.
+- [ ] 2667:B743 - 「物ではなく心ですよ。」 - The stock English expression would sound more natural. - But it's the thought that counts, after all.
+- [ ] 2667:BDBE - 「肩叩きのレベルを超えてますよね。」 - "Beyond the level of shoulder rubs" reads mechanically and weakens the praise. - Your shoulder rubs... they're in a league of their own, aren't they?
+- [ ] 2667:C42C - 「冗談もほどほどにしないと」 - "Keep your jokes in moderation" sounds like formal advice rather than a flustered warning. - Take that joke too far and even I'll get angry, you know?
+
+<!-- b079-b080 -->
+- [ ] 2667:E479 - 「最近はずっと…忙しかったんですものね」 The player has been busy lately - "All this time lately" is redundant and unnatural - You've been so busy lately... haven't you?
+- [ ] 2667:E60C - 「いえ、それならよかったです」 Maria expresses relief - "No, I'm glad if that's so" sounds translated - Oh, I'm glad to hear that.
+- [ ] 2667:E977 - 「そんなに遊園地がお好きだったんですか？」 Maria discovers the player's fondness for amusement parks - Past tense suggests the preference has ended - Oh, do you like amusement parks that much?
+- [ ] 2667:F112 - 「別に深い意味はないですよ？」 Maria innocently denies any insinuation - "Anything deep" sounds overly literal - Hmm? I wasn't implying anything, you know.
+- [ ] 2667:F4CE - 「やっぱりいいです」 Maria withdraws her unfinished thought - "Never mind after all" is stiff - No, on second thought... never mind.
+- [ ] 2667:F66A - 「まさかあなたそういう趣味が？」 Maria questions the player's interest in cosplay - "That kind of taste" is unnatural - Don't tell me you're into that sort of thing?
+- [ ] 2667:F9B5 - 「何か潜入するような事があれば」 Maria might consider cosplay for an undercover assignment - "Some infiltration to do" is awkward - Let's see... if I ever had to go undercover, I might consider it.
+- [ ] 2667:10155 - 「私にはそんな趣味ありません！」 Maria indignantly denies an interest in cosplay - "I have no such taste" is unidiomatic - I have no interest in that sort of thing!
+- [ ] 2667:10A9F - 「商店街にお買い物にでも」 Maria proposes a shopping trip - Repeating "shopping" makes the invitation clunky - Oh, shall we take a trip to the shopping district?
+- [ ] 2667:10D83 - 「軽快な鼻歌のリズム」 Maria pretends her cheerful humming means nothing - "A cheerful little humming rhythm" buries the joke - Even if you happen to hear me humming a cheerful little tune, all right?
+- [ ] 2667:11FA6 - 「好奇心がくすぐられる」 The outing arouses Maria's curiosity - "Tickles my curiosity" is an awkward literal rendering - It really piques my curiosity.
+- [ ] 2667:120A3 - 「例えば今日の晩御飯に食べたい物とか」 Maria suggests thinking about dinner instead - The English piles up redundant conversational fillers - Why not think about something else... like what you'd like for dinner tonight?
+- [ ] 2668:0937 - 「他生徒の模範として、勝たないわけには、いかないわね！」 Hinagiku must win to set an example - The double negative weakens her confident declaration - I've got to set an example for the other students. That means winning!
+- [ ] 2668:0A96 - 「もっとカッコ良く行きましょうよ！」 Hinagiku wants a more impressive approach - "Go about it in a cooler way" lacks her usual punch - We're in this now. Let's do it in style!
+- [ ] 2668:0FEA - 「根拠はないけど」 Hinagiku admits she has no particular reason for her confidence - "I have no grounds for it" sounds legalistic - I can't say why, but yeah... I'm sure... it'll be fine.
+- [ ] 2668:10C9 - 「冷静な分析じゃないんじゃない？」 Hinagiku questions the player's objectivity - "Short of a calm analysis" is unnatural - Are you sure you're looking at this objectively?
+- [ ] 2668:1195 - 「気持ちだけで勝てるような勝負なら」 Determination alone cannot guarantee victory - "Feelings alone" obscures her competitive point - If determination alone could win a contest, everyone would have it easy.
+- [ ] 2668:12B4 - 「傾向と対策」 Hinagiku expects to learn the contest's patterns and devise strategies - "Trends and how to deal with them" is vague - Once I'm competing, I'll get a feel for what to expect and how to prepare.
+- [ ] 2668:1A2E - 「ちゃんと調べておいて欲しい」 Hinagiku expects the player to have researched this beforehand - The English loses the preparatory nuance and sounds stiff - I'd expect you to at least do that much homework beforehand.
+- [ ] 2668:276E - 「私本当に、気品なんて、そんなものは……」 Hinagiku flusters while denying she has grace - The literal fragments sound unnatural even as hesitant speech - I mean, really, I'm hardly what you'd call... graceful...
+- [ ] 2668:3097 - 「私ひとりに、押し付けないでよ！」 Hinagiku objects to being left with all the thinking - "Push that sort of thing onto me alone" is stiff - Don't leave it all up to me!
+- [ ] 2668:3A74 - 「執事についても何についても」 Hinagiku criticizes the player's lack of knowledge across the board - "Butler work" and "in every respect" sound cumbersome - I think you've got a lot to learn about being a butler... and just about everything else, too.
+- [ ] 2668:40E2 - 「お願いしてもいいかしら？」 Hinagiku asks whether she can count on the player's help - "Can I ask you?" sounds unfinished - Having you around would help in all sorts of ways. Can I count on you?
+
+<!-- b081-b082 -->
+- [ ] 2668:483B - 「お嬢様コンテストに関しても、執事の仕事に関しても」 introduces two subjects for the following reprimand - The English fragment ends abruptly and sounds translated - Honestly, whether it's the Ojousama Contest or your duties as a butler...
+- [ ] 2668:4A9F - 「やっぱり、男の人は頼りになるわね」 expresses relieved appreciation - Comma splice and stiff generic singular - Great! I knew I could count on a guy for this!
+- [ ] 2668:4E36 - 「どうしても手伝いたい？」 asks whether he really wants to help - "Have to" suggests obligation - Huh? You really want to help that badly?
+- [ ] 2668:5840 - 「縁がないというか、何と言うか」 means she has little firsthand experience with butlers - Awkward dangling construction - I just don't have much experience with butlers, or... how should I put it?
+- [ ] 2668:6191 - 「冷静に考えて、あれがカッコいいかって言うと」 questions whether those butlers are actually cool - Stilted English syntax - Now that I think about it, would I really call them cool...? That's a tough one.
+- [ ] 2668:6660 - 「主のためにって姿は」 admires a butler's devotion to their master - "Serving for your master's sake" is redundant - Yeah, you're right. Any butler looks cool when they're giving their all for their master.
+- [ ] 2668:694A - 「悪かったわね！つまらない事言って」 is a sarcastic comeback after a failed joke - The split apology sounds unnatural - ...Well, excuse me for making a lousy joke!
+- [ ] 2668:7F0B - 「ふっふっふっ。実はねっ！」 is a playful, confident admission - "Actually, you know!" sounds unfinished - Heh heh heh. As a matter of fact, I am!
+- [ ] 2668:7F49 - 「今度、お弁当作ってあげようか？」 offers to prepare a packed lunch - "Make you a lunch box" can sound like making the container - I hardly ever get to show off my cooking... Oh! Want me to pack you a lunch sometime?
+- [ ] 2668:849A - 「そこは突っ込んではダメよ」 tells him not to press the point - "Poke at that" is overly literal - Huh? What is it? Oh, don't go asking about that.
+- [ ] 2668:8806 - 「気にならない話じゃないけど」 coyly admits some interest - The double negative and dangling modifier make her flustered admission cumbersome - W-well, I am a girl my age, so of course I've thought about it, but...
+- [ ] 2668:8D0D - 「努力をしない自分に」 means losing to the part of herself that refuses to try - "The version of me who doesn't make an effort" is unnecessarily wordy - Losing to what? To the part of me that wants to take the easy way out, of course.
+- [ ] 2668:9078 - 「ちゃんと自分で」 insists she should find a boyfriend through her own efforts - Comma splice and awkward phrasing - I mean... I shouldn't wish for something like that. I should find someone on my own...
+- [ ] 2668:AAFF - 「楽しさに惑わされて、勝負をおろそかにはできない」 warns against neglecting the competition - Faulty coordination makes "neglect" appear to share the wrong subject - We can't get so caught up in having fun that we forget we're here to win.
+- [ ] 2668:B199 - 「楽あれば苦あり」 warns that hardship follows good times - "No pleasure without pain" suggests pain is a prerequisite and weakens the impending-twist setup - Oh? You're naive. After the good times come the bad, right?
+- [ ] 2668:BEF7 - 「気持ちはその……嬉しいんだけど」 appreciates the thought behind the gift - "Glad for the thought" is unidiomatic - Huh? Oh, yeah... I do, um... appreciate the thought, but...
+- [ ] 2668:C5B9 - 「部活で使えってこと？」 asks whether the gift is for club practice - "Use in club" sounds unnatural - You mean for me to use at club practice?
+- [ ] 2668:C5F1 - 「せっかくあなたから、もらうものなのに」 stresses the sentimental value of a gift from the player - "Finally getting" adds an unsupported sense of waiting - But... if I'm getting a present from you...
+- [ ] 2668:C649 - 「振り回すものって言うのは、ちょっと……イヤかも」 expresses reluctance about receiving something she would swing around - Awkward phrasing obscures her shy disappointment - I'd rather it weren't something I'd have to swing around...
+- [ ] 2668:C9BE - 「何で言葉を濁すの？はっきりなさい！」 demands a straight answer about the curse - "Speak clearly" sounds like a complaint about pronunciation - Why are you dodging the question? Give me a straight answer!
+
+<!-- b083-b084 -->
+- [ ] 2668:D883 - 「冷静に考えて」 means on reflection - "Thinking calmly" sounds translated. - Well, come to think of it, that's probably better than having some wildly unrealistic move, isn't it?
+- [ ] 2668:DBA4 - 「現実にはやっぱり」 trails off as she reluctantly acknowledges reality - "But in reality, after all" is awkward. - Um... I guess it'd be nice to have one, but in real life...
+- [ ] 2668:E60B - 「ストレス発散」 means relieving stress - The English mixes two idioms. - What?! And here I came all this way to blow off some steam!
+- [ ] 2668:E6BF - 「テンションが下がりました」 means her excitement has fizzled out - "Somehow my spirits have dropped" is stiff. - ...*Sigh* Well, that killed my enthusiasm.
+- [ ] 2668:EEAE - 「非現実を体感する」 means experiencing something outside everyday reality - "Experience the unreal" sounds unnatural. - A ride that takes you out of the real world. Perfect for an amusement park.
+- [ ] 2668:F1F3 - 「思いっきり遊びます」 means having as much fun as possible - "Play all out" sounds like competitive sports. - Yes! I'm going to have the time of my life today!
+- [ ] 2668:F27F - 「何でもお付き合いしますよっ」 means she'll accompany the player on any ride - The placement of "with you" makes the sentence clumsy. - I'll go with you on any ride you want!
+- [ ] 2668:F5BC - 「思いっきり遊んだら」 means if they really cut loose - "Play all out" is awkward here too. - If we really cut loose, we'll break the rides, you know?!
+- [ ] 2668:F881 - 「持病の癪が」 is a melodramatic stock excuse about a recurring ailment - "My old cramps" sounds odd and misses the theatrical delivery. - M-my cramps are back...
+- [ ] 2668:FC05 - 「のん気なこと言わないで下さい」 rebukes the player for taking things too casually - "Please don't be so carefree" sounds stiff. - Don't be so casual about it!
+- [ ] 2668:10941 - 「私のせいで、あなたに迷惑をかけてしまいました」 takes responsibility - "Because of me, I've caused" is redundant. - It's my fault you've had to go through all this...
+- [ ] 2668:10E5D - 「……え？」 is an ordinary hesitation - Six opening dots are reserved for deliberate silence. - ...Huh? That has nothing to do with it? ...You're right.
+- [ ] 2668:117C6 - 「できれば一生見ないことをオススメします」 recommends avoiding it for life - "Never ... your whole life" is redundant and awkward. - If possible, I'd recommend you never look at one of these. Ever!
+- [ ] 2668:11A46 - 「立ち居振る舞いとか。お嬢様コンテストの、勉強になりそう」 means she could learn how to carry herself - "It'll be good study" sounds unnatural. - Right, I could learn how to carry myself. That'd be useful for the Ojousama Contest.
+- [ ] 2668:12334 - 「あなたと食べ物の趣味が少しズレている」 means their tastes differ - "Your taste in food and mine are a little off" suggests both have questionable tastes. - ...Oh, I guess we have slightly different tastes in food...
+- [ ] 2668:1293D - 「そうならそうと早く言って下さい」 means the player should have said so earlier - "If so, please say so sooner" is mechanical. - ...You're joking?! You could've told me that sooner!
+- [ ] 2669:0542 - 「心のなかでは『無理だ』とか思ってるんじゃないのかな」 suspects the player privately doubts her - The double question ending sounds awkward. - Easy for you to say! Deep down you're thinking "No way," aren't you?
+- [ ] 2669:0AB2 - 「もっと気合の入ること」 asks for encouragement - "More rousing" is too formal for Ayumu. - Shouldn't you be saying something to cheer me up and get me fired up?
+- [ ] 2669:1143 - 「帰って特訓しなきゃ」 means she needs to train hard - "Do special training" is stiff for her casual voice. - ...That was a waste of time. I'd better get home and train harder.
+- [ ] 2669:18C1 - 「出場すること自体迷惑」 worries that her participation might bother everyone - "Isn't my entering a nuisance" is overly formal. - ...Maybe I'm just making trouble for everyone by entering at all? I'd better think this over...
+- [ ] 2669:1BE1 - 「全く、ぜんぜん、カンッペキに」 is escalating comic emphasis - "Absolutely not" sounds like a refusal instead of the punchline. - You say "ojousama," but I've got absolutely, positively, COMPLETELY no idea what that looks like...
+- [ ] 2669:1F39 - 「心が庶民なピープルとは～ございますですわかな」 is Ayumu spectacularly bungling aristocratic speech - Keep the deliberate grammatical pileup, but "commoner-hearted peoples" distracts from the joke. - One simply cannot associate with such common folk, my dear, indeed, if you please, I guess?
+
+<!-- b085-b086 -->
+- [ ] 2669:26B1 - 「何かがあるような気がする」 expresses Ayumu's impression - The trailing "I feel like" sounds awkward - seem to have something going for them besides money...
+- [ ] 2669:293F - 「そんな自信なさそうな顔」 means looking uncertain - "Make such an unsure face" sounds translated - ...Could you try looking a little more confident?
+- [ ] 2669:308F - 「いろんな素質を与えてくれる」 means helping her acquire those qualities - "Give me all kinds of qualities" is unnatural - So you're going to help me develop all those qualities, right?
+- [ ] 2669:3389 - 「帰りますなことでございますわよ」 deliberately mangles elegant speech - The faux-Shakespearean ending obscures the joke - Ahem. ...Well then, I do believe it is time for me to take my most gracious leave, it is indeed.
+- [ ] 2669:4680 - 「気持ちだけで充分だよ」 politely declines the offer - "Just the thought is plenty" sounds stiff - ...Thanks. It's the thought that counts.
+- [ ] 2669:5225 - 「執事も色々いるんです」 means there are all kinds of butlers - The current choice sounds clinical - Butlers come in all kinds
+- [ ] 2669:5243 - 「ヒゲ生やそうかな」 is the player's first-person musing - The missing subject makes it sound like advice to Ayumu - ...Maybe I'll grow one.
+- [ ] 2669:62D2 - 「外見だけ取り繕っても中身がついてこない」 contrasts appearances with substance - The literal outside/inside construction is cumbersome - What's the point of looking the part if you can't act it?
+- [ ] 2669:66E5 - 「人によって似合うとか似合わないとか」 means a mustache suits some people - The English reverses the natural grammatical relationship - I don't think it's you. Mustaches suit some people and not others.
+- [ ] 2669:689E - 「決めた」 announces Ayumu's decision - "Decided" sounds clipped and unnatural - I've decided. Grow a mustache. That's an order!
+- [ ] 2669:6F0C - 「適当に返事するくらいなら」 means giving a careless answer - "Answer any old thing" is awkward - If you're just going to say whatever pops into your head, could you keep it to yourself?
+- [ ] 2669:7474 - 「自転車だったらちょっとは自信あるかな」 expresses modest confidence in cycling - The phrasing sounds tentative in an unnatural way - ...That's true. I'm pretty good on a bike, I guess?
+- [ ] 2669:7EEF - 「ハムスター並」 means being on the same level as a hamster - "Hamster-level" sounds mechanical - I hate being told I'm no better than a hamster, but looking like one makes me a little happy, I guess?
+- [ ] 2669:81A3 - 「見た目の美しさとか清楚さ」 means beauty and modest elegance - "Purity of looks" sounds unnatural - Wouldn't it be nicer to compete on beauty or ladylike grace or something?
+- [ ] 2669:873B - 「伝説の樹になにを願うか」 asks what she would request from the tree - "Wish for on" sounds awkward - ...Huh? What would I ask the Legendary Tree for if I won the contest?
+- [ ] 2669:8E1A - 「やる気のない態度」 criticizes the player's lack of enthusiasm - "Unmotivated attitude" sounds clinical - Hey, what's with the lack of enthusiasm?!
+- [ ] 2669:9136 - 「願い事を考えるのは」 means thinking about her wish - Repeated "think" weakens the delivery - I'll start thinking about my wish once I'm confident I can win.
+
+<!-- b087-b088 -->
+- [ ] 2669:A087 - 「そんな大げさな、って」 echoes the player's objection - The quoted question needs a question mark - ..."Isn't that a bit dramatic?" you say... You're no fun at all~
+- [ ] 2669:A10C - 「優勝はもう決まったようなもん」 means winning is practically guaranteed - "My victory is as good as decided" sounds unusually formal for Ayumu - ...What are you talking about? I've practically won already!
+- [ ] 2669:A6F1 - 「そんな冷たい言い方」 protests the player's harsh delivery - "Say it so coldly" sounds translated - I'm taking this seriously too! Did you have to be so harsh?!
+- [ ] 2669:B14A - 「こんなところで諦めたりはしない」 means she won't quit now - "At a point like this" is stiff - I appreciate it... but I'm okay. I'm not giving up now!
+- [ ] 2669:C7AE - 「練習のときから既に負けてる」 means feeling defeated even during practice - "Before practice even starts" shifts the timing - Wouldn't it feel like I'd already lost, even in practice?
+- [ ] 2669:CC7C - 「どうせなら」 means given the choice - "If you're going to" is an unfinished construction - A plushie, huh~. If I get to choose, maybe I'd like something else?
+- [ ] 2669:D3E9 - 「キミとペアルックだったら」 means wearing matching outfits with the player - "A matching outfit with you" is awkward and undersells the shy invitation - M-maybe I'd wear it... if we wore matching ones...?
+- [ ] 2669:D900 - 「何の取り得もない私」 is Ayumu's self-deprecating admission - "Someone with no strong points like me" is cumbersome - I don't have any special talents, so it's thanks to you I even made it into the contest.
+- [ ] 2669:EE9B - 「私に実力があるのを前提として」 takes her own talent for granted before grudgingly crediting the player - The tangled English loses the comic smugness - Well, obviously I've got talent, but I guess we got this far because you worked pretty hard too, right?
+- [ ] 2669:EF13 - 「少しはキミの成果もある」 gives the player a little credit - "Some of the results are yours" sounds unnatural - You deserve a little credit too, so hold your head high!
+- [ ] 2669:F0EB - 「勝ち抜けない」 means making it through the competition - "Win through" sounds stiff in Ayumu's voice - I'm short on talent, so I'll need some luck to make it through.
+- [ ] 2669:F3FF - 「穴場のアニマルパーク」 describes a little-known attraction - "Hidden-gem animal park" is an awkward menu label - The secret animal park
+- [ ] 2669:FE7E - 「お客さんがいないのはいつものこと」 sets up the empty animal park punchline - The gerund-heavy construction slows the joke - ...I'm used to there being no visitors, but...
+- [ ] 2669:106C4 - 「ヘビ怖いよぉ、こっち見てるよぉ」 singles out a frightening snake - English switches abruptly from plural to singular - Eek~! That snake's scary! It's looking right at me~!
+- [ ] 2669:109E7 - 「猫系の動物」 means members of the cat family - "Cat-type animals" sounds mechanical - I-I'm happy, but... why is it only the cats that like me?!
+- [ ] 2669:10C96 - 「お嬢様学校」 describes a school famous for educating young ladies - The common noun reads more naturally in English here - So this is Hakuo Academy, that famous school for young ladies...
+- [ ] 2669:114C5 - 「意外な穴場発見っ！」 expresses delight at discovering an unexpectedly nice spot - "Surprise hidden gem" is redundant - I guess we've stumbled on a hidden gem!
+
+<!-- b089-b090 -->
+- [ ] 2669:11DF2 - 「私に足りない点についてゆっくり聞かせてくれるかな？」 - "Take your time and tell me what I'm lacking" sounds stiff for Ayumu. - ...Since we've got the chance, could we talk through what I still need to work on?
+- [ ] 2669:13218 - 「映像処理でどうとかって」 - "Picture processing" is an awkward technical phrase. - You know, something about how they processed the footage for the DVD...
+- [ ] 2669:1376C - 「泣き顔見られたくないじゃない？」 - "Seeing my crying face" reads literally. - I tear up so easily... and I don't want you seeing me cry, you know?
+- [ ] 2669:13B7B - 「ぐすっ」 - The audible sniff should follow the glossary's sound-effect convention. - ...*Sniff.* C-could you look away for a sec?
+- [ ] 2669:13CDB - 「実録これがホントのハムスター足音はトコトコいいません」 - The glossary specifies plain text for titles. - True Story: Real Hamsters Don't Go Pitter-Patter
+- [ ] 2669:140F6 - 「どんな色なのかな、ハラワタ？」 - The delayed noun sounds unnatural in English and weakens the cheerful gore gag. - I can't wait~. What color do you think the guts'll be?
+- [ ] 2670:06B6 - 「ついでじゃ無理かもだけど」 - The quoted phrase sits awkwardly in the sentence. - Winning might take a liiittle more than that, but if you say so, maybe I'll try a little harder...?
+- [ ] 2670:0FD1 - 「心から楽しむうちに、いつの間にか勝ってる」 - "Having fun from the bottom of your heart" sounds overly formal for Izumi. - You're having the time of your life, and before you know it, you've won!
+- [ ] 2670:129D - 「そんな真顔で納得されても、なんかヤダな～」 - Repeated "with" makes the line cumbersome. - It's kinda icky when you agree with me looking all serious like that~.
+- [ ] 2670:2C7C - 「おあいこだよ、おあいこ♪」 - "We're even, even" is an unnatural repetition in English. - Well, I don't really know either, so we're even! All even♪
+- [ ] 2670:3D52 - 「ちょっと構えすぎだってば！」 - "I said" implies an earlier warning that isn't present in this branch. - Geez, you're way too jumpy!
+- [ ] 2670:4169 - 「冗談だってば♪」 - The same unnecessary implication of repetition weakens the bear-wrestling punchline. - ...I'm only kidding, silly♪
+- [ ] 2670:46E6 - 「素直でよろしい！」 - "Honest, very good!" is stilted and misses Izumi's mock-authoritative approval. - Nyahaha♪ Good boy! That's what I like to hear!
+- [ ] 2670:4BAD - 「確かにそういうイメージってあるね～」 - "There really is that kind of image" reads like a literal translation. - Ohhh~! Yeah, I can totally picture that~.
+
+<!-- b091-b092 -->
+- [ ] 2670:5C1B - 「もしかして自信がないのかな～？」 teases the butler - "Could it be you're not confident" sounds stiff for Izumi - Getting a little nervous, are we~?
+- [ ] 2670:60C6 - 「リアクションが冷たいよ～？」 complains about his lukewarm response - The literal phrasing sounds unnatural - ...Aww, why so cold~?
+- [ ] 2670:6239 - 「…もしかして、自信ないの～？」 questions his confidence - Same stiff construction - ...You're not so sure of yourself~?
+- [ ] 2670:6546 - 「…はへ？もしかして自信ないの～？」 questions his confidence - Same stiff construction - ...Hweh? You're not so sure of yourself~?
+- [ ] 2670:6AA8 - 「それはもちろん？戦闘力のはずだって？」 repeats the butler's answer - "Why ... you say?" sounds unusually formal - ...Combat power? Well, duh, you mean?
+- [ ] 2670:6D8D - 「世界征服ですよね！」 makes an enthusiastic guess - The English tag question needs a question mark - World domination, right?
+- [ ] 2670:7670 - 「結構、安直かもね～♪」 calls world domination an obvious answer - "Kinda simple, maybe" weakens the jab - Nyahaha! Sounds fun, but isn't that kinda predictable~♪
+- [ ] 2670:76C0 - 「マンガじゃあるまいし」 dismisses a manga trope - Comma splice - This isn't some manga! I wouldn't wish for that♪
+- [ ] 2670:8624 - 「きみが誘ってくれたんだよね」 acknowledges his invitation - The trailing "right." reads awkwardly - You did invite me, after all.
+- [ ] 2670:8B8C - 「そんなに強調しなくても」 objects to his insistence - The English is cumbersome and repetitive - ...You don't have to keep reminding me~! Of course I remember you invited me!
+- [ ] 2670:909E - 「ちょっとだけ期待してるよ～？」 expresses modest anticipation - "I'm expecting a little bit" sounds incomplete - But I'm getting my hopes up juuust a little~?
+- [ ] 2670:9DCA - 「きみの手作り？…だったらアリかも…」 warms to the idea of homemade curry - "Then maybe it works" sounds mechanical - ...You'll make it yourself? ...Then maybe I'd go for that...
+- [ ] 2670:9E3F - 「実は考えてなかった、 とかじゃないよね～？」 suspects he never planned a reward - The double negative makes the setup difficult to follow - You did think of a reward, right~?
+- [ ] 2670:A6D9 - 「きみの手作りなら」 makes his cooking the condition - "Homemade by you" sounds unnatural - If you make it yourself, I'll count it as a reward♪
+- [ ] 2670:AF0B - 「もちろんきみの手作りだぞ♪」 cheerfully assigns him the cooking - The passive phrasing dulls the joke - And you're cooking, of course♪
+- [ ] 2670:B226 - 「何できみは執事を続けてるの？」 asks why he stays in the profession - "Keep being a butler" is awkward - If it's such a tough job, why do you stick with it?
+- [ ] 2670:BA70 - 「それは？当然だって？」 echoes his reassurance - "Goes without saying, you say?" is clunky - ...Oh? That goes without saying?
+- [ ] 2670:BD2F - 「…やっぱり？」 confirms her suspicion - "I knew it?" sounds unnatural - Did you just say whatever popped into your head? ...So I was right?
+- [ ] 2670:CDEE - 「大のお気に入り」 expresses enthusiasm - "One of my big favorites" is unidiomatic - This is one of my absolute favorite places too!
+- [ ] 2670:D301 - 「う～ん…、どのアトラクションからにしよっかな～。」 deliberates over attractions - Redundant comma after the ellipsis - Hmmm... Which attraction should we start with~?
+- [ ] 2670:D3D7 - 「迷っちゃうじゃないか～…！」 complains that she can't decide - "Get all torn" is unnatural - ...Mmmm. If you don't pick one for me, I'll never make up my mind~!
+
+<!-- b093-b094 -->
+- [ ] 2670:D702 - 「アトラクションに乗りたい」 means going on the rides - "Ride the attractions" is unnatural English - I wanna go on the rides, though~.
+- [ ] 2670:E557 - 「面倒くさい事もがんばってこなしちゃう」 means tackling even troublesome chores diligently - "Gets even the annoying stuff done with all her might" is cumbersome - A cool "Class Rep" who gives even the boring stuff her all!
+- [ ] 2670:E9C9 - 「良い具合にユルくなって来た」 means becoming pleasingly laid-back - "Nice and slack" sounds awkward - Y-you're really starting to loosen up too, huh~...
+- [ ] 2670:102DB - 「もっと感情豊かな人間」 means someone more emotionally expressive - "Someone with lots more feelings" sounds unnatural - I want you to show your feelings more!
+- [ ] 2670:1054B - 「私で良ければ、話してみたまえ！」 offers a sympathetic ear with mock authority - "If I'll do" is stiff - If you don't mind telling me, go on! I'm all ears!
+- [ ] 2670:10735 - 「ハッ…！」 is a gasp - Missing the glossary's sound-effect formatting - *Gasp...!*
+- [ ] 2671:03AC - 「………はぁ」 is an audible sigh - Missing the glossary's sound-effect formatting - ...*Sigh*
+- [ ] 2671:0633 - 「しょうがないなー！」 is playful, feigned reluctance - "Can't be helped!" sounds translated - Heh... Well, if you insist, I'll show you my money-saving plan! Oh, twist my arm!
+- [ ] 2671:0F3A - 「しゃきしゃき頭を使って」 demands some quick thinking - "And snappy" is grammatically awkward - Put that brain of yours to work too, and make it snappy!
+- [ ] 2671:18C3 - 「言葉にできません」 means being unable to express something in words - "Words can't say" is an awkward fragment - ...I can't find the words
+- [ ] 2671:2B40 - 「言葉にできないミラクルなもの」 describes something miraculous beyond words - "A miracle thing" is unnatural - Ooh! So an ojousama is a miracle beyond words!
+- [ ] 2671:3284 - 「自分のトークに自信ない」 means lacking confidence in one's conversational skills - "Unsure about your own conversation" is stilted - You really think you're that bad at making conversation~?
+- [ ] 2671:3963 - 「どこの、どの情報を分析したら」 mockingly questions the evidence behind the answer - "What info from where" is awkward and abbreviates information - What information did you dig up and analyze to come up with THAT answer?
+
+<!-- b095-b096 -->
+- [ ] 2671:57BB - 「イイ子、イイ子！」 patronizingly praises the player like a child - "Good job" loses the teasing condescension - Wahaha! Good boy, good boy! That's my butler!
+- [ ] 2671:5AE0 - 「バカ正直ねー。でも…そこがいいとこだけど」 affectionately calls him honest to a fault - The English sounds more insulting than affectionate - Haha! You're honest to a fault. But... that's what I like about you.
+- [ ] 2671:5C26 - 「今以上に苦労しそう」 means even more trouble than she's already got - "More hardship than now" sounds stiff for Yukiji - Th-that sounds like even more trouble than I've already got!
+- [ ] 2671:5C6A - 「節約をマスターするのも今後のこと考えたら」 considers the future benefits of learning to economize - "Mastering thrift" sounds unusually formal - But... learning to save money might come in handy down the road.
+- [ ] 2671:6062 - 「ベリグー執事」 playfully exaggerates the English phrase "very good" - "Berry-good" introduces an unrelated fruit pun - Mm~, what a good butler! A veeery good butler~!
+- [ ] 2671:6B6F - 「それと、これは別、なんだ！」 emphatically separates money and romance - "That's a separate thing" misses the comic emphasis - You think I'd date anyone just 'cause they're rich?! Money and love are two DIFFERENT things!
+- [ ] 2671:7674 - 「もっと私の可能性を花開かせてみてよー！」 demands a more imaginative guess - The literal flower metaphor sounds unnatural in conversation - C'mon, give me a chance to show my true potential!
+- [ ] 2671:8005 - 「タダだしもっと言ってあげるわ！」 promises more praise because it costs nothing - "I'll say more" undersells the cheapskate punchline - There, there! Compliments are free, so have a few more!
+- [ ] 2671:866A - 「嬉しいこと言われた！」 expresses delighted surprise - The English reads like a literal description of her emotional response - Wow! Now THAT'S what I like to hear!
+- [ ] 2671:8CC5 - 「言ってみただけです」 means he was just asking without intending to offer anything - "I was only saying it" is awkward English - I was just asking
+- [ ] 2671:931E - 「冒険と夢と希望ということは…！」 sets up her interpretation of the three rewards - The compound subject clashes with "means" - S-seriously?! Adventure, dreams and hope... That means...!
+- [ ] 2671:ABBB - 「かなり疑って言ってるわ」 admits she's skeptical herself - "I'm saying it with plenty of doubt" sounds translated - Honestly, I'm pretty skeptical myself. I mean, either way, the job's the same.
+- [ ] 2671:B3C1 - 「何して遊ぼっかー？」 asks what they should do for fun at the amusement park - "What should we play on?" sounds like playground dialogue - What should we ride first? Or wanna grab something to eat?
+- [ ] 2671:C8A4 - 「日頃の疲れを癒しに」 suggests unwinding after the daily grind - "Everyday fatigue" sounds clinical for Yukiji - Let's hit the big bath and soak away all that stress!
+- [ ] 2671:CE68 - 「しっかり堪能して疲れとりなさいよね！」 tells him to enjoy a proper relaxing soak - "Get rid of your fatigue" is overly formal - B-but... make sure you enjoy a nice long soak and relax, okay?!
+
+<!-- b097-b098 -->
+- [ ] 2671:E22D - 「ふか～いわけあって」 comically implies complicated personal circumstances - "For reeeally deep reasons" sounds translated and weakens Yukiji's transparent excuse - For reasons I'd rather not get intooo, I can only buy bargains!
+- [ ] 2671:E8F6 - 「掘り出しもんが眠ってんのよ」 means bargains are waiting to be discovered - "Hidden treasures just sleeping in 'em" is overly literal - Places like this are full of buried treasure! My heart's racing!
+- [ ] 2671:ED0D - 「勉強になりそうだわ」 means she could learn something useful - "Good study" is awkward English - Yeah, I could pick up a thing or two about poise and manners for the Ojousama Contest.
+- [ ] 2671:FB10 - 「そうならそうと早く言って下さい！」 means she wishes he'd said so earlier - "If so, please say so sooner" sounds stilted - ...You were joking?! You could've told me that sooner!
+- [ ] 2672:03A8 - 「ちょっと寂しい」 expresses the player's personal loneliness or disappointment - "That's a little sad" weakens the callback at 14B4 - I feel a little lonely
+- [ ] 2672:139D - 「そういう見方もあるのですね」 acknowledges another perspective - "There's that way of looking at it" is unnatural - I-I suppose that's one way to look at it...
+- [ ] 2672:30C6 - 「相談に乗って欲しい」 means listening and offering counsel - "Hear out your problems" is an awkward collocation - Listen to your concerns
+- [ ] 2672:354F - 「いつも相談には乗ってもらってる」 refers back to the player's habitual support - Same awkward collocation as 30C6 - You already listen to my concerns all the time!
+- [ ] 2672:416A - 「ピンポーン！」 imitates a correct-answer chime - "Ding-dong!" suggests a doorbell - Ding, ding, ding!
+- [ ] 2672:4C25 - 「奥が深いですね、執事の道は」 expresses admiration for the complexities of being a butler - "The way of the butler sure runs deep" sounds overly literal - There's so much to learn about being a butler.
+- [ ] 2672:5F82 - 「ちゃんと現実の世界でがんばりますから」 promises to make a genuine effort in reality - "Do my best properly" is redundant and awkward - I promise I'll do my best in the real world...!
+- [ ] 2672:630F - 「ガ、ガーン……！」 is a comically exaggerated shock sound - "Sh-shock" reads like a spoken label and lacks the glossary's sound-effect formatting - *G-gasp...!*
+- [ ] 2672:6535 - 「執事漫才でもやりますか？」 proposes a two-man butler comedy routine - "Team up and do a butler comedy duo act" is redundant and slows the punchline - Then how about we form a butler comedy duo?
+- [ ] 2672:661B - 「そんなに冷たい目で見ないで」 pleads with the player to stop glaring - "With such cold eyes" is an overly literal expression - So please don't give me that icy stare...
+
+<!-- b099-b100 -->
+- [ ] 2672:6847 - それは強敵ですね refers directly to the player as a formidable opponent - "That would be a tough opponent" sounds detached - Y-you'd be quite a formidable opponent...
+- [ ] 2672:6A73 - 冷静な意見ですね means a calm, rational assessment - "Levelheaded opinion" is stiff in conversation - That's a very sensible answer...
+- [ ] 2672:6AB3 - その冷静さが、逆に僕を傷つけます means that very composure hurts him - "Levelheadedness" makes the punchline cumbersome - But that's exactly what hurts... You're so calm about it...
+- [ ] 2672:775A - 自分の力で返済したい means he wants to repay it himself - "With my own strength" is overly literal for repaying debt - My debt is the one thing I want to pay off on my own!
+- [ ] 2672:853C - 悩み多きお年頃ってヤツですね、きっと means he's probably at that troublesome age - "I guess" and "probably" are redundant - I suppose I'm just at that age when everything's a worry...
+- [ ] 2672:864B - 貧乏はもう嫌だ means he's sick of being poor - "Or no more being poor" is awkward - Like doing something about this girlish face, or finally getting out of poverty... et cetera...
+- [ ] 2672:91DA - これからも良い関係を築きましょうね expresses a warm hope for their continued relationship - The current wording sounds corporate - Let's keep getting along this well, shall we?
+- [ ] 2672:97C6 - 本来なら expresses how things would normally have been - "By rights" suggests entitlement and reads awkwardly - I wanted to enter this contest as a butler too, if only I could have...
+- [ ] 2672:A059 - それは偏見ですよ means that's a stereotype - "That's a prejudice" is unidiomatic - Th-that's just a stereotype...!
+- [ ] 2672:A2FD - それはそれで、見てみたい means he'd still be curious to see the homemade version - "In its own way" has an awkward attachment - W-well, now I'm rather curious to see it anyway...
+- [ ] 2672:A97C - 後で、お願いします is a shy request for the promised head pat later - "Then, later, please" is unnaturally fragmented - Th-then, could you do it later, please...?
+- [ ] 2672:AF8F - 例えばの話 means it was merely hypothetical - "A 'for example'" sounds unnatural - Huh? That was just an example?
+- [ ] 2672:B660 - あなた程の執事になると asks how many moves a butler of the player's caliber can perform - The opening phrase dangles awkwardly - How many super special moves can a butler of your caliber use?
+- [ ] 2672:BDAD - 能ある鷹は何とやら deliberately trails off halfway through the proverb - Completing it loses the casual, half-remembered delivery - Ah, the wise hawk hides its... well, you know the saying...!
+- [ ] 2672:C585 - 僕で良ければ politely offers his own instruction - "If you don't mind it being from me" is cumbersome - If you don't mind me teaching you, shall I show you one?
+- [ ] 2672:C9DA - あなたが、超必殺技も使えない執事だったなんて expresses a present discovery - "Were a butler who can't" mixes tenses awkwardly - To think my butler can't even use a super special move...
+- [ ] 2672:CEA7 - 日頃の疲れを癒す means unwinding from everyday stress - "Heal our everyday fatigue" is a conspicuous literal translation - Let's forget our everyday worries and enjoy ourselves to the fullest today!
+- [ ] 2672:D363 - 一言ぐらい、感想があってもいいのに means he wishes the player would offer even a brief comment - "Give me one word on what you think" is awkward - You could at least tell me what you think...
+- [ ] 2672:D839 - 早く言ってくださいよ expresses relief that the player finally explained - The imperative "Please say so sooner!" sounds unnatural here - You could've said so sooner! You had me worried for a second there...!
+- [ ] 2672:D974 - 瞬時にそこまで見抜く means grasping so much at a glance - "That instantly" is unidiomatic - But to figure all that out at a glance...
+- [ ] 2672:DEC2 - 憧れちゃう響き expresses wistful admiration for the idea of being grown-up - The current phrasing is stilted - There's something so appealing about the sound of that...!
+- [ ] 2672:DF53 - 子供っぽいって呆れてます asks whether the player is exasperated by his childish suggestion - "Disgusted" is too strong and shifts the focus onto amusement parks themselves - D-do you think I'm childish for wanting to come to an amusement park...?
+- [ ] 2672:E40E - アトラクションに乗る前から means before going on any rides - "Riding a single attraction" sounds unnatural - Huh? You've had your fill before we've even been on a single ride...?
+- [ ] 2672:EA61 - また、執事としてお嬢様に会える日が来るといいな expresses Hayate's longing to see Nagi again as her butler - Excessive nesting weakens the emotional beat - I suddenly found myself wishing I could see Ojousama again as her butler someday,
+
+<!-- b101-b102 -->
+- [ ] 2672:FE00 - 「ちょっと意味深な言い方しちゃいましたが」 - "Sound a bit meaningful" misses the implication that Hermione inadvertently hinted at something more. - I may have made it sound like there was more to it, but...
+- [ ] 2672:1002F - 「商店街へ買い物に」 - "Shopping on the shopping street" is needlessly repetitive. - Would you like to visit the shops in town, just the two of us?
+- [ ] 2672:10215 - 「執事とお嬢様」 - The glossary's "young lady" fits within the choice limit and matches Hermione's subsequent response. - A butler and young lady
+- [ ] 2674:040C - 「なんや、冷やかしかいな…」 - The dropped final letter gives Sakuya the fake accent spelling discouraged by the voice guide. - What, you're just window-shopping...?
+- [ ] 2675:019C - 「ホワイトデーのお返しにくれた」 - "White Day return gift" reads like a literal translation. - And this outfit you gave me for White Day... It's a little embarrassing, but...
+- [ ] 2677:0172 - 「最高で５本まで」 - "Up to" and "at most" are redundant. - You can equip up to 5 videos.
+- [ ] 2678:0212 - 「現在のコーディネイトについての情報」 - "Info" is an unnecessary abbreviation under the glossary ruling. - and the right screen shows her parameter levels and her current outfit.
+- [ ] 2679:0308 - 「このように、学院内のどこかにお嬢様がいますので」 - "Somewhere on campus like this" sounds awkward and obscures the map demonstration. - As you can see, the young ladies are scattered around campus. Touch the place you'd like to visit.
+- [ ] 2683:1402 - 「色んな属性のビデオを借りるとコンテストで戦いやすい」 - "Contests easier to fight" is unnatural English. - Renting videos of various types at the video rental shop gives you an edge in contests.
+- [ ] 2683:1D43 - 「どの属性が強いか」 - "Which type is strong" could mean general type strength instead of the opponent's specialty. - Check your opponent's fan counts to see which type they're strongest in.
+- [ ] 2683:2ABB - 「宇宙（そら）へ飛び立つ」 - "The heavens of space" sounds forced when trying to convey the alternative reading. - Let's make sure you're ready for the day you take off for the stars.
+- [ ] 2683:2EE5 - 「あなたよりも先輩執事」 - "I'm your senior as a butler" is stiff for Hayate's friendly boast. - Ask me anything! I may not look it, but I've been a butler longer than you have!
+- [ ] 2683:2FFC - 「１００度のお湯」 - Specify Celsius for English readers to avoid ambiguity. - Did you know? Water at 100 degrees Celsius is best for brewing delicious black tea.
+- [ ] 2683:3914 - 「普通に面白い人」 - "Normally funny" sounds accidental and weakens the running gag about Ayumu's ordinariness. - Nishizawa-san's funny in such an ordinary way, isn't she? I mean that in a good way, of course.
+
+<!-- b103 -->
+- [ ] 2683:4523 - 「ひよこっぽくないですか？」 compares Nagi to a baby chicken - “chick” introduces unintended slang that obscures the comparison - Baby chicks are so cute, aren't they... Doesn't Nagi-ojousama remind you of one?
+- [ ] 2683:57C8 - 「スライドしても、リアクションしてくれる」 means she also responds to sliding the stylus - “Besides touching” is an awkward dangling modifier - It seems your young lady reacts when you slide the stylus across her, too!
+- [ ] 2683:5884 - 「多少のタッチやスライドは許してくれる」 means she tolerates a little touching and sliding - “sliding slide” makes the advice stumble - If your young lady trusts you, she seems willing to overlook a little touching and sliding.
+- [ ] 2683:612D - 「女装の頼みも笑顔でですよ」 means even a request to cross-dress should be accepted with a smile - The fragment weakens Hayate's deadpan punchline - Granting your young lady's whims is part of the job. Even if she asks you to cross-dress, do it with a smile!
+- [ ] 2683:6379 - 「充電切れには注意が必要です」 warns against letting the battery die - “Watch out for running out of battery” is awkward - Don't let your battery run down. Save electricity!
+- [ ] 2683:6516 - 「甘いものが基本です」 means sweets are the standard way to cheer her up - “Sweets are the basics” sounds overly literal - Sweets are always a good way to cheer her up. Bananas aren't bad either.

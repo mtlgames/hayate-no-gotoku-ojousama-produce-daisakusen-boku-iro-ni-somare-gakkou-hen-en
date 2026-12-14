@@ -2,7 +2,7 @@
 {"id": "2680:0104", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2680:0112", "box": "dialogue", "jp": "お嬢様コンテストで勝つためには『アピール』や", "en": "To win the Ojousama Contest, 'Appeal' and", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2680:014A", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2680:0158", "box": "dialogue", "jp": "『キャラ固有アピール』だけでは厳しいでしょう。", "en": "'Unique Appeal' alone will be a tough sell.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2680:0158", "box": "dialogue", "jp": "『キャラ固有アピール』だけでは厳しいでしょう。", "en": "'Unique Appeal' alone probably won't be enough.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2680:0192", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2680:01A0", "box": "dialogue", "jp": "ですので、それを超える技@n『必殺ビデオアピール』を@nこのお店でレンタルしましょう！", "en": "So let's rent moves that go beyond them, 'Special Video Appeals', here at this shop!", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2680:01FE", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},

@@ -1,6 +1,19 @@
 ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
+1365	c5	0,0,32,112	New Game	MochiyPopOne-Regular.ttf	13	93	81	94	0	c	1	90	-	0
+1365	c6	0,0,32,112	Load Game	MochiyPopOne-Regular.ttf	13	88	81	94	0	c	1	90	-	0
+1365	c7	0,0,32,112	Network	MochiyPopOne-Regular.ttf	13	60	49	62	0	c	1	90	-	0
+1365	c8	0,0,32,104	Config	MochiyPopOne-Regular.ttf	13	57	49	62	0	c	1	90	-	0
+1365	c9	0,0,32,72	Extras	MochiyPopOne-Regular.ttf	13	58	49	62	0	c	1	90	-	0
+1365	c10	0,0,35,128	New Game	MochiyPopOne-Regular.ttf	13	109	97	110	-	c	1	90	c1:1	0
+1365	c11	0,0,35,128	Load Game	MochiyPopOne-Regular.ttf	13	104	97	110	-	c	1	90	c1:1	0
+1365	c12	0,0,36,128	Network	MochiyPopOne-Regular.ttf	13	76	65	78	-	c	1	90	c1:1	0
+1365	c13	0,0,36,128	Config	MochiyPopOne-Regular.ttf	13	73	65	78	-	c	1	90	c1:1	0
+1365	c14	0,0,36,128	Extras	MochiyPopOne-Regular.ttf	13	74	65	78	-	c	1	90	c1:1	0
 1365	c15	0,0,35,128	New Game	MochiyPopOne-Regular.ttf	13	93	81	94	-	c	1	90	under	0
 1365	c16	0,0,35,128	Load Game	MochiyPopOne-Regular.ttf	13	88	81	94	-	c	1	90	under	0
 1365	c17	0,0,34,128	Network	MochiyPopOne-Regular.ttf	13	60	49	62	-	c	1	90	under	0
 1365	c18	0,0,34,128	Config	MochiyPopOne-Regular.ttf	13	57	49	62	-	c	1	90	under	0
 1365	c19	0,0,34,128	Extras	MochiyPopOne-Regular.ttf	13	58	49	62	-	c	1	90	under	0
+1365	c20	9,5,16,38	OK	MochiyPopOne-Regular.ttf	13	8	1	12	5	c	1	90	-	0
+1365	c21	9,5,16,38	OK	MochiyPopOne-Regular.ttf	13	24	17	28	21	c	1	90	-	0
+1365	c22	7,5,16,38	OK	MochiyPopOne-Regular.ttf	13	8	1	12	5	c	1	90	-	0

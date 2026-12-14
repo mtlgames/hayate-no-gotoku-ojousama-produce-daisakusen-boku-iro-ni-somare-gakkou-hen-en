@@ -42,7 +42,7 @@
 {"id": "2632:0993", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2632:09B1", "box": "dialogue", "jp": "必殺！", "en": "Special move!", "speaker": "Hermione", "max": 30, "same": "2630:08AF", "speaker_jp": "ハーマイオニー"},
 {"id": "2632:0A03", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2632:0A21", "box": "dialogue", "jp": "お嬢様は、@n僕が命に代えてもお守りします！@nそれが僕の喜びですから……！", "en": "I will protect you, my lady, even at the cost of my life! For that is my joy...!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2632:0A21", "box": "dialogue", "jp": "お嬢様は、@n僕が命に代えてもお守りします！@nそれが僕の喜びですから……！", "en": "Ojousama, I'll protect you even at the cost of my life! For that is my greatest joy...!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2632:0A75", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2632:0A8B", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
 {"id": "2632:0AB3", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

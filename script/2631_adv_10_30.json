@@ -38,7 +38,7 @@
 {"id": "2631:07CD", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2631:07EB", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
 {"id": "2631:0813", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2631:0831", "box": "dialogue", "jp": "あ、ちょっと、@nカッコつけ過ぎましたか、ね…？", "en": "Ah, was that a little too cool of me...?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2631:0831", "box": "dialogue", "jp": "あ、ちょっと、@nカッコつけ過ぎましたか、ね…？", "en": "Ah, did I try a little too hard to sound cool...?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2631:088B", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2631:08A9", "box": "dialogue", "jp": "そろそろ、@n真剣に新しい必殺技を@n開発しなければならない？", "en": "It's about time I seriously developed a new special move?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2631:0903", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -102,7 +102,7 @@
 {"id": "2631:1498", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2631:14AE", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
 {"id": "2631:14CA", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2631:14E8", "box": "dialogue", "jp": "あ、あなたって、@n意外とスパルタなんですね…。", "en": "Y-you're surprisingly Spartan, aren't you...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2631:14E8", "box": "dialogue", "jp": "あ、あなたって、@n意外とスパルタなんですね…。", "en": "Y-you're quite the drill sergeant, aren't you...?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2631:152A", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2631:1548", "box": "dialogue", "jp": "こ、これも、@n修行なんですね……。", "en": "Th-this is training too, then...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2631:159D", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -192,5 +192,5 @@
 {"id": "2631:24B6", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2631:24D4", "box": "dialogue", "jp": "これって、@n何事も楽には勝てないという、@n教訓ですよね……。", "en": "It's a lesson that you can't win anything the easy way, isn't it...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2631:2530", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2631:254E", "box": "dialogue", "jp": "僕も、元の姿に戻るためには、@n苦労するしか@nないんでしょうか……？", "en": "Is suffering the only way for me to get my original body back, too...?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
+{"id": "2631:254E", "box": "dialogue", "jp": "僕も、元の姿に戻るためには、@n苦労するしか@nないんでしょうか……？", "en": "Do I really have to suffer to look like myself again, too...?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
 ]

@@ -8,5 +8,5 @@
 {"id": "2678:0272", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2678:0280", "box": "dialogue", "jp": "パラメーターは高ければ@n高いほど、コンテストにおいて@n強い力を発揮するでしょう。", "en": "The higher her parameters, the more power she'll show in contests.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2678:02F4", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2678:0302", "box": "dialogue", "jp": "コンテストで勝つためには、@n自己管理は徹底的に…です！", "en": "To win contests, you have to manage her thoroughly!", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"}
+{"id": "2678:0302", "box": "dialogue", "jp": "コンテストで勝つためには、@n自己管理は徹底的に…です！", "en": "To win contests, you have to keep yourself in top form!", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"}
 ]

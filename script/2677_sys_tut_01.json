@@ -4,7 +4,7 @@
 {"id": "2677:0164", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2677:0172", "box": "dialogue", "jp": "その数は、最高で５本まで。", "en": "You can equip up to 5 at most.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2677:01C8", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2677:01D6", "box": "dialogue", "jp": "ビデオは自動で『スロット』に@n装備されますが、５本以上@n借りてしまっている場合、", "en": "Videos are equipped into 'Slots' automatically, but if you've rented more than 5,", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2677:01D6", "box": "dialogue", "jp": "ビデオは自動で『スロット』に@n装備されますが、５本以上@n借りてしまっている場合、", "en": "Videos are equipped in 'Slots' automatically, but if you've rented 5 or more,", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2677:0232", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2677:0240", "box": "dialogue", "jp": "使いたいビデオが『スロット』に入ってない時は、その中のものと入れ替える必要があります。", "en": "and a video you want to use isn't in a 'Slot', you'll have to swap it with one that is.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2677:02A2", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
