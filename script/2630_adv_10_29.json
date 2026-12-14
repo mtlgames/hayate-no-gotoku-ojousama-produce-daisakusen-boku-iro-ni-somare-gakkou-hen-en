@@ -154,7 +154,7 @@
 {"id": "2630:1FF6", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2630:2014", "box": "dialogue", "jp": "これでも僕、けっこう真剣に@n考えてるんですから……。", "en": "Believe it or not, I'm thinking about this pretty seriously...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2630:2054", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2630:2072", "box": "dialogue", "jp": "最強のお嬢様を@n目指しているのなら、", "en": "If you're aiming to be the strongest ojousama,", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2630:2072", "box": "dialogue", "jp": "最強のお嬢様を@n目指しているのなら、", "en": "If I were aiming to be the strongest ojousama,", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2630:20B6", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2630:20D4", "box": "dialogue", "jp": "コンテストの過程も@n大切にしなければならないと@n思いますが、", "en": "then I suppose the road through the contest matters too, but...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2630:2130", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

@@ -52,7 +52,7 @@
 {"id": "2588:0C95", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2588:0CA7", "box": "dialogue", "jp": "そうねー、@n一番多いのはやっぱり@nナギちゃん……？", "en": "Let's see~, the one who does it most is probably Nagi-chan......?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2588:0CFB", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2588:0D0D", "box": "dialogue", "jp": "ていうか、ナギちゃんの場合@nふつーにしててもまわりが@n巻き込まれる感じ？", "en": "Or rather, with Nagi-chan, people around her get dragged in even when she's acting normal?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2588:0D0D", "box": "dialogue", "jp": "ていうか、ナギちゃんの場合@nふつーにしててもまわりが@n巻き込まれる感じ？", "en": "I mean, even when Nagi-chan acts normal, everyone gets dragged into it~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2588:0D87", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2588:0D99", "box": "dialogue", "jp": "……でも@n本人はそんなに悪い子じゃ@nないんだけどね～。", "en": "......But she's really not such a bad kid~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2588:0DFF", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

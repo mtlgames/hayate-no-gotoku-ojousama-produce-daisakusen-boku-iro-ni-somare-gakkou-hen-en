@@ -101,7 +101,7 @@
 {"id": "2562:1574", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2562:1586", "box": "dialogue", "jp": "けど……@n今日は本当に楽しかったね！", "en": "But... today was really fun, wasn't it?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2562:15B6", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2562:15D8", "box": "dialogue", "jp": "今日一日で、いろんなステップを覚えちゃったよ！@n充実してたなぁ～っ！", "en": "I learned so many steps in just one day! That was so fulfilling~!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2562:15D8", "box": "dialogue", "jp": "今日一日で、いろんなステップを覚えちゃったよ！@n充実してたなぁ～っ！", "en": "I learned so many steps in just one day! I really got a lot out of it~!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2562:162E", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2562:1648", "box": "dialogue", "jp": "……できれば、今度は@nワルツとか踊ってみたい@n……かな？", "en": "...If I could, next time I'd like to try dancing a waltz or something... I guess?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2562:1696", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

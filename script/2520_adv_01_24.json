@@ -75,7 +75,7 @@
 {"id": "2520:0BDD", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2520:0BF3", "box": "dialogue", "jp": "なんだかずいぶんと@n必要以上に@n力が入ってますわね…。", "en": "My, you're awfully emphatic about that...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2520:0C35", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2520:0C4B", "box": "dialogue", "jp": "そんなにいつものメイド服が@nいいんですか？", "en": "Do you like my usual maid uniform that much?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2520:0C4B", "box": "dialogue", "jp": "そんなにいつものメイド服が@nいいんですか？", "en": "Do you like my usual maid outfit that much?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2520:0C81", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2520:0C97", "box": "dialogue", "jp": "…そんなに力いっぱい@n頷かなくても！", "en": "...You don't have to nod that hard!", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2520:0CC7", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

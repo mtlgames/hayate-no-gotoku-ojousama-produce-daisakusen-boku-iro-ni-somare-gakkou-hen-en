@@ -2,7 +2,7 @@
 {"id": "2543:012D", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2543:014D", "box": "dialogue", "jp": "やっと終わったわね。", "en": "It's finally over.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2543:0179", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2543:01A1", "box": "dialogue", "jp": "え？@n悔しくないのか、@nですって？", "en": "Huh? Aren't I frustrated, you ask?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2543:01A1", "box": "dialogue", "jp": "え？@n悔しくないのか、@nですって？", "en": "Huh? Am I not frustrated, you ask?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2543:01E1", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2543:0201", "box": "dialogue", "jp": "まあそれは、@nもちろん悔しいけど。", "en": "Well, of course I'm frustrated.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2543:023B", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

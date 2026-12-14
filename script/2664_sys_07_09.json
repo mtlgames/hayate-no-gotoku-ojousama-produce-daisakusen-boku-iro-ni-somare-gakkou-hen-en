@@ -226,7 +226,7 @@
 {"id": "2664:3686", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2664:3692", "box": "dialogue", "jp": "ちょっと視察にねー。@n調子はどーなのよ。", "en": "Just a little inspection. How're you holding up?", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2664:36DA", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2664:36EC", "box": "dialogue", "jp": "先生とはいい試合が@nできる気がします！@n楽しみにしててください！", "en": "I feel like we can have a good match, Sensei! Look forward to it!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2664:36EC", "box": "dialogue", "jp": "先生とはいい試合が@nできる気がします！@n楽しみにしててください！", "en": "I bet we'll have a close match, Sensei! Look forward to it!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2664:3738", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2664:3744", "box": "dialogue", "jp": "…なにぃ！？", "en": "...Whaaat?!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2664:375C", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

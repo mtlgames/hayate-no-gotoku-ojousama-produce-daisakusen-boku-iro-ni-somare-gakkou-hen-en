@@ -8,7 +8,7 @@
 {"id": "2554:05B8", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2554:05CE", "box": "dialogue", "jp": "……西沢さん、@n今日は勝てそうですか？", "en": "...Nishizawa-san, do you think you can win today?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2554:0600", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2554:060A", "box": "dialogue", "jp": "メイドさん……そうね、@n何とかメイドさんになら@n勝てそうかな？", "en": "Maid-san... let's see, I could probably beat you somehow, Maid-san, I guess?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2554:060A", "box": "dialogue", "jp": "メイドさん……そうね、@n何とかメイドさんになら@n勝てそうかな？", "en": "Maid-san... Well, I could probably beat you, at least, right?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2554:0668", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2554:0686", "box": "dialogue", "jp": "……。", "en": "...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2554:069E", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

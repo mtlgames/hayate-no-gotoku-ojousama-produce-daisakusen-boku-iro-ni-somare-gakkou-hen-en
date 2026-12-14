@@ -212,7 +212,7 @@
 {"id": "2528:266C", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2528:267A", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2528:269C", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2528:26B2", "box": "dialogue", "jp": "あなたなら…@nいつも傍にいてくれるあなたなら分かってくれますよね？", "en": "You understand, don't you...? You're always right here by my side.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2528:26B2", "box": "dialogue", "jp": "あなたなら…@nいつも傍にいてくれるあなたなら分かってくれますよね？", "en": "You of all people... You've always been by my side. Surely you understand...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2528:2700", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2528:270E", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2528:272C", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

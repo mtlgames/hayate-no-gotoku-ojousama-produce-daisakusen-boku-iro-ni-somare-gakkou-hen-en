@@ -18,7 +18,7 @@
 {"id": "2519:03C7", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2519:03E5", "box": "dialogue", "jp": "そうですね～。@nどうしましょうね～。", "en": "Let's see~. What should I do~?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2519:0415", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2519:042B", "box": "dialogue", "jp": "そう簡単に私のチョコを@nゲットしようだなんて、@n甘いんじゃないんですか？", "en": "`You thought you'd get chocolate from me that easily? My, you must think I'm as sweet as my chocolate!`", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2519:042B", "box": "dialogue", "jp": "そう簡単に私のチョコを@nゲットしようだなんて、@n甘いんじゃないんですか？", "en": "My, you thought you'd get my chocolate that easily? I'm not that sweet!", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2519:048B", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2519:04A9", "box": "dialogue", "jp": "へ？", "en": "Huh?", "speaker": "Maria", "max": 30, "same": "2515:1867", "speaker_jp": "マリア"},
 {"id": "2519:04B9", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

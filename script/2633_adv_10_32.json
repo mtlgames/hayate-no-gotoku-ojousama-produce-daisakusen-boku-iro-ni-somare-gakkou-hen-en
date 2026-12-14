@@ -56,7 +56,7 @@
 {"id": "2633:0B63", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2633:0B81", "box": "dialogue", "jp": "必殺！", "en": "Special move!", "speaker": "Hermione", "max": 30, "same": "2630:08AF", "speaker_jp": "ハーマイオニー"},
 {"id": "2633:0BF1", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2633:0C0F", "box": "dialogue", "jp": "萌え萌えハーマイオニー、@nキュン殺パラダイス～！", "en": "Moe-Moe Hermione, Heart-Killer Paradise~!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2633:0C0F", "box": "dialogue", "jp": "萌え萌えハーマイオニー、@nキュン殺パラダイス～！", "en": "Moe-Moe Hermione, Killer Kyun Paradise~!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2633:0C83", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2633:0CA1", "box": "dialogue", "jp": "きゅん♪", "en": "Kyun♪", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2633:0CC9", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

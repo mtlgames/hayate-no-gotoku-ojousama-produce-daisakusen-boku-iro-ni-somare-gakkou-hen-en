@@ -8,7 +8,7 @@
 {"id": "2674:02E1", "box": "choice", "jp": "買い物する", "en": "Buy something", "max": 24},
 {"id": "2674:02F5", "box": "choice", "jp": "やっぱりやめる", "en": "Never mind", "max": 24, "same": "2674:013D"},
 {"id": "2674:0380", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
-{"id": "2674:0394", "box": "dialogue", "jp": "ノリ悪いなぁ…。@nま、ぎょうさん買うてや。", "en": "No fun at all, are ya... Well, buy lots, okay?", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
+{"id": "2674:0394", "box": "dialogue", "jp": "ノリ悪いなぁ…。@nま、ぎょうさん買うてや。", "en": "What, no Gettin' by? Well, buy lots, okay?", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2674:03F8", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
 {"id": "2674:040C", "box": "dialogue", "jp": "なんや、冷やかしかいな…。", "en": "What, just window-shopping...?", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2674:053B", "box": "speaker", "jp": "サキ", "en": "Saki", "max": 14},

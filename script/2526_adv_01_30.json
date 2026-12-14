@@ -68,7 +68,7 @@
 {"id": "2526:0E4D", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2526:0E63", "box": "dialogue", "jp": "私は怒ってもいませんし、@n拗ねてもいないんですからね？", "en": "I'm not angry, and I'm not sulking either, all right?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2526:0ECB", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2526:0EE1", "box": "dialogue", "jp": "どちらかというと…@n落ち込んでいるんです！", "en": "If anything... I'm depressed!", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2526:0EE1", "box": "dialogue", "jp": "どちらかというと…@n落ち込んでいるんです！", "en": "If anything... I'm hurt!", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2526:0F3C", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2526:0F52", "box": "dialogue", "jp": "え、私ですか？", "en": "Huh, me?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2526:0F80", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

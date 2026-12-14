@@ -180,7 +180,7 @@
 {"id": "2557:2831", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2557:2843", "box": "dialogue", "jp": "……でも、それもちょっと@n魅力だったかな？", "en": "...But that might've been kinda nice too?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2557:2881", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2557:2893", "box": "dialogue", "jp": "フロンティア～って感じに、@nずっと宇宙の果てまで@nキミと一緒に……。", "en": "Like a whole \"final frontier\" thing, all the way to the edge of space, together with you...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2557:2893", "box": "dialogue", "jp": "フロンティア～って感じに、@nずっと宇宙の果てまで@nキミと一緒に……。", "en": "Like, the final frontier... All the way to the edge of space, with you...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2557:28F7", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2557:2919", "box": "dialogue", "jp": "……へっ？@nわ、私、いま@n何か言ったかなっ？", "en": "...Huh? D-did I just say something?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2557:2963", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

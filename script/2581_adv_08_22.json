@@ -18,7 +18,7 @@
 {"id": "2581:040F", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2581:0421", "box": "dialogue", "jp": "それで、@nどんな役だったかとゆーと", "en": "So, as for what role I played...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2581:044F", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2581:0469", "box": "dialogue", "jp": "雪の降りしきる山中で、@nドーナツ軍曹と二人、@n仲間たちからはぐれてしまい、", "en": "On a mountain in a raging blizzard, Sergeant Donut and I get separated from our comrades,", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2581:0469", "box": "dialogue", "jp": "雪の降りしきる山中で、@nドーナツ軍曹と二人、@n仲間たちからはぐれてしまい、", "en": "In a mountain blizzard, Sergeant Donut and I get separated from our squad,", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2581:04BF", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2581:04D9", "box": "dialogue", "jp": "ビバークした洞窟の中で、@nお互いが眠らないように@n殴りあう役～。", "en": "and we take shelter in a cave and punch each other to stay awake~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2581:0531", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

@@ -14,7 +14,7 @@
 {"id": "2510:03A7", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2510:03B5", "box": "dialogue", "jp": "…………ナギ？", "en": "......Nagi?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2510:03F3", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2510:0407", "box": "dialogue", "jp": "この誰の目にも美しい@n教会の地下には、ナント！@nよ、世にも奇妙な…", "en": "Beneath this church, beautiful in everyone's eyes, lies... get this! A t-truly bizarre...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2510:0407", "box": "dialogue", "jp": "この誰の目にも美しい@n教会の地下には、ナント！@nよ、世にも奇妙な…", "en": "Beneath this lovely church lies... get this! A t-truly bizarre...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2510:045B", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2510:0469", "box": "dialogue", "jp": "そうですか。", "en": "Is that so.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2510:0495", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

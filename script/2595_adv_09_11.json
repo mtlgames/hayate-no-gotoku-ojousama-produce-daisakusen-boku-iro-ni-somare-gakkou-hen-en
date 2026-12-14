@@ -40,7 +40,7 @@
 {"id": "2595:0899", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2595:08A5", "box": "dialogue", "jp": "で、でもさー！@nそれ言うなら、私以上になぜか@n頑張ってる奴らいるわよね～！", "en": "B-but hey! If we're talking about that, some people are working even harder than me for some reason~!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2595:090F", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2595:0927", "box": "dialogue", "jp": "ああ…すでに性別からして@nずれぎみな人達ね。", "en": "Oh... the ones who are a little off, starting with their gender.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2595:0927", "box": "dialogue", "jp": "ああ…すでに性別からして@nずれぎみな人達ね。", "en": "Oh... the ones who aren't even girls, for starters.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2595:095F", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2595:096B", "box": "dialogue", "jp": "一応まともな@n目的はあるらしいけどさぁ。", "en": "Apparently they've got a halfway sensible goal, though.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2595:09B3", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

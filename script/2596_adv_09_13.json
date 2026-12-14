@@ -30,7 +30,7 @@
 {"id": "2596:09F2", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2596:09FE", "box": "dialogue", "jp": "ハハハ！@n今から負け戦の言い訳？@nいい勘してるわね！", "en": "Hahaha! Making excuses for losing already? Good instincts!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2596:0A3E", "box": "speaker", "jp": "伊澄", "en": "Isumi", "max": 14},
-{"id": "2596:0A52", "box": "dialogue", "jp": "いえ…その…@n嫌なのはあなた……。", "en": "No... um... it's you I don't like...", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
+{"id": "2596:0A52", "box": "dialogue", "jp": "いえ…その…@n嫌なのはあなた……。", "en": "No... um... it's you I'm getting that bad feeling from...", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
 {"id": "2596:0A80", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2596:0A8C", "box": "dialogue", "jp": "私の歴史に不戦敗は存在しない！@nさぁ、私のハートを@n熱くさせてみなさい！", "en": "I've never forfeited a match in my life! Now, let's see you set my heart on fire!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2596:0B06", "box": "speaker", "jp": "サキ", "en": "Saki", "max": 14},

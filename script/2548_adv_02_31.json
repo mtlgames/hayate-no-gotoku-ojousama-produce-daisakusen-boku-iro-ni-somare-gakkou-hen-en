@@ -76,7 +76,7 @@
 {"id": "2548:117D", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2548:1195", "box": "dialogue", "jp": "……なんてね。", "en": "...Just kidding.", "speaker": "Hinagiku", "max": 30, "same": "2538:2BA1", "speaker_jp": "ヒナギク"},
 {"id": "2548:11CE", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2548:11E6", "box": "dialogue", "jp": "どうしてそんなに頑張るかって？", "en": "Why do I try so hard, you ask?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2548:11E6", "box": "dialogue", "jp": "どうしてそんなに頑張るかって？", "en": "Why do I try so hard?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2548:1218", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2548:1230", "box": "dialogue", "jp": "だって、私、@n生徒会長ですもの。", "en": "Well, I'm the Student Council President.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2548:1278", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

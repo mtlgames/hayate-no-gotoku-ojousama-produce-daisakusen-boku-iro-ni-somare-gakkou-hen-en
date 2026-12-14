@@ -6,7 +6,7 @@
 {"id": "2512:04F2", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2512:0506", "box": "dialogue", "jp": "当然だ！　今日こそ私は@nマリアを超えてみせる！！", "en": "Of course! Today, I'm going to surpass you, Maria!!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2512:055E", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2512:056C", "box": "dialogue", "jp": "ふふっ、冷静さを欠けば@nどんな勝負も勝てませんよ？", "en": "Heh. Lose your cool, and you can't win any contest, you know?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2512:056C", "box": "dialogue", "jp": "ふふっ、冷静さを欠けば@nどんな勝負も勝てませんよ？", "en": "Hehe. You can't win if you lose your composure, you know?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2512:05C2", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2512:05D0", "box": "dialogue", "jp": "生徒会のお仕事は@n大丈夫なんですか？", "en": "Are you keeping up with your student council duties?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2512:0624", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

@@ -124,7 +124,7 @@
 {"id": "2665:1F8E", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2665:1FA4", "box": "dialogue", "jp": "そう言いながら、@n思いっきり怪しむ目で@n見ないでください！", "en": "Please don't look at me so suspiciously while you say that!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2665:1FF6", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2665:200C", "box": "dialogue", "jp": "いいですよ！@nその余裕、明日には@n消してみせますから！", "en": "Fine! I'll wipe that smug look off your face tomorrow!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2665:200C", "box": "dialogue", "jp": "いいですよ！@nその余裕、明日には@n消してみせますから！", "en": "Fine! Let's see how confident you are tomorrow!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2665:20D0", "box": "speaker", "jp": "伊澄", "en": "Isumi", "max": 14},
 {"id": "2665:20E4", "box": "dialogue", "jp": "ハヤテさま……！", "en": "Hayate-sama...!", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
 {"id": "2665:2100", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

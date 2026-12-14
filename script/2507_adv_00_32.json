@@ -64,7 +64,7 @@
 {"id": "2507:0F20", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2507:0F3C", "box": "dialogue", "jp": "…………。", "en": "............", "speaker": "Nagi", "max": 30, "same": "2487:09D2", "speaker_jp": "ナギ"},
 {"id": "2507:0F6C", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2507:0F80", "box": "dialogue", "jp": "…なんだ、お前は、@nヒナギクや先生のみたいなのが@n…ス、スキなのか？", "en": "...What, do you... l-like girls like Hinagiku and that teacher?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2507:0F80", "box": "dialogue", "jp": "…なんだ、お前は、@nヒナギクや先生のみたいなのが@n…ス、スキなのか？", "en": "...What, do you... l-like girls like Hinagiku and Katsura-sensei?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2507:0FE4", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2507:0FF8", "box": "dialogue", "jp": "…何を照れているんだ！@nお前は私の執事なんだからな！！@nそれを忘れるなよっ！！", "en": "...What are you blushing for?! You're my butler!! Don't you forget that!!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2507:105E", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
@@ -114,7 +114,7 @@
 {"id": "2507:18D6", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2507:18EA", "box": "dialogue", "jp": "夜だって、@nひとりで寝られないしな。", "en": "I can't even sleep alone at night.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2507:192E", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2507:1942", "box": "dialogue", "jp": "その……だからだ。", "en": "So... that's why.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2507:1942", "box": "dialogue", "jp": "その……だからだ。", "en": "So... what I'm saying is...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2507:1960", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2507:1974", "box": "dialogue", "jp": "私が怖がってるときは@nおまえが傍についててくれよ。", "en": "When I'm scared, you stay right by my side, okay?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"}
 ]

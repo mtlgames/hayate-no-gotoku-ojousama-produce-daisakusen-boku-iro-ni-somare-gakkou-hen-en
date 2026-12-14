@@ -17,7 +17,7 @@
 {"id": "2582:036F", "box": "dialogue", "jp": "もし用意してるなら、@n一体何でしょ～？", "en": "And if I do, what could it be~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2582:03A1", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2582:03CB", "box": "dialogue", "jp": "さぁ、@nわかるかな～？", "en": "So, can you guess~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
-{"id": "2582:0401", "box": "choice", "jp": "チョコを　　　　　　　　用意してくれている！", "en": "You made me chocolate!", "max": 24},
+{"id": "2582:0401", "box": "choice", "jp": "チョコを　　　　　　　　用意してくれている！", "en": "You got me chocolate!", "max": 24},
 {"id": "2582:0437", "box": "choice", "jp": "うーん…　　　　　　　　何も用意していない？", "en": "Hmm... Nothing for me?", "max": 24},
 {"id": "2582:046D", "box": "choice", "jp": "食べ物以外の雑貨？　　　とか？", "en": "A non-food gift, maybe?", "max": 24},
 {"id": "2582:0501", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

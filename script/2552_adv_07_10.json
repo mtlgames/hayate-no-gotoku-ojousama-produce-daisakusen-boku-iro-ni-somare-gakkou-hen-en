@@ -44,7 +44,7 @@
 {"id": "2552:08DB", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2552:08E5", "box": "dialogue", "jp": "萌え、ねえ……。@n瀬川さんの理想の萌え像って@nどんななのかな？", "en": "Moe, huh... So what's your ideal moe image, Segawa-san?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2552:0937", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2552:0959", "box": "dialogue", "jp": "それはもー、なんといっても@n可憐で、大人しくって@nけなげで、はかなげで……", "en": "Oooh, she'd have to be sweet and quiet and brave and sooo fragile...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2552:0959", "box": "dialogue", "jp": "それはもー、なんといっても@n可憐で、大人しくって@nけなげで、はかなげで……", "en": "Oooh, someone sweet and quiet and brave and sooo fragile...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2552:09BF", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2552:09D1", "box": "dialogue", "jp": "白魔道師のコスプレしたり、@nウサミミミニスカニーソの呪いを@nかけられたりする感じ？", "en": "Like someone who cosplays as a white mage, or gets cursed with bunny ears, a miniskirt and knee socks?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2552:0A2F", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
@@ -66,5 +66,5 @@
 {"id": "2552:0CE5", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2552:0CEF", "box": "dialogue", "jp": "（……えっと、えっと、@n　もし、もしこのコンテストで@n　優勝したりしちゃったら……）", "en": "(Um, um... if, if I happened to win this contest...)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2552:0D4F", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2552:0D59", "box": "dialogue", "jp": "（ありがとう、って感じで@n　チョコ渡すのも、不自然じゃ@n　なかったりする……かなっ？）", "en": "(then giving him chocolate as a kind of \"thank you\" wouldn't be so unnatural... would it?)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"}
+{"id": "2552:0D59", "box": "dialogue", "jp": "（ありがとう、って感じで@n　チョコ渡すのも、不自然じゃ@n　なかったりする……かなっ？）", "en": "(then giving him chocolate to say thanks wouldn't be so weird... would it?)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"}
 ]

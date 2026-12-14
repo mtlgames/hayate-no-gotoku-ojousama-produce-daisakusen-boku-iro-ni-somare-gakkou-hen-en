@@ -50,7 +50,7 @@
 {"id": "2589:0AB9", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2589:0ACB", "box": "dialogue", "jp": "対戦相手から@n思う存分イジメて@nもらうと…。", "en": "If I get my opponents to bully me to their heart's content...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2589:0B27", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2589:0B39", "box": "dialogue", "jp": "…それってつまり@n相手の必殺技だね～…。", "en": "...that basically means getting hit with their special moves, huh~...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2589:0B39", "box": "dialogue", "jp": "…それってつまり@n相手の必殺技だね～…。", "en": "...Wait, that's THEIR special move, huh~...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2589:0C29", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2589:0C3B", "box": "dialogue", "jp": "……いや、だからね～？@nなんか誤解されてる@nみたいだけど、", "en": "......No, see~? I think you've kinda got the wrong idea,", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2589:0C9D", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

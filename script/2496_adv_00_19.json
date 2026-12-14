@@ -248,7 +248,7 @@
 {"id": "2496:2FF7", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2496:300B", "box": "dialogue", "jp": "こう、背中にゾクゾクと@n来るものがあるよな？", "en": "It sends shivers right down your spine, doesn't it?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2496:3071", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2496:3085", "box": "dialogue", "jp": "くーっ、本当に生きてる！って@n感じだよな？", "en": "Kuuh! It makes you feel truly alive, doesn't it?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2496:3085", "box": "dialogue", "jp": "くーっ、本当に生きてる！って@n感じだよな？", "en": "Ahhh! Now THIS is what it means to be alive, right?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2496:30DF", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2496:30F3", "box": "dialogue", "jp": "……なんだよ？@nそんなにじっと見て。", "en": "......What? Why are you staring at me like that?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2496:3147", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

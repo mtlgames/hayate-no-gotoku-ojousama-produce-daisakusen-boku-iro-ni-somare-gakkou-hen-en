@@ -70,7 +70,7 @@
 {"id": "2661:16E4", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2661:16FC", "box": "dialogue", "jp": "こっちだって、@n負ける気はないわよ。", "en": "I don't intend to lose either.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2661:172C", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2661:1744", "box": "dialogue", "jp": "愛沢さん、@n明日のコンテスト、@n楽しみにしてらっしゃい！", "en": "Aizawa-san, look forward to tomorrow's contest!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2661:1744", "box": "dialogue", "jp": "愛沢さん、@n明日のコンテスト、@n楽しみにしてらっしゃい！", "en": "Aizawa-san, just you wait!@nI'll show you at@ntomorrow's contest!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2661:17D6", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
 {"id": "2661:17EA", "box": "dialogue", "jp": "なんや、@n敵情視察かいな？", "en": "What's this, a scouting trip?", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2661:182A", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},

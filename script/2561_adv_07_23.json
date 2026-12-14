@@ -60,7 +60,7 @@
 {"id": "2561:0E8D", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2561:0E97", "box": "dialogue", "jp": "……本当、いろいろと@nどうもありがとう……。", "en": "...Really, thank you for everything...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2561:0ECF", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2561:0ED9", "box": "dialogue", "jp": "そ、それでね、@nお礼っていうか、今日学校で@n家庭科実習があって……。", "en": "`S-so, um, as a thank-you, sort of... we had a practical lesson in home economics today, and...`", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2561:0ED9", "box": "dialogue", "jp": "そ、それでね、@nお礼っていうか、今日学校で@n家庭科実習があって……。", "en": "S-so, um, it's kind of a thank-you... We made something in home ec today, and...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2561:0F29", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2561:0F33", "box": "dialogue", "jp": "ち、ちょうど今日はほら@n例のアレの日だし、@nそれで……その……。", "en": "A-and, y'know, today just happens to be that day, so... um... well...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2561:0FB9", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

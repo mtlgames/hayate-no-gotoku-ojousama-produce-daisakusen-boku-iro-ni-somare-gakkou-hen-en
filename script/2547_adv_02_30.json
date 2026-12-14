@@ -22,7 +22,7 @@
 {"id": "2547:0526", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2547:053E", "box": "dialogue", "jp": "というわけで、@n今日のところは@nほっといてくれない？", "en": "So could you leave me alone just for today?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2547:059E", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2547:05B6", "box": "dialogue", "jp": "もっと生徒会長らしい、@n必殺技はないかって、@n考えたんだけどね？", "en": "I was thinking whether there's a special move more fitting for a Student Council President, you know?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2547:05B6", "box": "dialogue", "jp": "もっと生徒会長らしい、@n必殺技はないかって、@n考えたんだけどね？", "en": "I've been thinking up a special move fit for a Student Council President.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2547:0616", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2547:062E", "box": "dialogue", "jp": "「清き一票」って、@nどうかしら？", "en": "How about \"Your Precious Vote\"?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2547:066A", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

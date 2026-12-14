@@ -8,7 +8,7 @@
 {"id": "2609:02FA", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2609:030E", "box": "dialogue", "jp": "いいわよ！@nスタート！", "en": "You're on! Start!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2609:033C", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2609:0350", "box": "dialogue", "jp": "３.１４１５…ブツブツブツ…。", "en": "3.1415... \\*Mutter, mutter, mutter...\\*", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2609:0350", "box": "dialogue", "jp": "３.１４１５…ブツブツブツ…。", "en": "3.1415... *Mutter, mutter, mutter...*", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2609:038F", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2609:03B3", "box": "dialogue", "jp": "よっし覚えたっ！", "en": "Okay, got it memorized!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2609:03F3", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

@@ -104,7 +104,7 @@
 {"id": "2549:165B", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2549:1673", "box": "dialogue", "jp": "でも……ありがとう。", "en": "But... thank you.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2549:16B8", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2549:16D0", "box": "dialogue", "jp": "１年生で生徒会長なんて@nすごいって？", "en": "A first-year as Student Council President is amazing, you say?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2549:16D0", "box": "dialogue", "jp": "１年生で生徒会長なんて@nすごいって？", "en": "You're impressed I'm Student Council President in my first year?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2549:1708", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2549:1720", "box": "dialogue", "jp": "そうね。@nでも、私が初めてって、@nわけじゃないから。", "en": "I suppose. But I'm not the first one.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2549:1760", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

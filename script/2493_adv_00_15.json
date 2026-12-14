@@ -32,7 +32,7 @@
 {"id": "2493:0A02", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2493:0A0E", "box": "dialogue", "jp": "それじゃあ、@n最後は私の勝利で@n締めさせてもらうぞ！", "en": "In that case, I'll be closing it out with my victory!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2493:0A7C", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
-{"id": "2493:0A90", "box": "dialogue", "jp": "やれるもんなら@nやってみい！", "en": "Try it if ya can!", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
+{"id": "2493:0A90", "box": "dialogue", "jp": "やれるもんなら@nやってみい！", "en": "Go on, I dare you!", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2493:0ACA", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2493:0AD6", "box": "dialogue", "jp": "なんだかんだで、@n伊澄もここまでよく@nがんばってるよなあ。", "en": "Say what you will, Isumi, you've really hung in there all this way.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2493:0B40", "box": "speaker", "jp": "伊澄", "en": "Isumi", "max": 14},

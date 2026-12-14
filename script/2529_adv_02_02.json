@@ -20,7 +20,7 @@
 {"id": "2529:0546", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2529:055E", "box": "dialogue", "jp": "そんなこと@n私に言われても…", "en": "Even if you tell me that...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2529:05B4", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2529:05C4", "box": "dialogue", "jp": "って！　なに@nいきなり倒れてるのよ！！", "en": "Hey! Why are you suddenly collapsing?!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2529:05C4", "box": "dialogue", "jp": "って！　なに@nいきなり倒れてるのよ！！", "en": "Hey! What's wrong?! Don't pass out on me!!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2529:06D4", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2529:06EC", "box": "dialogue", "jp": "やっと起きたわね。@nていうか、お腹が空いて@n倒れちゃうだなんて…", "en": "You're finally awake. I mean, collapsing because you're hungry...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2529:0754", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

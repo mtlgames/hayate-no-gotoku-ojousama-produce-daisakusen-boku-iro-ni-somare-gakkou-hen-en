@@ -126,7 +126,7 @@
 {"id": "2663:1E6C", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
 {"id": "2663:1E80", "box": "dialogue", "jp": "なんや、見つかったのに@nずいぶんと余裕やな？", "en": "Well, look at you! Pretty relaxed for someone who just got caught, huh?", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2663:1EB8", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2663:1EC2", "box": "dialogue", "jp": "隠れるつもりなど、@n見つかってからはないのだ♪@nで、愛沢さんの調子どうかな～？", "en": "Once I've been found, I've got no reason to hide anymore♪ So, how are you doing, Aizawa-san~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2663:1EC2", "box": "dialogue", "jp": "隠れるつもりなど、@n見つかってからはないのだ♪@nで、愛沢さんの調子どうかな～？", "en": "I had no plans to hide... once you caught me♪ So, how're you doing, Aizawa-san~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2663:1F30", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
 {"id": "2663:1F44", "box": "dialogue", "jp": "…可もなく不可もなし、@nってとこやな。", "en": "...Not great, not bad, I guess.", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2663:1F76", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

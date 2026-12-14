@@ -16,7 +16,7 @@
 {"id": "2502:0413", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2502:0427", "box": "dialogue", "jp": "まあ、例の高校にあるのとは@n違うけど。ほら、告白すると@nなんとかっていう…", "en": "Unlike the one at that school. You know, confess under it and... something or other...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2502:0493", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2502:04CD", "box": "dialogue", "jp": "いや！　ば！　勘違いするな！@nこ、告白などしようなんて@n思ってるわけじゃなくてだな！", "en": "N-no! Wh-! Don't get the wrong idea! I-it's not like I'm planning to confess or anything!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2502:04CD", "box": "dialogue", "jp": "いや！　ば！　勘違いするな！@nこ、告白などしようなんて@n思ってるわけじゃなくてだな！", "en": "No! You id-! Don't get the wrong idea! I-I'm not planning to confess or anything!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2502:052D", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2502:0559", "box": "dialogue", "jp": "でも……こ、ここでなら@n言えそうな気がするんだ。", "en": "But... I f-feel like I could say it here.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2502:05E7", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

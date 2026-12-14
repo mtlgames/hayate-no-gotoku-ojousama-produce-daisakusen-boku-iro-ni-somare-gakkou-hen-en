@@ -55,7 +55,7 @@
 {"id": "2603:0B70", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2603:0B8C", "box": "dialogue", "jp": "このシ・ア・ワ・セものっ！@nはいっ！", "en": "You lucky, lucky boy! Here you go!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2603:0C08", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2603:0C14", "box": "dialogue", "jp": "ほれ、足！@nうまいわよ～？@nサイコーだよ？", "en": "Here, squid legs! Tasty, right~? The best, huh?", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2603:0C14", "box": "dialogue", "jp": "ほれ、足！@nうまいわよ～？@nサイコーだよ？", "en": "Here, squid legs! You'll love 'em~! Best there is!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2603:0C4A", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2603:0C56", "box": "dialogue", "jp": "チョコとか酒の道を@n極める者にとっては@n邪道なのよねー。", "en": "For someone who's mastered the way of booze, chocolate and stuff is just wrong.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2603:0C9A", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

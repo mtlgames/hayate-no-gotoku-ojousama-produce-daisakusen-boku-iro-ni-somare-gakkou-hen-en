@@ -12,7 +12,7 @@
 {"id": "2511:03EF", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2511:03FD", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2511:0427", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
-{"id": "2511:043B", "box": "dialogue", "jp": "ん、なんや元気ないようやけど？", "en": "Hm? Ya seem kinda down.", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
+{"id": "2511:043B", "box": "dialogue", "jp": "ん、なんや元気ないようやけど？", "en": "Hm? You seem kinda down.", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2511:0481", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2511:048F", "box": "dialogue", "jp": "あ、いえ、そういうわけでは…。", "en": "Oh, no, it's not that...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2511:04D3", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},

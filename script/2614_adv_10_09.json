@@ -50,7 +50,7 @@
 {"id": "2614:09F7", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2614:0A0D", "box": "dialogue", "jp": "……！", "en": "...!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2614:0A1F", "box": "speaker", "jp": "伊澄", "en": "Isumi", "max": 14},
-{"id": "2614:0A33", "box": "dialogue", "jp": "あと、勝つためには、@n小さな宇宙を作れる事が@nとても大切らしいですよ。", "en": "Also, it seems that being able to create a little universe is very important if you want to win.", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
+{"id": "2614:0A33", "box": "dialogue", "jp": "あと、勝つためには、@n小さな宇宙を作れる事が@nとても大切らしいですよ。", "en": "I also hear that creating a little universe is the key to winning.", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
 {"id": "2614:0A85", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2614:0A9B", "box": "dialogue", "jp": "小宇宙……ですか！", "en": "A little universe... You mean Cosmo!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2614:0AB9", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

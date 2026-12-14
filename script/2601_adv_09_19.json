@@ -130,7 +130,7 @@
 {"id": "2601:1C19", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2601:1C25", "box": "dialogue", "jp": "嵐で祝え風雲！@n今、ここに@nお嬢様が誕生したぞおお！", "en": "Rejoice with a storm, O winds and clouds! Here and now, an ojousama is born!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2601:1C79", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2601:1CA7", "box": "dialogue", "jp": "困った人だとは思っていましたが@n今日で、困った超人だと@nわかりましたよ…はぁ。", "en": "I always thought you were a handful, but today I learned you're a superhuman handful... Sigh.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2601:1CA7", "box": "dialogue", "jp": "困った人だとは思っていましたが@n今日で、困った超人だと@nわかりましたよ…はぁ。", "en": "I knew I was up against a handful. Make that a superhuman handful... Sigh.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2601:1D13", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2601:1D1F", "box": "dialogue", "jp": "それはタチの悪い奴ね。", "en": "Sounds like a nasty piece of work.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2601:1D55", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

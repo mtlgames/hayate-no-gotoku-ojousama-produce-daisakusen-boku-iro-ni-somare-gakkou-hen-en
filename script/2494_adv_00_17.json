@@ -168,7 +168,7 @@
 {"id": "2494:211D", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2494:2129", "box": "dialogue", "jp": "……大人って。", "en": "......\"Grown-up,\" she says.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2494:2175", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2494:2181", "box": "dialogue", "jp": "いかにハヤテでも@n私に勝とうなどとは@n片腹痛いわっ。", "en": "You think you can beat me, Hayate? Even you? Don't make me laugh!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2494:2181", "box": "dialogue", "jp": "いかにハヤテでも@n私に勝とうなどとは@n片腹痛いわっ。", "en": "Even you can't beat me, Hayate! Don't make me laugh!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2494:21C9", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2494:21E7", "box": "dialogue", "jp": "うっ…。", "en": "Ugh...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2494:21FB", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

@@ -26,7 +26,7 @@
 {"id": "2503:05EF", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2503:0603", "box": "dialogue", "jp": "…う～ん、@n強そうには@nまったく思えないな…。", "en": "...Hmm, you don't look strong in the slightest...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2503:0651", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2503:0665", "box": "dialogue", "jp": "新しい必殺技を考えてみたんだ。", "en": "I came up with a new special move.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2503:0665", "box": "dialogue", "jp": "新しい必殺技を考えてみたんだ。", "en": "I've come up with a killer special move!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2503:06AD", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2503:06C1", "box": "dialogue", "jp": "その名も@n「料理の達人」だ！", "en": "It's called... \"Master Chef\"!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2503:06F3", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

@@ -34,7 +34,7 @@
 {"id": "2586:06E5", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2586:06F7", "box": "dialogue", "jp": "この間ナイショにした@n答えをお教えしよう～。", "en": "I'll tell you the answer I kept secret the other day~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:074D", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2586:075F", "box": "dialogue", "jp": "じつは…", "en": "The thing is...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2586:075F", "box": "dialogue", "jp": "じつは…", "en": "The truth is...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:0791", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2586:07A3", "box": "dialogue", "jp": "うちの執事は鉄ちゃんなのだ！", "en": "We've already got Tetsu-chan for a butler!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:080B", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

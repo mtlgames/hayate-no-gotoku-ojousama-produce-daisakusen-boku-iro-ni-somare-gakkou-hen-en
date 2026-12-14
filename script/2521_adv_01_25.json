@@ -6,7 +6,7 @@
 {"id": "2521:0201", "box": "speaker", "jp": "伝説の樹", "en": "Legendary Tree", "max": 14},
 {"id": "2521:0211", "box": "dialogue", "jp": "さぁ…願い事を言うがいい。", "en": "Now... speak thy wish.", "speaker": "Legendary Tree", "max": 30, "speaker_jp": "伝説の樹"},
 {"id": "2521:0237", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2521:0255", "box": "dialogue", "jp": "ずいぶん普通に@n話しかけられていますが…", "en": "It's talking to me quite casually, but...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2521:0255", "box": "dialogue", "jp": "ずいぶん普通に@n話しかけられていますが…", "en": "It's speaking to me as if this were perfectly normal, but...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2521:0295", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2521:02C3", "box": "dialogue", "jp": "ここはもちろん…@nスルーの方向で@n問題ないんですよね？", "en": "`We're supposed to let that pass without comment, aren't we?`", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2521:030B", "box": "speaker", "jp": "伝説の樹", "en": "Legendary Tree", "max": 14},

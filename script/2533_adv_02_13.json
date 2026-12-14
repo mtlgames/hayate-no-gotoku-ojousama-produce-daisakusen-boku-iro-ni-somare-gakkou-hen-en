@@ -88,5 +88,5 @@
 {"id": "2533:12C2", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2533:12DA", "box": "dialogue", "jp": "ハヤテ君がその気なら、@n私も本気になるしかないわね！", "en": "If you're serious, Hayate-kun, then I've got no choice but to get serious too!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2533:132E", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2533:134C", "box": "dialogue", "jp": "……ああん。@nまた余計な事を@nいっちゃった気がします…。", "en": "...Oh no. I should've kept my mouth shut again...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
+{"id": "2533:134C", "box": "dialogue", "jp": "……ああん。@nまた余計な事を@nいっちゃった気がします…。", "en": "...Oh no. I've gone and said too much again...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
 ]

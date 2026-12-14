@@ -212,7 +212,7 @@
 {"id": "2660:357C", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2660:358E", "box": "dialogue", "jp": "いやいやいや…@nマリアさんが@nそんな事するわけないわ！", "en": "No no no... Maria-san would never do something like that!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2660:35E2", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2660:35F4", "box": "dialogue", "jp": "なんかコンテスト前とかって、@n小さい事が気になるんですよね。ははっ…小心者は退散します！", "en": "Right before a contest, little things just start bugging me, y'know? Haha... this chicken will see herself out!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2660:35F4", "box": "dialogue", "jp": "なんかコンテスト前とかって、@n小さい事が気になるんですよね。ははっ…小心者は退散します！", "en": "I fret over little things@nright before a contest.@nHaha... This chicken's out!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2660:367C", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2660:3692", "box": "dialogue", "jp": "ふふふっ。@nこれではどちらが強いのか@n分かりませんわね～。", "en": "Hehehe. At this rate, who can say which of us is stronger~?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2660:3752", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

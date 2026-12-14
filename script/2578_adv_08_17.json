@@ -132,7 +132,7 @@
 {"id": "2578:18B5", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2578:18BF", "box": "dialogue", "jp": "１０年後って…。@n私、何歳になってるんだろ？", "en": "Ten years from now... How old will I even be?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2578:1903", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2578:190D", "box": "dialogue", "jp": "…ちなみに桂ちゃんは何歳…、", "en": "...And how old will you be, Katsura-chan...?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2578:190D", "box": "dialogue", "jp": "…ちなみに桂ちゃんは何歳…、", "en": "...And Katsura-chan, how old will you be by then--", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2578:1945", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2578:194F", "box": "dialogue", "jp": "…ありゃ？@n桂ちゃん、あんなに急いで@nどこ行くんだろ？", "en": "...Huh? Where's Katsura-chan running off to in such a hurry?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2578:19B7", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

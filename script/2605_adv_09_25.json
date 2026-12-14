@@ -46,7 +46,7 @@
 {"id": "2605:0865", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2605:0889", "box": "dialogue", "jp": "え？　ちょ…！！", "en": "Huh? Wai...!!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2605:08B7", "box": "speaker", "jp": "伝説の樹", "en": "Legendary Tree", "max": 14},
-{"id": "2605:08C7", "box": "dialogue", "jp": "これはいい機会や。@nもっと清く真面目に@n生きなあかんで？", "en": "This here's a good chance. Ya gotta live a cleaner, more honest life, y'hear?", "speaker": "Legendary Tree", "max": 30, "speaker_jp": "伝説の樹"},
+{"id": "2605:08C7", "box": "dialogue", "jp": "これはいい機会や。@nもっと清く真面目に@n生きなあかんで？", "en": "Here's some free advice, Osaka-style! Clean up your act and go straight!", "speaker": "Legendary Tree", "max": 30, "speaker_jp": "伝説の樹"},
 {"id": "2605:090B", "box": "speaker", "jp": "伝説の樹", "en": "Legendary Tree", "max": 14},
 {"id": "2605:091B", "box": "dialogue", "jp": "ほな、さいなら。", "en": "Well then, see ya.", "speaker": "Legendary Tree", "max": 30, "speaker_jp": "伝説の樹"},
 {"id": "2605:0943", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

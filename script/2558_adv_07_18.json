@@ -136,7 +136,7 @@
 {"id": "2558:2037", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2558:2049", "box": "dialogue", "jp": "で、でしょっ？@nキミの応援なんて、ほんの少し@n役に立ったくらいで……。", "en": "R-right? Your cheering only helped just a tiny bit...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2558:20AF", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2558:20C1", "box": "dialogue", "jp": "で、でも、その……@nあ、ありがと……ね。", "en": "B-but, um... th-thanks... okay?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2558:20C1", "box": "dialogue", "jp": "で、でも、その……@nあ、ありがと……ね。", "en": "B-but, um... th-thank you...", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2558:211B", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2558:213D", "box": "dialogue", "jp": "うっわぁ～、凄いすごいっ！@n私ってば才能あるんじゃ@nないのかなっ！？", "en": "Wowww, amazing, amazing! Maybe I've actually got talent?!", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2558:219D", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

@@ -34,5 +34,5 @@
 {"id": "2573:07CD", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2573:07D7", "box": "dialogue", "jp": "またまた～♪@nそんなことないはずだけどな～？", "en": "Oh, come on~♪ I'm pretty sure you do~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2573:0823", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2573:0849", "box": "dialogue", "jp": "…………うぅ、そんな～。", "en": "......Ugh, come on...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
+{"id": "2573:0849", "box": "dialogue", "jp": "…………うぅ、そんな～。", "en": "......Ugh, that's so mean...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
 ]

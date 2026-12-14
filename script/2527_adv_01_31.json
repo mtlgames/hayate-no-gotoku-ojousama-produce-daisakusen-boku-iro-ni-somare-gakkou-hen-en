@@ -64,7 +64,7 @@
 {"id": "2527:0DAB", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2527:0DC1", "box": "dialogue", "jp": "え…私がヤキモチ妬き？@n急に何を言ってるんですか。", "en": "Huh... I'm the jealous type? What are you saying all of a sudden?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2527:0E13", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2527:0E29", "box": "dialogue", "jp": "こないだから@nずっと機嫌が悪かったのも、@n落ち込んでいたのも…", "en": "Being in a bad mood ever since the other day, and feeling depressed...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2527:0E29", "box": "dialogue", "jp": "こないだから@nずっと機嫌が悪かったのも、@n落ち込んでいたのも…", "en": "My bad mood ever since the other day, and my hurt feelings...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2527:0E7F", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2527:0E95", "box": "dialogue", "jp": "全てそのせいだ…@nと、言いたいわけですね？", "en": "you mean to say it was all because of that?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2527:0ED7", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

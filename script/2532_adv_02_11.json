@@ -18,7 +18,7 @@
 {"id": "2532:043F", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2532:0451", "box": "dialogue", "jp": "桂ちゃんもがんばってたよね～。", "en": "Katsura-chan worked hard too, huh~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2532:047B", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2532:048B", "box": "dialogue", "jp": "……うーん…@nあの人はちょっと動機が@n不純すぎるけど…", "en": "......Hmm... her motives are a bit too impure, though...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2532:048B", "box": "dialogue", "jp": "……うーん…@nあの人はちょっと動機が@n不純すぎるけど…", "en": "...Hmm... Sis is in it for all the wrong reasons, though...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2532:04CD", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2532:04DD", "box": "dialogue", "jp": "楽してお金を@n手に入れようだなんて…@nまったくもう…", "en": "Trying to get money the easy way... honestly...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2532:0531", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

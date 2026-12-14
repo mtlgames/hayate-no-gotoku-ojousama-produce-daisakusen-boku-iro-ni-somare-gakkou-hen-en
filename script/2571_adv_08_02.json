@@ -40,7 +40,7 @@
 {"id": "2571:08DC", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2571:08EE", "box": "dialogue", "jp": "へぇ～。@n最近は男の子が出ても@nいいんだ～。", "en": "Ooh~. So boys are allowed to enter these days~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2571:0926", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2571:094C", "box": "dialogue", "jp": "…ほえ？@nそれより自分でも@n出場してみないかって？", "en": "...Huh? Never mind that, why don't I try entering myself?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2571:094C", "box": "dialogue", "jp": "…ほえ？@nそれより自分でも@n出場してみないかって？", "en": "...Huh? You want me to try entering too~?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2571:0996", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2571:09C0", "box": "dialogue", "jp": "…面白そうかも…♪@n私も出てみようかな～♪", "en": "...Might be fun...♪ Maybe I'll enter too~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2571:0A08", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
