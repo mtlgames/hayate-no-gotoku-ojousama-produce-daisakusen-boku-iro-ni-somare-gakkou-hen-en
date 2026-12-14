@@ -304,7 +304,7 @@
 {"id": "2665:43F0", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2665:4404", "box": "dialogue", "jp": "……分かった！@n私の美貌に引き寄せられたのね！", "en": "", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2665:443E", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2665:4454", "box": "dialogue", "jp": "え…！？", "en": "", "speaker": "Hermione", "max": 30, "same": "2619:0D8C", "speaker_jp": "ハーマイオニー"},
+{"id": "2665:4454", "box": "dialogue", "jp": "え…！？", "en": "Huh...?!", "speaker": "Hermione", "max": 30, "same": "2619:0D8C", "speaker_jp": "ハーマイオニー"},
 {"id": "2665:447C", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2665:4490", "box": "dialogue", "jp": "お嬢様コンテストに出てから、@n一段と美しさに磨きがかかった@nからねえ……。", "en": "", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2665:44E6", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

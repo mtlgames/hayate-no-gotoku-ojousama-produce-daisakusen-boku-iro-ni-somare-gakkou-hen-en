@@ -1,0 +1,6 @@
+ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
+1365	c15	0,0,35,128	New Game	MochiyPopOne-Regular.ttf	13	93	81	94	-	c	1	90	under	0
+1365	c16	0,0,35,128	Load Game	MochiyPopOne-Regular.ttf	13	88	81	94	-	c	1	90	under	0
+1365	c17	0,0,34,128	Network	MochiyPopOne-Regular.ttf	13	60	49	62	-	c	1	90	under	0
+1365	c18	0,0,34,128	Config	MochiyPopOne-Regular.ttf	13	57	49	62	-	c	1	90	under	0
+1365	c19	0,0,34,128	Extras	MochiyPopOne-Regular.ttf	13	58	49	62	-	c	1	90	under	0

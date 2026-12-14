@@ -86,7 +86,7 @@
 {"id": "2608:12C6", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2608:12DA", "box": "dialogue", "jp": "その黒いのはアンタの影…？", "en": "", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2608:1308", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2608:131C", "box": "dialogue", "jp": "違うー！@n悪い物がとりついてるー！", "en": "", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2608:131C", "box": "dialogue", "jp": "違うー！@n悪い物がとりついてるー！", "en": "Nooo! Something evil's latched onto you!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2608:1352", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2608:1376", "box": "dialogue", "jp": "早くお払いするか、@nお風呂はいって@nどこかに捨ててきてー！", "en": "", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"}
+{"id": "2608:1376", "box": "dialogue", "jp": "早くお払いするか、@nお風呂はいって@nどこかに捨ててきてー！", "en": "Get it exorcised, quick, or take a bath and go dump it somewhere!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"}
 ]

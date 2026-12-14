@@ -68,7 +68,27 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 | ボク色にそまれっ | Take On My Colors | | title subtitle (ボク色にそまれっ！ -> Take On My Colors!) | |
 | ハムスター | Hamster | | Nagi's nickname for Ayumu (capitalised as a name) | |
 | いいんちょさん / 委員長 | Class Rep | | Izumi, the class representative; いいんちょさん -> Class Rep | |
-| ツンデレ | tsundere | | | |
+| ツンデレ | tsundere | | capitalised as the appeal type: Tsundere | |
+| ツンデレお嬢様 | tsundere lady | | a type of young lady, not a name + honorific | |
+| 萌えお嬢様 | moe lady | | a type of young lady | |
+| 可憐系 | Lovely | | appeal types (labels): 可憐 Lovely, 萌え Moe, 元気 Lively, 不思議 Mystic, クール Cool, ツンデレ Tsundere | Dainty |
+| 元気系 | Lively | | | |
+| 元気一発 | A Shot of Pep | | move | |
+| 通常アピール | Normal Appeal | | | Basic Appeal |
+| 固有アピール | Unique Appeal | | | |
+| 必殺Ｖアピール | Special V Appeal | | | |
+| おまけモード | Extras Mode | | matches the title button "Extras" | Bonus Mode |
+| 天の声 | Announcer | | | |
+| 白皇学院　講堂 | Hakuo Academy Hall | 20 | venue | |
+| 白皇学院　大講堂 | Hakuo Grand Hall | 20 | venue (D8) | |
+| イベントステージ | Event Stage | | venue | |
+| マヤの宇宙船 | Maya's Spaceship | | venue | |
+| アレクサンマルコ教会 | Alexan Marco Church | | venue | |
+| お嬢様ポイント | Ojousama Points | | OP | |
+| 負け犬公園 | Underdog Park | | | |
+| レンタルショップタチバナ | Rental Shop Tachibana | | | |
+| ハヤ太君 | Hayata-kun | | Izumi's name for Hayate | |
+| 奇跡のドレス | Miracle Dress | | | |
 | 伝説の樹 | Legendary Tree | | grants the contest winner's wish | |
 | パトス / Ｐａｔｈｏｓ | Pathos | | a stat carried over from the first game | |
 | 執事 | butler | | | |

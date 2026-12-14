@@ -207,14 +207,31 @@ def draw_rows(rom, ncgr, part, rows):
     img, idx, _ = render(rom, ncgr, part)
     a = idx.copy()
     for r in rows:
-        if r.get("base") not in (None, "", "-"):
+        if r.get("base") == "under":
+            # The cell without its own lettering: only OAM tiles that other cells share (the plate).
+            share = users(rom, ncgr)
+            f = rom.files[ncgr]
+            t = tiles(f)
+            a[:] = 0
+            for x, y, tile, hf, vf, pal in layout(rom, ncgr, part)[0]:
+                if tile < len(t) and len(share.get(tile, ())) > 1:
+                    px = t[tile][:, ::-1] if hf else t[tile]
+                    px = px[::-1] if vf else px
+                    val = px.astype(np.uint16) + (pal * 16 if not deep(f) else 0)
+                    a[y:y+8, x:x+8][px != 0] = val[px != 0]
+        elif r.get("base") not in (None, "", "-"):
             # Start from another part of the same NCGR (a blank plate), recoloured to palette row `row`.
             src, row = r["base"].split(":")
             b = render(rom, ncgr, src)[1]
-            h0, w0 = min(b.shape[0], a.shape[0]), min(b.shape[1], a.shape[1])
-            b = b[:h0, :w0]
+            dx = dy = 0
+            if part.startswith("c"):  # align the two cells by their OAM origin
+                cell = rom.files[cell_file(rom, ncgr)]
+                (sx, sy), (tx, ty) = blocks_obj(cell, int(src[1:]))[3], blocks_obj(cell, int(part[1:]))[3]
+                dx, dy = sx - tx, sy - ty
             a[:] = 0
-            a[:h0, :w0] = np.where(b != 0, b % 16 + 16 * int(row), 0)
+            for yy, xx in zip(*np.nonzero(b)):
+                if 0 <= yy + dy < a.shape[0] and 0 <= xx + dx < a.shape[1]:
+                    a[yy + dy, xx + dx] = b[yy, xx] % 16 + 16 * int(row)
         x, y, w, h = map(int, r["rect"].split(","))
         if r["fill"] == "auto":
             border = np.concatenate([a[y, x:x+w], a[y+h-1, x:x+w], a[y:y+h, x], a[y:y+h, x+w-1]])
@@ -228,12 +245,15 @@ def draw_rows(rom, ncgr, part, rows):
         align = r.get("align") or "c"
         ox = {"l": x + 1, "c": x + (w - gw) // 2, "r": x + w - gw - 1}.get(align, x + (w - gw) // 2)
         oy = y + (h - gh) // 2
-        if r["outline"] not in ("", "-"):
-            o = int(r["outline"])
-            for dy in (-1, 0, 1):
-                for dx in (-1, 0, 1):
-                    sub = a[oy+dy:oy+dy+gh, ox+dx:ox+dx+gw]
-                    sub[m[:sub.shape[0], :sub.shape[1]]] = o
+        for key, radius in (("outline2", 2), ("outline", 1)):  # outer ring first, then the inner one
+            if r.get(key) not in (None, "", "-"):
+                o = int(r[key])
+                for dy in range(-radius, radius + 1):
+                    for dx in range(-radius, radius + 1):
+                        if abs(dx) + abs(dy) > radius + (radius > 1):
+                            continue
+                        sub = a[oy+dy:oy+dy+gh, ox+dx:ox+dx+gw]
+                        sub[m[:sub.shape[0], :sub.shape[1]]] = o
         sub = a[oy:oy+gh, ox:ox+gw]
         sub[m[:sub.shape[0], :sub.shape[1]]] = int(r["ink"])
     out = Image.fromarray((a % 256).astype(np.uint8), "P")

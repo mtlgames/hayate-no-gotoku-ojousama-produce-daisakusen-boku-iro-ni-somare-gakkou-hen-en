@@ -2482,7 +2482,7 @@
 {"id": "2658:23571", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2658:23583", "box": "dialogue", "jp": "あ、いい結果だよ～！@nラッキーだね～♪", "en": "", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2658:235CD", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2658:235DF", "box": "dialogue", "jp": "次も頑張ろーね♪", "en": "", "speaker": "Izumi", "max": 30, "same": "2579:2175", "speaker_jp": "泉"},
+{"id": "2658:235DF", "box": "dialogue", "jp": "次も頑張ろーね♪", "en": "Let's do our best next time too♪", "speaker": "Izumi", "max": 30, "same": "2579:2175", "speaker_jp": "泉"},
 {"id": "2658:23699", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2658:236AB", "box": "dialogue", "jp": "コレくらいなら余裕だよー。", "en": "", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2658:236E9", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

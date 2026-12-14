@@ -233,3 +233,138 @@ Post-contest: Ayumu celebrates winning in space, asks the butler to pinch her ch
 ### b024
 Ayumu route: after the space contest she returns to Earth and half-confesses a wish to go "to the edge of space" with the butler. Then the next contest's win/lose reactions vs each rival (Nagi's Gundam "not some Ham" gag, Maria praising the butler rather than Ayumu, Saki calling her a small animal), and several post-win epilogue variants: tsun thanks, opening the prize together, a teasing hint about Valentine's chocolate, and a Gremlins joke about the prize box.
 Final-contest results begin (2559): Nagi refuses to accept losing to a Hamster; Maria teases "maybe it isn't real".
+
+### b025
+Ayumu route: final-contest win/lose reactions vs Sakuya, Isumi, Saki, Wataru, Izumi, Yukiji and Hermione (2559), then Ayumu's last-contest victory talks (nervous hand-holding, sharing the prize "half each", doubting it was really her who won).
+2560: tea-time event where Ayumu plays a fake-posh ojousama (Dimbula/Uva, bites her tongue), doubts a commoner can be an ojousama; the player's choice reassures or stings her. She learns What's Wrong with Normal?!!!.
+2561: Valentine's Day - Ayumu invites the player to the amusement park's couples event and gets to say "No, I just got here too" at the meet-up.
+
+### b026
+Ayumu route: the Valentine amusement-park date ends at the park vending machine where they first met; she gives the player homemade chocolate "as thanks" and learns The MTB Won't Stop!! (2561).
+2562: Ayumu decides she lacks elegance and drags the player into dance training ("Shall we dance"); flustered by the close hold, she finds dancing fun and wants to learn the waltz next time.
+2563: Legendary Tree ending - she panics, wishes to "keep dreaming a little longer", the Tree says reception hours are over, and she confesses she doesn't want the butler to leave; she trips into him. 2564 starts the post-contest wrap-up.
+
+### b027
+Ayumu route endings: losing/last-day ending where she asks the butler to walk her home one last time (2564); three-months-later ending where she bites her tongue, then confesses and asks the player out (2565).
+2566-2567: Ayumu's produce-talk lines - moods, a squirrel-tail flying-kick move idea, her MTB (Izu damage, cleaning it herself, naming it), sweet potatoes, her ribbon hairstyle from her mom, the Hamster aura, missing her drama ("Nishizawa Quality"), number puzzles, rethinking What's Wrong with Normal?!!!, ramen, sunflower seeds. 2568 starts: why the butler took on a commoner.
+
+### b028
+Ayumu route produce-talk lines (2568-2570): she's "cute even when mad", pitches joke moves ("Hey, neighbor, gimme your dinner!!", Smile Special, Hamster Crash, trust-MAX Nishizawa Marble Splash / Extreme Carnival), wants one ultimate move, the park takoyaki stall's crepes, her undyed silky hair, why she loves her MTB (it's free), Shonen Sunday, video games with her brother, math homework, curry, a new ribbon, a rickshaw the butler would pull, liking hamsters, station pudding ("Nishizawa Quality"), and a lucky streak she credits to the butler.
+
+### b029
+Ayumu route ends (2570): random chats - she won't let the butler soup up her mountain bike, gets flustered by a cake, a hairbrush, a tandem-ride offer and a hamster-print T-shirt, and their fingers touch over her wallet ("Nishizawa Quality").
+Izumi route opens (2571): the player opens a stuck bottle for her, asks to be her butler, she signs him up as "temporary" butler and enters the contest as the "Class Rep". Space contest (2572-2573): "The Earth was blue", Yukiji calls her a sidekick who only works as a set with Miki and Risa; Izumi and Hermione as "fellow bullying victims". Final contest build-up (2574): Hayate ranks first in the butlers' "who's your type" poll. 2575: pre-match chats in space vs each rival.
+
+### b030
+Izumi route: end of the space-contest pre-match chats (2575: Yukiji went to comfort Hina for money and got lectured), Valentine's contest pre-match (2576: "sixth time we meet", Major Valentine vs Saint Valentine gag, Isumi will give chocolate), final contest pre-match (2577: everyone's last match; Wataru's secret wish; Izumi's last look at Hermione).
+2578: space-contest win/lose lines with each rival (photos of Maria's victory smile, video of Hina fighting, Yu-Gi-Oh "my turn forever" / Kaiba gag with Sakuya).
+
+### b031
+Izumi route: rest of the space-contest results (2578: Wataru falls for her fake tears, Yukiji flees the age question, Hermione desperate to wear a butler's uniform again) and the post-win epilogue variants (prize carried home, princess-carry joke, the player went pale in space).
+2579: Valentine's contest win/lose lines (Isumi "for the good of the world" -> is she a hired assassin?; Sakuya warns her about co-signing loans; Yukiji's booze-fuelled jackpot plan) and the start of the Valentine's win epilogues.
+
+### b032
+Izumi route: end of the Valentine's win epilogues (2579: she wants a reward, the butler wants Valentine's chocolate), then the final contest's win/lose lines with each rival (2580: Koshien dirt, Sakuya's boke vs tsukkomi "law of nature", Yukiji's honey-on-an-eclair line, Hermione flees a photo) and the Final Contest epilogues (she denies crying, splits credit "five percent... just kidding, half").
+2581 begins her random chats: an Animation Research Club location shoot, a snow march on Hakuo Academy's own snowy mountain with "Sergeant Donut", where she is the main heroine in a fistfight.
+
+### b033
+Izumi route (adv_08, files 2581-2586). 2581 ends her location-shoot story (stranded with "Sergeant Donut" in a snowy cave); she gives the player a Polaroid of her Inuit costume (learns Class Rep Is No. 1~). 2582: Valentine's quiz in a cape; "the present is... me!" joke coached by Miki and Risa, then homemade chocolate (learns Thank You, Spats!).
+2583: as the contest nears its end she half-jokingly offers to keep the player as butler forever, then says maybe it's better he isn't a butler "and besides..." (a secret). 2584: winning wish scene; Izumi has no wish and leaves the Legendary Tree sputtering like a henchman. 2585: losing ending (fun was enough, a bit frustrated). 2586: three-months-later ending begins; she thanks @p-kun properly.
+
+### b034
+Izumi route (adv_08). 2586 ends the three-months-later ending: the secret "and besides" is that her family's butler is Tetsu-chan (Kotetsu), so she asks the player to be her boyfriend instead.
+2587-2589: Izumi's random home chats with her butler - tea and cake, missing spats, her sentai fantasy "Class Rep Red" (Miki and Risa as Blue and Black, the player as the Professor or a future "Ultramarine"), being teased as a "noble sacrificial lamb", ojousama training she never actually mastered, a thrown-out issue of Sunday, copying Hina-chan's homework, and testing which smile is most powerful.
+
+### b035
+Izumi route (adv_08, files 2589-2591): more random chats with her butler. Izumi clarifies she doesn't want to be bullied by just anyone (you need "qualifications"), recalls her favourite toy nuclear submarine being thrown out, dodges homework (wish on the Legendary Tree, copy Hina-chan), wants a two-person "combo attack" (a human pyramid), sends the player out to buy her a satellite, and finally finishes her homework alone and asks for praise.
+2591: boredom games (ride the butler like a horse), prank-calling Miki to watch the butler fidget, practising smile variations ("(lol)"), offering the player a Student Council "grunt" slot in any colour (bruise purple, leopard print), and a failed attempt at being ladylike.
+
+### b036
+2591 ends Izumi's random chats (her true power shows in a pinch, or when confessing to a boy she likes; every day is fun partly thanks to the player).
+Yukiji route opens (adv_09, 2592-2597). 2592: freezing and hunting for a butler, Yukiji drops her 100-yen coin, finds the player "lying around" and drafts them, explains the contest in one breath (wish = all-you-can-drink champagne and cognac). 2593: space contest; Hermione blames her for the drunk-driving hijack, she remembers nothing and says her drinking buddy (an alien) will drive them home. 2594: Valentine's; she lectures Ayumu that "Power! Money! Booze!" matter more than romance, and Ayumu flees.
+2595: before the final contest Hinagiku admits she's impressed her sister worked so hard and credits the butler. 2596-2597: pre-match taunts with every rival (Sakuya's 0.2-second comeback, "13.7 billion years of history" vs Wataru, conquest of the universe vs Izumi, "Laughingstock Ojousama" vs Hermione; Nagi tells her to find someone to give chocolate to).
+
+### b037
+Yukiji route (adv_09). 2597: Valentine's contest pre-match taunts vs each rival (a chocolate-pun duel with Sakuya, Yukiji's plan to be showered with chocolate, money "calling" her). 2598: final-contest pre-match lines (hot-spring bribe offer to Hina, "the world wants money, it wants me").
+2599: space contest win/lose reactions vs every rival (sore-loser kid insults, Saki's bald-wig penalty, Izumi as vice president of the universe, a demand for 30,000 yen), then Yukiji's post-win talk: she won despite accidentally turning it into a space trip, and grudgingly promises to "be careful with spaceships".
+
+### b038
+Yukiji route (adv_09). End of 2599: post-space-contest talks (she drags the butler to a victory drink, gets tired and is touched he worries, wonders if her age makes the win a surprise, a "goddess of luck in space" merch scheme).
+2600: the contest held at a church the day before Valentine's: win/lose lines vs each rival (Isumi offers to be eaten "from the feet", Yukiji refuses to quit booze with a "But I refuse!", yells at the Maria statue), then post-win talks: a flustered Valentine's hint, dozing off on the butler's shoulder, ready-made dinner, bath salts, and socks hung for "Sergeant Valentine" (she's 28).
+2601: final-contest results begin (beats Nagi, cries after losing to Maria, gloats to Hina).
+
+### b039
+Yukiji route (adv_09). 2601: rest of the final-contest win/lose lines (threatens never to repay Hina's loans, "100 yen" bribe to Sakuya, faints at Isumi, chases Saki as the receding Tree, "drink you under the table" at Wataru), then post-final talks: relief that hides sadness at parting, coffee toast, a foot hurt from secret midnight practice, disbelief it is over, happy tears (blows her nose on the butler's clothes), a "problem" she can't name.
+2602: event - she shows off a revealing party-act outfit ("Namahage!"), asks for an opinion (3 choices), wants money for props for a cash-prize party act; learns Beautiful Money!!. 2603 begins: her "Three Principles of Ojousama-hood" and a Valentine's choice.
+
+### b040
+Yukiji route (adv_09). 2603: Valentine's event ends with Yukiji giving the butler squid legs instead of chocolate and feeding them to them; learns Hopeless Sister. 2604: she won a party-act cash prize, drank it all bar-hopping, owes more, demands 5,000 yen (3 choices), breaks a window and dumps the triple bill on the butler.
+2605: Legendary Tree wish - she asks for endless booze and "Give me money!"; the Tree (talking Kansai) refuses and lectures her to live honestly; she calls it a fake Osaka merchant and wails for her money. 2606: losing ending (blames the butler, parts ways). 2607: good ending - she drags the butler along to chase the Golden Tanuki Statue legend. 2608: start of her produce-talk lines (chugging contest, secret appeal trick, "whip the useless butler" move idea, ballet, mahjong, moe, vanishing paychecks).
+
+### b041
+Yukiji route, late episodes 29-32 (files 2608-2611): Yukiji's one-off chats with the player. Running showdowns (memorising pi, blind juice tasting, a 50-round "look over there" match), musings on her moves ("A Life of Booze, Cash and Gambling!", "Beautiful Money!!" with a wad of cut-up newspaper, "Hopeless Sister!"), scrapped move ideas, her hunt for her own "moe" points, and why her paycheck always vanishes.
+
+### b042
+Yukiji route ends (2611-2612): more one-off chats (arm wrestling won by tickling, asking the player to be her anti-gambling "watchdog", a scrapped "innocent wife / Welcome Home Uppercut" move, being hauled off by police, a plan to become a brewer), with her warming to the player.
+Hermione route opens (2613-2615): Hayate, stuck as a girl, wants his original form back; the player offers to be his butler so he can win the Ojousama Contest and wish on the Legendary Tree. He reluctantly enters "just to try". In space, Isumi (calling him Hayate-sama) cheers him up with talk of a "little universe" (Saint Seiya Cosmo). Before the sixth contest he calls the player mean but kind.
+
+### b043
+Hermione route (2615-2619). Before the Valentine contest at the Alexan Marco Church (the "Butler Tiger's Den"), Yukiji gossips about an evil spirit in the basement and Hayate, sick of curses, panics. Before the final contest he thanks the player; Wataru, also dressed as a lady, blames his shop's ojousama video.
+Pre-match chats vs every rival (2617-2619): Hayate insists his outfit is a curse, not a hobby (Hinagiku, Izumi call it a hobby; Sakuya asks what's under the skirt; Isumi blushes, "so pretty"; Saki calls him a "former butler"; he calls Yukiji a "Greedy Satan"); Nagi calls him the final boss.
+
+### b044
+Hermione route (2619-2620). The final pre-match taunts continue (Sakuya says the look is "comedy gold"; Hayate declares "a man has battles he cannot lose", even in a dress; Izumi makes him cry; Yukiji quotes Confucius's Analects to get him to throw the match).
+2620: win/lose reactions vs each rival (Maria "can't lose to a man"; Isumi suggests coexisting with the curse; Saki calls him a "fake maid"; Yukiji threatens his school report), then Hayate's post-contest prize talks with the player, ending on a "someone inside me whispers" line.
+
+### b045
+Hermione route (2620-2622): win/lose reactions after a mid-route contest against each rival (Nagi blames a cold, Maria wants a "Maid Contest", Hinagiku demands he decide if he's a boy or a girl, Yukiji claims a 1000-yen bet), then Hermione's post-win talks with the player (wants praise, feels fulfilled, "proof of our hard work").
+Final-contest results begin (2622): Nagi declares Hayate the true ojousama and offers to hire him as a maid if he never changes back; Maria offers to find him a maid placement; Hinagiku says Hermione is "the real Hayate-kun". The curse that keeps him a girl is a running thread.
+
+### b046
+Hermione route, final-contest results (2622): win/lose reactions per rival (Sakuya calls him a comedian and wants a comedy duo, Isumi agrees he may be fated to live with the curse, Saki learns he can't return to being a butler without winning, Wataru's "lonely battlefield", Yukiji wants a cut of the wish money), then Hermione's last post-win talks with the player.
+Event 2623: Hermione breaks down - he only wants his original form back and fears forgetting his true self; the player offers a handkerchief; "because I'm a girl... no wait, I'm a boy!"; a choice on whether he can change back (No way / No need / You'll be fine).
+
+### b047
+Hermione route events: the end of the crying scene (2623, he resolves to do anything to win; learns Stupid Geppetto~~!!); a Valentine's dinner Hermione cooks for the player in the style of A Little Princess's attic banquet, "this isn't love, I'm a guy" (2624, learns Hermione Magic Pow~!); the player gives him the legendary "Miracle Dress" (a wedding dress) and he fears he's starting to like being called cute (2625).
+2626 begins the Legendary Tree scene: Hermione finds the Tree shadier than expected and asks to be returned to his true form.
+
+### b048
+Hermione route endings: the Legendary Tree refuses his wish ("That is DESTINY"), and the player says he's fine as an ojousama and wants him in the wedding dress again (2626); the losing ending, where Hermione sets off on a journey to break the curse (2627); the three-months-later ending, where he asks @p to come with him on that journey (2628).
+2629-2630 are Hermione's produce-talk lines: venting with "Geppetto, You Big Jerk~~~!!!", failed new moves (B-Dash Attack, teary upward gaze), restlessness without work, Heidi's swing, and his view that a real ojousama just needs noble pride.
+
+### b104
+System text, no story: Hayate's one-line butler tips (2683:67A8-6C63), greeting pool, map/travel descriptions, room and setup menus, password prompts, training stat fragments, title-menu help, and the first item and move names (arm:101CA0-102064).
+Term choices set here: appeal types Lovely/Moe/Lively/Mystic/Cool/Tsundere (可憐/萌え/元気/不思議/クール/ツンデレ), 必殺Ｖアピール = Special V Appeal, 固有アピール = Unique Appeal, stats Stamina/Cuddliness/Imagination/Strength/Expression/Cuteness/Pride/Freshness/Etiquette/Kindness/Smarts/Diligence.
+
+### b105
+System text, no story: item and move names (arm:102074-102E64), four chapter titles, and short move effect lines.
+Effect-line terms: 体力系/知性系/感性系 = Physical/Intellect/Sense appeal; 絶大 = "Huge effect on X fans"; 成功なら超効果 = "On success, wows X fans"; お嬢様ポイント = Ojousama Points.
+Written as b105.out.json, not .tsv: two entries (arm:102618, arm:102B38) need a trailing blank and the file-write tool strips trailing spaces from TSV lines.
+
+### b106
+System text, no story: move descriptions with Attack/Defense type rows (move_info) and item descriptions with their effect row (item_info), then pronoun and short-name substitution fields (arm:10C0B4-10C170).
+Effect rows: 機嫌が良くなる = "Improves her mood", 信頼度が高くなる = "Raises her trust", Xコマンドの成功率がアップ = "X command success up", 一時的にX属性になる = "Briefly makes her X-type", 初期ＯＰ = "Contest starting OP".
+
+### b107
+System text, no story: remaining pronoun and name substitution fields, heroine full names (Western order), the dress list (arm:10D200-1144DC) and dress descriptions with their appeal-type row (arm:1198F8-11A3C8).
+Dress terms: 私服 = "Casuals", 制服 = "Uniform"; school parodies from Tokimeki Memorial kept as Kirameki / Hibikino / Habataki.
+
+### b108
+Menus (arm): costume descriptions (each boosts one appeal type: Energy, Moe, Cool, Mystic, Tsundere), the heroine
+confirm prompt, chapter labels, campus travel prompts (Forest, Courtyard, Classroom, Auditorium, Main Gate, Clock
+Tower, Student Council Room), save-data error notices, and the start of the Extras voice-gallery list.
+
+### b109
+Extras voice-gallery labels (arm): cheers, talk and boos for Miki, Risa, Kotetsu, Tama and Klaus, the Announcer's
+(天の声) calls, basic appeal voices per type, Legendary Tree retorts, contest start/win/loss lines and the
+heroines' special-move names (many are anime/game parodies: Sailor Moon, Detective Conan, Gundam, Dragon Quest).
+
+### b110
+Extras mode lists (arm): the rest of the voice gallery (Announcer minigame/contest calls, heroine catchphrases),
+the music list (titles are puns; the minigames parody Konami's Antarctic Adventure, Yie Ar Kung-Fu, Road Fighter),
+CG gallery captions (one quote per event CG), contest appeal types and the "-ojousama" rival name plates.
+
+### b111
+System menus (arm) and the DS banner: remaining rival name plates and contest venues, DS wireless and password
+screens for versus data and bonus costumes/voices, save/load/delete notices, the Extras unlock messages (new CGs,
+Hermione added as a selectable young lady), and the banner title.

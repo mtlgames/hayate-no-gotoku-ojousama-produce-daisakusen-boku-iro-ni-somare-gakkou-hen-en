@@ -50,7 +50,7 @@ NEWLINE = "@n"  # how the script writes a line break inside en; translators usua
 NOPAD = {"choice", "dialogue", "narration", "speaker", "contest"}  # JP pads with ideographic spaces; textfit wraps
 # Words that contain a one-kanji name but are not the name (歩きながら is "while walking", not Ayumu).
 NOT_NAMES = {"歩": ("歩き", "歩く", "歩い", "歩け", "歩こ", "歩か", "歩む", "歩み", "散歩", "進歩", "一歩", "歩道", "徒歩",
-                   "歩幅", "譲歩", "歩調", "初歩", "歩合", "歩行"),
+                   "歩幅", "譲歩", "歩調", "初歩", "歩合", "歩行", "歩ん", "歩め", "歩も"),
              "泉": ("温泉", "源泉", "泉質")}
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
