@@ -1,0 +1,4 @@
+# OBJ cells given another cell's OAM geometry over new tiles (tools/gfx.py resize_cells): ncgr<TAB>cell<TAB>like<TAB>reason
+246	37	39	appeal trait label 元気 -> Lively: the 24 px slot takes the 40 px one of Cool (centred on the same origin)
+246	38	39	appeal trait label 可憐 -> Lovely: 32 px slot -> 40 px
+246	40	39	appeal trait label 萌え -> Moe: 24 px slot -> 40 px, same size as the others

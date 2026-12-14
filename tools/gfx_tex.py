@@ -122,13 +122,16 @@ def read_rows():
     return images
 
 
-def draw(rom=None):
+def draw(rom=None, only=None):
+    """only: file ids or id_texture names to draw (the other PNGs stay as they are)."""
     rom = rom or gfx.rom_files()
     OUTDIR.mkdir(parents=True, exist_ok=True)
     real = gfx.render
     gfx.render = tex_render
     try:
         for (fid, name), rows in read_rows().items():
+            if only and str(fid) not in only and f"{fid}_{name}" not in only:
+                continue
             img, a = gfx.draw_rows(rom, fid, name, rows)
             img.save(OUTDIR / f"{fid}_{name}.png")
     finally:
@@ -180,8 +183,7 @@ def roundtrip(rom):
 
 
 def check(rom):
-    draw(rom)
-    bad = 0
+    bad = 0  # the drawn PNGs as they are (run draw first for changed rows)
     for p in sorted(OUTDIR.glob("*.png")):
         fid, name = p.stem.split("_", 1)
         try:
@@ -211,8 +213,8 @@ def main(argv):
         for n in names:
             print(export(rom, fid, n, out))
         return 0
-    if argv[0] == "draw":
-        draw(rom)
+    if argv[0] == "draw":  # draw [IDS]: comma list of file ids or id_texture names (default all)
+        draw(rom, set(argv[1].split(",")) if len(argv) > 1 else None)
         return 0
     if argv[0] == "roundtrip":
         return 1 if roundtrip(rom) else 0

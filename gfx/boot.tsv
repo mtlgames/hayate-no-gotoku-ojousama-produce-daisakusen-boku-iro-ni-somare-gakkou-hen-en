@@ -25,3 +25,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1372	c28	0,0,32,24	Thu	MochiyPopOne-Regular.ttf	19	8	1	-	0	c	0.5	90	-	0
 1372	c29	0,0,32,24	Fri	MochiyPopOne-Regular.ttf	19	8	1	-	0	c	0.5	90	-	0
 1372	c30	0,0,32,24	Sat	MochiyPopOne-Regular.ttf	19	8	1	-	0	c	0.5	90	-	0
+1372	c24	0,0,32,24	Sun	MochiyPopOne-Regular.ttf	19	8	1	-	0	c	0.5	90	-	0
+1372	c25	0,0,32,24	Mon	MochiyPopOne-Regular.ttf	19	8	1	-	0	c	0.5	90	-	0
+1372	c5	0,0,33,25	/	MochiyPopOne-Regular.ttf	20	8	1	13	0	c	1	90	-	0
+1372	c5	0,63,33,25		MochiyPopOne-Regular.ttf	19	8	1	-	0	c	1	90	-	0

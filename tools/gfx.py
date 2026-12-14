@@ -5,7 +5,9 @@
         (and flip, palette) every 8x8 block came from. --cell all exports every cell.
     python -X utf8 tools/gfx.py draw GROUP
         gfx/GROUP.tsv rows -> gfx/out/GROUP/<ncgr>_<part>.png: export the original, clear each rect, draw the text.
-    python -X utf8 tools/gfx.py check GROUP     every drawn image re-imports cleanly (no conflicting shared tile)
+    python -X utf8 tools/gfx.py draw GROUP --only 1313,246_c36   just those images (the rest stay as drawn)
+    python -X utf8 tools/gfx.py check GROUP     every drawn image re-imports cleanly with every other drawn image
+                                                of its bank (all groups); it does not redraw
     python -X utf8 tools/gfx.py fonts           list fonts under fonts/
 
 gfx/GROUP.tsv columns (tab-separated, header line first):
@@ -37,7 +39,53 @@ SHAPES = (((1, 1), (2, 2), (4, 4), (8, 8)), ((2, 1), (4, 1), (4, 2), (8, 4)), ((
 
 def rom_files():
     import ndspy.rom
-    return ndspy.rom.NintendoDSRom.fromFile(str(ROOT / "rom/hayate.nds"))
+    rom = ndspy.rom.NintendoDSRom.fromFile(str(ROOT / "rom/hayate.nds"))
+    resize_cells(rom)
+    return rom
+
+
+def resize_cells(rom):
+    """gfx/cells.tsv `ncgr<TAB>cell<TAB>like<TAB>reason`: OBJ cell `cell` takes the OAM geometry and size attribute
+    of cell `like` of the same NCER (e.g. a longer label slot), over blank tiles appended to the NCGR, keeping
+    its own palette row. Draw the cell afterwards as usual; gfx.rom_files() and apply() run this first."""
+    path = GFX / "cells.tsv"
+    if getattr(rom, "_cells_resized", False) or not path.is_file():
+        return
+    rom._cells_resized = True
+    for line in path.read_text("utf8").splitlines():
+        c = line.split("\t")
+        if line.startswith("#") or len(c) < 3 or not c[0].strip().isdigit():
+            continue
+        ncgr, n, like = int(c[0]), int(c[1]), int(c[2])
+        cid = cell_file(rom, ncgr)
+        cf = bytearray(rom.files[cid])
+        count, bounds, start, shift = struct.unpack_from("<HHII", cf, 24)
+        step = 16 if bounds else 8
+        table = start + 24
+        oam = table + step * count
+        num, attr, first = struct.unpack_from("<HHI", cf, table + step * like)
+        pal = struct.unpack_from("<H", cf, oam + struct.unpack_from("<I", cf, table + step * n + 4)[0] + 4)[0] >> 12
+        t = tiles(rom.files[ncgr])
+        base = len(t) + (-len(t)) % (1 << shift)
+        ents = b""
+        for k in range(num):
+            a, b, cc = struct.unpack_from("<HHH", cf, oam + first + 6 * k)
+            w, h = SHAPES[a >> 14][b >> 14]
+            if (base >> shift) > 1023:
+                raise SystemExit(f"cells.tsv: {ncgr} c{n}: no OAM tile names left")
+            ents += struct.pack("<HHH", a, b, (cc & 0x0C00) | (base >> shift) | (pal << 12))
+            base += w * h
+        t = np.concatenate([t, np.zeros((base - len(t), 8, 8), t.dtype)])
+        end = 16 + struct.unpack_from("<I", cf, 20)[0]  # end of the KBEC section: the new entries go here
+        new = bytearray(cf[:end]) + ents + bytes(-len(ents) % 4) + cf[end:]
+        grow = len(new) - len(cf)
+        struct.pack_into("<HHI", new, table + step * n, num, attr, end - oam)
+        if bounds:
+            new[table + step * n + 8:table + step * n + 16] = cf[table + step * like + 8:table + step * like + 16]
+        struct.pack_into("<I", new, 20, struct.unpack_from("<I", cf, 20)[0] + grow)
+        struct.pack_into("<I", new, 8, len(new))
+        rom.files[cid] = bytes(new)
+        rom.files[ncgr] = bytes(put_tiles(rom.files[ncgr], t))
 
 
 def deep(f):
@@ -56,6 +104,12 @@ def put_tiles(f, t):
     if not deep(f):
         data = (data[0::2] & 15) | ((data[1::2] & 15) << 4)
     out = bytearray(f)
+    old = int.from_bytes(f[40:44], "little")
+    if len(data) > old:  # tiles appended (import_obj_bank): grow the CHAR section and the file header sizes
+        grow = len(data) - old
+        out[48+old:48+old] = bytes(grow)
+        for at in (40, 20, 8):
+            struct.pack_into("<I", out, at, struct.unpack_from("<I", out, at)[0] + grow)
     out[48:48+len(data)] = data.tobytes()
     return out
 
@@ -229,6 +283,16 @@ def draw_rows(rom, ncgr, part, rows):
                     px = px[::-1] if vf else px
                     val = px.astype(np.uint16) + (pal * 16 if not deep(f) else 0)
                     a[y:y+8, x:x+8][px != 0] = val[px != 0]
+        elif (r.get("base") or "").startswith("oam:"):
+            # Only these OAM entries of the cell (0 = topmost; "4-7", "4-" to the last), e.g. the plate under
+            # separate lettering entries.
+            f = rom.files[ncgr]
+            ents = obj_entries(rom.files[cell_file(rom, ncgr)], int(part[1:]))[0]
+            keep = set()
+            for k in r["base"][4:].split(","):
+                lo, _, hi = k.partition("-")
+                keep |= set(range(int(lo), (int(hi) if hi else len(ents) - 1) + 1)) if "-" in k else {int(k)}
+            a[:] = compose_obj(tiles(f), [e for k, e in enumerate(ents) if k in keep], a.shape, not deep(f))
         elif r.get("base") not in (None, "", "-"):
             # Start from another part of the same NCGR (a blank plate), recoloured to palette row `row`.
             src, row = r["base"].split(":")
@@ -243,7 +307,17 @@ def draw_rows(rom, ncgr, part, rows):
                 if 0 <= yy + dy < a.shape[0] and 0 <= xx + dx < a.shape[1]:
                     a[yy + dy, xx + dx] = b[yy, xx] % 16 + 16 * int(row)
         x, y, w, h = map(int, r["rect"].split(","))
-        if r["fill"] == "auto":
+        if r["fill"].startswith("row:") and part.startswith("c"):
+            # Index N of the palette row of the OAM entry on top at each pixel (a plate that spans entries in
+            # different rows, e.g. white 1 in row 0 beside white 113 in row 7).
+            f = rom.files[ncgr]
+            rows_top = np.zeros(a.shape, np.int32)
+            for e in reversed(obj_entries(rom.files[cell_file(rom, ncgr)], int(part[1:]))[0]):
+                for _, ex, ey in obj_tiles_of(e):
+                    rows_top[ey:ey+8, ex:ex+8] = e[7]
+            k = int(r["fill"][4:])
+            a[y:y+h, x:x+w] = (rows_top[y:y+h, x:x+w] * 16 + k) if not deep(f) else k
+        elif r["fill"] == "auto":
             border = np.concatenate([a[y, x:x+w], a[y+h-1, x:x+w], a[y:y+h, x], a[y:y+h, x+w-1]])
             a[y:y+h, x:x+w] = int(np.bincount(border).argmax())
         elif r["fill"] not in ("-", ""):
@@ -266,6 +340,11 @@ def draw_rows(rom, ncgr, part, rows):
                         sub[m[:sub.shape[0], :sub.shape[1]]] = o
         sub = a[oy:oy+gh, ox:ox+gw]
         sub[m[:sub.shape[0], :sub.shape[1]]] = int(r["ink"])
+    if part.startswith("c"):  # pixels outside every OAM object never show: drop them, so the PNG is the game's
+        covered = np.zeros(a.shape, bool)
+        for x, y, *_ in layout(rom, ncgr, part)[0]:
+            covered[y:y+8, x:x+8] = True
+        a[~covered] = 0
     out = Image.fromarray((a % 256).astype(np.uint8), "P")
     out.putpalette(img.getpalette())
     return out, a
@@ -281,11 +360,15 @@ def read_group(group):
     return images
 
 
-def draw(group, rom=None):
+def draw(group, rom=None, only=None):
+    """only: names like "1313" or "1313_c4": draw just those images (older outputs of a group may not redraw
+    byte-identically after tool changes, so leave the rest alone)."""
     rom = rom or rom_files()
     out = GFX / "out" / group
     out.mkdir(parents=True, exist_ok=True)
     for (ncgr, part), rows in read_group(group).items():
+        if only and str(ncgr) not in only and f"{ncgr}_{part}" not in only:
+            continue
         img, a = draw_rows(rom, ncgr, part, rows)
         img.save(out / f"{ncgr}_{part}.png")
         np.save(out / f"{ncgr}_{part}.npy", a.astype(np.uint16))
@@ -360,6 +443,312 @@ def imported_obj(rom, ncgr, part, a, t):
     for tile, px in new_tiles.items():
         t[tile] = px
     return conflicts, set(new_tiles)
+
+
+def obj_entries(cell, n):
+    """OAM entries of cell n, topmost first: [(file offset of attr2, x, y, w, h, hf, vf, pal, base tile)],
+    x/y relative to the cell's top-left (as blocks_obj and render place them)."""
+    count, bounds, start, shift = struct.unpack_from("<HHII", cell, 24)
+    step = 16 if bounds else 8
+    start += 24
+    num, _, first = struct.unpack_from("<HHI", cell, start + step*n)
+    out = []
+    for k in range(num):
+        off = start + step*count + first + 6*k
+        a, b, c = struct.unpack_from("<HHH", cell, off)
+        w, h = SHAPES[a >> 14][b >> 14]
+        y = (a & 255) - 256 if a & 128 else a & 255
+        x = (b & 511) - 512 if b & 256 else b & 511
+        hf, vf = (bool(b & 4096), bool(b & 8192)) if not a & 256 else (False, False)
+        out.append([off + 4, x, y, w, h, hf, vf, c >> 12, (c & 1023) << shift])
+    if out:
+        x0, y0 = min(e[1] for e in out), min(e[2] for e in out)
+        for e in out:
+            e[1] -= x0
+            e[2] -= y0
+    return [tuple(e) for e in out], shift
+
+
+def obj_tiles_of(e):
+    """[(tile, x, y)] for one OAM entry: each 8x8 block's tile and where its top-left lands in the cell."""
+    _, x, y, w, h, hf, vf, _, base = e
+    out = []
+    for ty in range(h):
+        for tx in range(w):
+            sx = (w-1-tx) if hf else tx
+            sy = (h-1-ty) if vf else ty
+            out.append((base + ty*w + tx, x + 8*sx, y + 8*sy))
+    return out
+
+
+def oriented(px, hf, vf):
+    px = px[:, ::-1] if hf else px
+    return px[::-1] if vf else px
+
+
+def compose_obj(t, entries, shape, shallow):
+    """The cell image (palette row * 16 + index, or the index at 8 bpp) from tiles t and its OAM entries."""
+    idx = np.zeros(shape, np.uint16)
+    for e in reversed(entries):  # later entries draw under earlier ones
+        for tile, x, y in obj_tiles_of(e):
+            if tile >= len(t):
+                continue
+            px = oriented(t[tile], e[5], e[6])
+            val = px.astype(np.uint16) + (e[7] * 16 if shallow else 0)
+            idx[y:y+8, x:x+8][px != 0] = val[px != 0]
+    return idx
+
+
+FREE, ZERO = -2, -1  # per-pixel tile constraints: anything, transparent; >= 1 that index
+
+
+def obj_constraints(ents, a, base, orig, shallow):
+    """[(entry index, tile, 8x8 constraint in the tile's stored orientation)] for one cell showing image `a`
+    (its original look `base`). Per pixel, top to bottom: an unchanged pixel stays on the layer that shows it
+    now; a changed one goes to the topmost layer whose palette row holds its colour; layers above are
+    transparent, layers below free. A pixel no layer can show is returned as a conflict (x, y)."""
+    h, w = a.shape
+    done = np.zeros((h, w), bool)
+    changed = a != base
+    out, bad = [], []
+    for i, e in enumerate(ents):  # topmost first
+        for tile, x, y in obj_tiles_of(e):
+            if tile >= len(orig):
+                continue
+            sl = (slice(y, y+8), slice(x, x+8))
+            o = oriented(orig[tile], e[5], e[6]).astype(np.int32)
+            want = a[sl].astype(np.int32)
+            ch, dn = changed[sl], done[sl]
+            row_ok = (want // 16 == e[7]) if shallow else np.ones_like(ch)
+            val = want % 16 if shallow else want % 256
+            c = np.full((8, 8), FREE, np.int32)
+            take_old = ~dn & ~ch & (o != 0)
+            take_new = ~dn & ch & (val != 0) & row_ok
+            c[~dn] = ZERO
+            c[take_old] = o[take_old]
+            c[take_new] = val[take_new]
+            done[sl] |= take_old | take_new
+            out.append((i, tile, oriented(c, e[5], e[6])))
+    lost = changed & ~done & (a % (16 if shallow else 256) != 0)
+    if lost.any():
+        ys, xs = np.nonzero(lost)
+        bad.append((int(xs[0]), int(ys[0]), int(lost.sum())))
+    return out, bad
+
+
+def obj_constraints_loose(ents, a, orig, shallow):
+    """As obj_constraints, but each pixel only binds the layer on top of it: that layer shows the wanted index
+    itself, or is transparent when the original layers below already show it. Constraints are (val, zok): val
+    -2 any, -1 none, else that index; zok: transparent allowed. None when some pixel needs the strict model."""
+    h, w = a.shape
+    canvas = np.zeros((h, w), np.uint16)
+    top = np.full((h, w), -1)
+    unders, order = {}, []
+    for i in range(len(ents) - 1, -1, -1):  # bottom to top
+        for j, (tile, x, y) in enumerate(obj_tiles_of(ents[i])):
+            e = ents[i]
+            unders[(i, j)] = canvas[y:y+8, x:x+8].copy()
+            top[y:y+8, x:x+8] = i * 4096 + j
+            if tile < len(orig):
+                px = oriented(orig[tile], e[5], e[6])
+                val = px.astype(np.uint16) + (e[7] * 16 if shallow else 0)
+                canvas[y:y+8, x:x+8][px != 0] = val[px != 0]
+    out = []
+    for i, e in enumerate(ents):
+        for j, (tile, x, y) in enumerate(obj_tiles_of(e)):
+            if tile >= len(orig):
+                continue
+            mine = top[y:y+8, x:x+8] == i * 4096 + j
+            want = a[y:y+8, x:x+8].astype(np.int32)
+            under = unders[(i, j)].astype(np.int32)
+            if (mine & (want == 0) & (under != 0)).any():
+                return None  # cleared to transparent over ink below: the layers below must change too
+            row_ok = (want // 16 == e[7]) if shallow else np.ones(mine.shape, bool)
+            v = np.where(mine & (want != 0) & row_ok, want % (16 if shallow else 256), -1)
+            v = np.where(mine, v, -2)
+            z = ~mine | (want == under)
+            if (mine & (v == -1) & ~z).any():
+                return None
+            out.append((i, tile, (oriented(v, e[5], e[6]), oriented(z, e[5], e[6]))))
+    return out
+
+
+def strict_pair(c):
+    """obj_constraints code -> (val, zok)."""
+    return np.where(c >= 1, c, np.where(c == FREE, -2, -1)), c < 1
+
+
+def merge(c, d):
+    """Two (val, zok) constraints on one tile: (merged, ok)."""
+    (cv, cz), (dv, dz) = c, d
+    v = np.where(cv == -2, dv, np.where(dv == -2, cv, np.where(cv == dv, cv, -1)))
+    z = cz & dz
+    return (v, z), bool(((v != -1) | z).all())
+
+
+def import_obj_bank(rom, ncgr, images, t):
+    """Import every drawn cell of OBJ bank ncgr together ({part: image values}), writing into tile array t.
+
+    Every cell of the bank (drawn or not) sets per-pixel constraints on the tiles it shows (obj_constraints). A
+    tile gets pixels that satisfy all its uses. A drawn cell's OAM entry whose constraints clash with another
+    use is moved to tiles of its own (unreferenced tiles of the bank, blank ones first, then appended past the
+    end) and the NCER is repointed. Every cell is then rendered from the new tiles and NCER and compared with
+    its drawn image (or its original look): a mismatch is a conflict.
+    Returns (conflicts, new NCER bytes or None, new tile array, report dict)."""
+    f = rom.files[ncgr]
+    shallow = not deep(f)
+    cell = bytearray(rom.files[cell_file(rom, ncgr)])
+    orig = tiles(f)
+    t = t.copy()
+    mod = 16 if shallow else 256
+    layouts, targets, conflicts = {}, {}, []
+    uses = {}  # tile -> [(part, entry index, constraint)]
+    drawn = set()
+    shift = 0
+    for n in range(cell_count(cell)):
+        part = f"c{n}"
+        ents, shift = obj_entries(cell, n)
+        if not ents:
+            continue
+        shape = (max(e[2] + 8*e[4] for e in ents), max(e[1] + 8*e[3] for e in ents))
+        base = compose_obj(orig, ents, shape, shallow)
+        a = images.get(part)
+        if a is not None and a.shape != shape:
+            conflicts.append((None, 0, 0, f"{part}: image {a.shape} is not the cell's size {shape}"))
+            continue
+        if a is not None:
+            covered = np.zeros(shape, bool)  # pixels outside every OAM object never show
+            for e in ents:
+                for _, x, y in obj_tiles_of(e):
+                    covered[y:y+8, x:x+8] = True
+            a = np.where((a % mod == 0) | ~covered, 0, a).astype(np.uint16)  # index 0 is transparent
+        else:
+            a = base
+        layouts[part], targets[part] = (ents, shape), a
+        if not (a == base).all():
+            drawn.add(part)
+    if conflicts:
+        return conflicts, None, t, {}
+    strict = set()
+    for _ in range(len(layouts) + 1):
+        res = _solve_obj_bank(rom, ncgr, orig, shallow, cell, layouts, targets, drawn, strict, t.copy(), shift)
+        conflicts, new_cell, t2, report, failing = res
+        if conflicts or not failing - strict:
+            break
+        strict |= failing  # loose constraints broke these cells (a layer below changed): bind every layer
+    for part in sorted(failing):
+        conflicts.append((None, 0, 0, f"{part}{'' if part in drawn else ' (not drawn)'}: pixels differ after import"))
+    report["strict"] = len(strict)
+    return conflicts, new_cell, t2, report
+
+
+def _solve_obj_bank(rom, ncgr, orig, shallow, cell, layouts, targets, drawn, strict, t, shift):
+    """One pass of import_obj_bank: cells in `strict` bind every layer, the others only their top one.
+    Returns (conflicts, NCER bytes or None, tiles, report, cells that don't match their target)."""
+    cell = bytearray(cell)
+    conflicts, uses = [], {}
+    for part, (ents, shape) in layouts.items():
+        a = targets[part]
+        cons = None if part in strict else obj_constraints_loose(ents, a, orig, shallow)
+        if cons is None:
+            strict.add(part)
+            base = compose_obj(orig, ents, shape, shallow)
+            raw, lost = obj_constraints(ents, a, base, orig, shallow)
+            for x, y, k in lost:
+                conflicts.append((None, x, y, f"{part}: {k} pixels in colours no layer here can show"))
+            cons = [(i, tile, strict_pair(c)) for i, tile, c in raw]
+        for i, tile, c in cons:
+            uses.setdefault(tile, []).append((part, i, c))
+    if conflicts:
+        return conflicts, None, t, {}, set()
+    free = (np.full((8, 8), -2, np.int32), np.ones((8, 8), bool))
+    # Clashing uses: undrawn cells keep their tiles, drawn entries move. Moving only loosens other tiles.
+    evicted = set()
+    while True:
+        new = set()
+        for tile, us in uses.items():
+            if not any(p in drawn for p, _, _ in us):
+                continue
+            acc = free
+            for p, i, c in sorted(us, key=lambda u: (u[0] in drawn, u[0], u[1])):
+                if (p, i) in evicted:
+                    continue
+                m, ok = merge(acc, c)
+                if ok:
+                    acc = m
+                elif p in drawn:
+                    new.add((p, i))
+                else:
+                    conflicts.append((tile, 0, 0, f"{p} (not drawn) clashes with another undrawn use"))
+        if conflicts:
+            return conflicts, None, t, {}, set()
+        if not new:
+            break
+        evicted |= new
+
+    def pick(acc, o):
+        v, z = acc
+        keep = np.where(o == 0, z, (v == -2) | (v == o))
+        return np.where(keep, o, np.where(v >= 1, v, 0)).astype(np.uint8)
+
+    for tile, us in uses.items():
+        if not any(p in drawn for p, _, _ in us):
+            continue
+        acc = free
+        for p, i, c in us:
+            if (p, i) not in evicted:
+                acc = merge(acc, c)[0]
+        t[tile] = pick(acc, orig[tile].astype(np.int32))
+    # Moved entries: their own tiles, from their constraints.
+    referenced = set()
+    for ents, _ in layouts.values():
+        for e in ents:
+            referenced |= {tl for tl, _, _ in obj_tiles_of(e)}
+    unit = 1 << shift
+    pools = [[k for k in range(1, len(orig)) if k not in referenced and not orig[k].any()],
+             [k for k in range(1, len(orig)) if k not in referenced and orig[k].any()]]
+    report = {"evicted": len(evicted), "appended": 0, "reused_unreferenced": 0}
+
+    def take(count):
+        nonlocal t
+        for pool in pools:
+            have = set(pool)
+            for s in pool:
+                if s % unit == 0 and all(s + q in have for q in range(count)):
+                    for q in range(count):
+                        pool.remove(s + q)
+                    report["reused_unreferenced"] += count
+                    return s
+        start = len(t) + (-len(t)) % unit
+        if (start >> shift) > 1023:  # the OAM tile name has 10 bits
+            return None
+        report["appended"] += start + count - len(t)
+        t = np.concatenate([t, np.zeros((start + count - len(t), 8, 8), t.dtype)])
+        return start
+
+    made = {}
+    for part, i in sorted(evicted):
+        e = layouts[part][0][i]
+        content = []
+        mine = {tile: c for tile, us in uses.items() for p, k, c in us if p == part and k == i}
+        for tile, _, _ in obj_tiles_of(e):
+            o = orig[tile].astype(np.int32) if tile < len(orig) else np.zeros((8, 8), np.int32)
+            content.append(pick(mine[tile], o) if tile in mine else o.astype(np.uint8))
+        key = (e[3], e[4], b"".join(c.tobytes() for c in content))
+        if key not in made:
+            made[key] = take(len(content))
+            if made[key] is None:
+                return [(None, 0, 0, f"{part}: no room left in the bank's 1024 OAM tile names")], None, t, report, set()
+            for q, c in enumerate(content):
+                t[made[key] + q] = c
+        word = struct.unpack_from("<H", cell, e[0])[0]
+        struct.pack_into("<H", cell, e[0], (word & ~1023) | (made[key] >> shift))
+    failing = set()
+    for part, (_, shape) in layouts.items():
+        got = compose_obj(t, obj_entries(cell, int(part[1:]))[0], shape, shallow)
+        if (got != targets[part]).any():
+            failing.add(part)
+    return conflicts, (bytes(cell) if evicted else None), t, report, failing
 
 
 def bg_parts(rom, ncgr):
@@ -519,7 +908,7 @@ def imported(rom, ncgr, part, a, t):
     return conflicts
 
 
-def linear_twin(rom, ncgr, t):
+def linear_twin(rom, ncgr, t, old_cell=None):
     """The NCBR beside an OBJ NCGR stores each OAM object's tiles as linear pixel rows (verified on 1364/1365,
     113/113 objects). Returns (ncbr id, new bytes) from tile array t, or None. Asserts the original matches."""
     name = rom.filenames.filenameOf(ncgr)
@@ -534,8 +923,8 @@ def linear_twin(rom, ncgr, t):
         raw = np.frombuffer(bytes(f), np.uint8, count=int.from_bytes(f[40:44], "little"), offset=48)
         return np.stack((raw & 15, raw >> 4), 1).reshape(-1) if shallow else raw.copy()
 
-    def objects(tt, out):
-        c = rom.files[cell]
+    def objects(tt, out, c=None):
+        c = c if c is not None else rom.files[cell]
         count, bounds, start, shift = struct.unpack_from("<HHII", c, 24)
         step = 16 if bounds else 8
         start += 24
@@ -552,10 +941,12 @@ def linear_twin(rom, ncgr, t):
         return out
 
     old = flat(g)
-    if not (objects(tiles(f), old.copy()) == old).all():
+    if not (objects(tiles(f), old.copy(), old_cell) == old).all():
         # Not the 1364/1365 layout: left as is, so check in-game which of the two files the screen loads.
         print(f"warning: {twin} is not the linear twin of {ncgr}; NCBR left unchanged")
         return None
+    if len(t) > len(tiles(f)):
+        raise SystemExit(f"{ncgr}: tiles appended past the end, but its linear twin {twin} can't grow")
     new = objects(t, old.copy()).astype(np.uint8)
     data = (new[0::2] & 15) | (new[1::2] << 4) if shallow else new
     out = bytearray(g)
@@ -565,7 +956,8 @@ def linear_twin(rom, ncgr, t):
 
 def apply(rom):
     """build.py: import every drawn image under gfx/out/."""
-    changed, bg = {}, {}
+    resize_cells(rom)
+    changed, bg, obj = {}, {}, {}
     for npy in sorted((GFX / "out").glob("*/*.npy")):
         if npy.parent.name == "tex":  # TEX0 model textures: tools/gfx_tex.py imports those
             continue
@@ -575,9 +967,24 @@ def apply(rom):
         if part.startswith("s"):
             bg.setdefault(ncgr, {})[part] = np.load(npy)
             continue
+        if part.startswith("c"):
+            if part in obj.setdefault(ncgr, {}):
+                raise SystemExit(f"{npy}: {ncgr}_{part} is drawn by two groups")
+            obj[ncgr][part] = np.load(npy)
+            continue
         bad = imported(rom, ncgr, part, np.load(npy), t)
         if bad:
             raise SystemExit(f"{npy}: {len(bad)} conflicting tiles, first {bad[0]}")
+    old_cells = {}
+    for ncgr, images in obj.items():  # every cell of one bank together: they share its tiles
+        bad, cell, t, rep = import_obj_bank(rom, ncgr, images, changed[ncgr])
+        if bad:
+            raise SystemExit(f"OBJ bank {ncgr}: {len(bad)} conflicts, first {bad[0]}")
+        changed[ncgr] = t
+        if cell is not None:
+            cid = cell_file(rom, ncgr)
+            old_cells[ncgr] = bytes(rom.files[cid])
+            rom.files[cid] = cell
     screens = {}
     for ncgr, images in bg.items():  # every screen of one bank together: they share its free tiles
         bad, scr = import_bg(rom, ncgr, images, changed[ncgr])
@@ -590,7 +997,7 @@ def apply(rom):
     for ncgr, t in changed.items():
         old = bytes(rom.files[ncgr])
         new = put_tiles(rom.files[ncgr], t)
-        lin = linear_twin(rom, ncgr, t)
+        lin = linear_twin(rom, ncgr, t, old_cells.get(ncgr))
         if lin:
             rom.files[lin[0]] = lin[1]
             twins += 1
@@ -608,15 +1015,28 @@ def check(rom, group):
     """Every image of GROUP re-imports cleanly; BG screens are checked with every drawn screen of their bank
     (all groups), since they share its free tiles."""
     bad = 0
-    banks = set()
+    banks, obj_banks = set(), set()
     for npy in sorted((GFX / "out" / group).glob("*.npy")):
         ncgr, part = npy.stem.split("_", 1)
         if part.startswith("s"):
             banks.add(int(ncgr))
             continue
+        if part.startswith("c"):
+            obj_banks.add(int(ncgr))
+            continue
         conflicts = imported(rom, int(ncgr), part, np.load(npy), tiles(rom.files[int(ncgr)]))
         for c in conflicts[:5]:
             print(f"{npy.name}: tile {c[0]} at {c[1]},{c[2]}: {c[3]}")
+        bad += bool(conflicts)
+    for ncgr in sorted(obj_banks):  # with every drawn cell of the bank (all groups): they share its tiles
+        images = {p.stem.split("_", 1)[1]: np.load(p) for p in (GFX / "out").glob(f"*/{ncgr}_c*.npy")
+                  if p.parent.name != "tex"}
+        conflicts, _, _, rep = import_obj_bank(rom, ncgr, images, tiles(rom.files[ncgr]))
+        for c in conflicts[:5]:
+            print(f"OBJ bank {ncgr}: tile {c[0]} at {c[1]},{c[2]}: {c[3]}")
+        if rep.get("evicted"):
+            print(f"OBJ bank {ncgr}: {rep['evicted']} OAM entries moved to their own tiles "
+                  f"({rep['reused_unreferenced']} unreferenced, {rep['appended']} appended)")
         bad += bool(conflicts)
     for ncgr in sorted(banks):
         images = {p.stem.split("_", 1)[1]: np.load(p) for p in (GFX / "out").glob(f"*/{ncgr}_s*.npy")}
@@ -634,6 +1054,7 @@ def main(argv):
     p.add_argument("--screen")
     p.add_argument("--cell")
     p.add_argument("--out", type=Path, default=ROOT / "work/gfx/jp")
+    p.add_argument("--only", help="draw: comma list of ncgr or ncgr_part images to draw (default all)")
     a = p.parse_args(argv)
     if a.cmd == "fonts":
         for f in sorted(FONTS.glob("*.[ot]tf")):
@@ -653,10 +1074,9 @@ def main(argv):
         print("palette:", palette(rom, ncgr)[1])
         return 0
     if a.cmd == "draw":
-        draw(a.arg, rom)
+        draw(a.arg, rom, set(a.only.split(",")) if a.only else None)
         return 0
-    if a.cmd == "check":
-        draw(a.arg, rom)
+    if a.cmd == "check":  # the drawn files as they are: older outputs need not redraw byte-identically
         return check(rom, a.arg)
 
 

@@ -2660,3 +2660,37 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1028	s1031	218,140,16,50		MochiyPopOne-Regular.ttf	10	110	-	-	110	c	1	90	-	0
 1028	s1031	193,5,2,42		MochiyPopOne-Regular.ttf	10	110	-	-	65	c	1	90	-	0
 1311	s1315	218,82,15,112		MochiyPopOne-Regular.ttf	10	110	-	-	95	c	1	90	-	0
+246	c36	0,0,16,48	Tsundere	MochiyPopOne-Regular.ttf	10	38	33	47	0	c	0.7	90	-	0
+246	c37	0,0,16,40	Lively	MochiyPopOne-Regular.ttf	10	45	33	47	0	c	0.9	90	-	0
+246	c38	0,0,16,40	Lovely	MochiyPopOne-Regular.ttf	10	56	49	63	0	c	0.85	90	-	0
+246	c39	0,0,16,40	Cool	MochiyPopOne-Regular.ttf	10	62	49	63	0	c	1	90	-	0
+246	c40	0,0,16,40	Moe	MochiyPopOne-Regular.ttf	10	71	65	79	0	c	1	90	-	0
+246	c41	0,0,16,40	Mystic	MochiyPopOne-Regular.ttf	10	77	65	79	0	c	0.85	90	-	0
+1313	c1	3,20,32,88	Appeal	MochiyPopOne-Regular.ttf	13	58	49	62	-	c	1	90	oam:3-	0
+1313	c2	3,20,32,88	Appeal	MochiyPopOne-Regular.ttf	13	58	49	62	-	c	1	90	oam:3-	0
+1313	c3	6,20,24,88	Appeal	MochiyPopOne-Regular.ttf	13	58	49	62	-	c	1	90	oam:8-	0
+1313	c4	3,20,32,88	Appeal	MochiyPopOne-Regular.ttf	13	74	65	78	-	c	1	90	oam:3-	0
+1313	c5	3,4,32,120	Outfit	MochiyPopOne-Regular.ttf	13	93	81	94	-	c	1	90	oam:4-	0
+1313	c6	3,4,32,120	Outfit	MochiyPopOne-Regular.ttf	13	93	81	94	-	c	1	90	oam:4-	0
+1313	c7	2,4,24,120	Outfit	MochiyPopOne-Regular.ttf	13	93	81	94	-	c	1	90	oam:15-	0
+1313	c8	3,4,32,120	Outfit	MochiyPopOne-Regular.ttf	13	109	97	110	-	c	1	90	oam:4-	0
+1313	c9	2,23,32,80	Items	MochiyPopOne-Regular.ttf	13	88	81	94	-	c	1	90	oam:2-	0
+1313	c10	2,23,32,80	Items	MochiyPopOne-Regular.ttf	13	88	81	94	-	c	1	90	oam:2-	0
+1313	c11	5,23,24,80	Items	MochiyPopOne-Regular.ttf	13	88	81	94	-	c	1	90	oam:6-	0
+1313	c12	2,23,32,80	Items	MochiyPopOne-Regular.ttf	13	104	97	110	-	c	1	90	oam:2-	0
+1313	c13	4,5,24,40	Back	MochiyPopOne-Regular.ttf	12	12	1	13	-	c	0.8	90	oam:4-	0
+1313	c14	2,5,24,40	Back	MochiyPopOne-Regular.ttf	12	12	1	13	-	c	0.8	90	oam:4-	0
+1313	c15	4,5,24,40	Back	MochiyPopOne-Regular.ttf	12	28	17	29	-	c	0.8	90	oam:4-	0
+1313	c16	4,5,24,40	OK	MochiyPopOne-Regular.ttf	12	12	1	13	-	c	0.8	90	oam:4-	0
+1313	c17	2,5,24,40	OK	MochiyPopOne-Regular.ttf	12	12	1	13	-	c	0.8	90	oam:4-	0
+1313	c18	4,5,24,40	OK	MochiyPopOne-Regular.ttf	12	28	17	29	-	c	0.8	90	oam:4-	0
+871	s872	0,0,256,192		MochiyPopOne-Regular.ttf	12	1	-	-	15	c	1	90	-	0
+871	s872	208,8,40,176	RUMBLE	MochiyPopOne-Regular.ttf	32	1	-	-	-	c	1	90	-	0
+871	s872	16,8,40,176	RUMBLE	MochiyPopOne-Regular.ttf	32	1	-	-	-	c	1	90	-	0
+871	s872	168,8,24,112	RUMBLE	MochiyPopOne-Regular.ttf	20	1	-	-	-	c	1	90	-	0
+871	s872	96,72,24,112	RUMBLE	MochiyPopOne-Regular.ttf	20	1	-	-	-	c	1	90	-	0
+871	s872	176,128,16,64	RUMBLE	MochiyPopOne-Regular.ttf	12	1	-	-	-	c	1	90	-	0
+871	s872	128,8,16,64	RUMBLE	MochiyPopOne-Regular.ttf	12	1	-	-	-	c	1	90	-	0
+871	s872	64,8,16,64	RUMBLE	MochiyPopOne-Regular.ttf	12	1	-	-	-	c	1	90	-	0
+871	s872	64,120,16,64	RUMBLE	MochiyPopOne-Regular.ttf	12	1	-	-	-	c	1	90	-	0
+871	s872	136,96,16,64	RUMBLE	MochiyPopOne-Regular.ttf	12	1	-	-	-	c	1	90	-	0

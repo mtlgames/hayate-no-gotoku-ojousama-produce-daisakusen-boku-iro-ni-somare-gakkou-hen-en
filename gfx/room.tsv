@@ -1,25 +1,25 @@
 ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
-1103	c2	14,60,16,79	 	MochiyPopOne-Regular.ttf	8	0	-	-	1	c	1	90	-	0
+1103	c2	14,43,16,96	 	MochiyPopOne-Regular.ttf	8	0	-	-	row:1	c	1	90	-	0
 1103	c2	14,60,16,79	Nagi's Room	MochiyPopOne-Regular.ttf	12	7	-	-	-	c	0.85	90	-	0
-1103	c3	14,56,16,91	 	MochiyPopOne-Regular.ttf	8	0	-	-	1	c	1	90	-	0
+1103	c3	14,43,16,104	 	MochiyPopOne-Regular.ttf	8	0	-	-	row:1	c	1	90	-	0
 1103	c3	14,56,16,91	Maria's Room	MochiyPopOne-Regular.ttf	12	7	-	-	-	c	0.9	90	-	0
-1103	c4	14,56,16,98	 	MochiyPopOne-Regular.ttf	8	0	-	-	1	c	1	90	-	0
+1103	c4	14,43,16,111	 	MochiyPopOne-Regular.ttf	8	0	-	-	row:1	c	1	90	-	0
 1103	c4	14,56,16,98	Hinagiku's Room	MochiyPopOne-Regular.ttf	12	7	-	-	-	c	0.8	90	-	0
-1103	c5	14,60,16,79	 	MochiyPopOne-Regular.ttf	8	0	-	-	1	c	1	90	-	0
+1103	c5	14,43,16,96	 	MochiyPopOne-Regular.ttf	8	0	-	-	row:1	c	1	90	-	0
 1103	c5	14,60,16,79	Sakuya's Room	MochiyPopOne-Regular.ttf	11	7	-	-	-	c	0.74	90	-	0
-1103	c6	14,60,16,79	 	MochiyPopOne-Regular.ttf	8	0	-	-	1	c	1	90	-	0
+1103	c6	14,43,16,96	 	MochiyPopOne-Regular.ttf	8	0	-	-	row:1	c	1	90	-	0
 1103	c6	14,60,16,79	Isumi's Room	MochiyPopOne-Regular.ttf	12	7	-	-	-	c	0.81	90	-	0
-1103	c7	14,60,16,79	 	MochiyPopOne-Regular.ttf	8	0	-	-	1	c	1	90	-	0
+1103	c7	14,43,16,96	 	MochiyPopOne-Regular.ttf	8	0	-	-	row:1	c	1	90	-	0
 1103	c7	14,60,16,79	Saki's Room	MochiyPopOne-Regular.ttf	12	7	-	-	-	c	0.86	90	-	0
-1103	c8	14,56,16,91	 	MochiyPopOne-Regular.ttf	8	0	-	-	1	c	1	90	-	0
+1103	c8	14,43,16,104	 	MochiyPopOne-Regular.ttf	8	0	-	-	row:1	c	1	90	-	0
 1103	c8	14,56,16,91	Wataru's Room	MochiyPopOne-Regular.ttf	12	7	-	-	-	c	0.81	90	-	0
-1103	c9	14,68,16,63	 	MochiyPopOne-Regular.ttf	8	0	-	-	1	c	1	90	-	0
+1103	c9	14,43,16,88	 	MochiyPopOne-Regular.ttf	8	0	-	-	row:1	c	1	90	-	0
 1103	c9	14,68,16,63	Ayumu's Room	MochiyPopOne-Regular.ttf	8	7	-	-	-	c	0.79	90	-	0
-1103	c10	14,68,16,63	 	MochiyPopOne-Regular.ttf	8	0	-	-	1	c	1	90	-	0
+1103	c10	14,43,16,88	 	MochiyPopOne-Regular.ttf	8	0	-	-	row:1	c	1	90	-	0
 1103	c10	14,68,16,63	Izumi's Room	MochiyPopOne-Regular.ttf	10	7	-	-	-	c	0.76	90	-	0
-1103	c11	14,76,16,48	 	MochiyPopOne-Regular.ttf	8	0	-	-	1	c	1	90	-	0
+1103	c11	14,43,16,81	 	MochiyPopOne-Regular.ttf	8	0	-	-	row:1	c	1	90	-	0
 1103	c11	14,76,16,48	Duty Room	MochiyPopOne-Regular.ttf	9	7	-	-	-	c	0.75	90	-	0
-1103	c12	14,61,16,78	 	MochiyPopOne-Regular.ttf	8	0	-	-	1	c	1	90	-	0
+1103	c12	14,43,16,96	 	MochiyPopOne-Regular.ttf	8	0	-	-	row:1	c	1	90	-	0
 1103	c12	14,61,16,78	Attic Room	MochiyPopOne-Regular.ttf	12	7	-	-	-	c	0.93	90	-	0
 1104	c0	0,0,16,80	Nagi	MochiyPopOne-Regular.ttf	10	1	6	7	0	c	1	90	-	0
 1104	c1	0,0,16,48	Maria	MochiyPopOne-Regular.ttf	10	1	6	7	0	c	1	90	-	0

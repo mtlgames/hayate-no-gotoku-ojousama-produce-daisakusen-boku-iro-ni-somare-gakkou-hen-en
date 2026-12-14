@@ -242,3 +242,5 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 635	s636	57,209,6,138	contest! Little friends, big	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
 635	s636	49,209,5,135	friends - everyone gather	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
 635	s636	41,209,5,143	beneath the Legendary Tree!	Silkscreen-Regular.ttf	8	1	-	-	-	l	1	90	-	0
+615	c0	5,34,18,94	Ojousama Contest	MochiyPopOne-Regular.ttf	10	193	207	193	0	c	0.7	90	-	0
+615	c1	0,0,17,94	Champion!	MochiyPopOne-Regular.ttf	10	193	207	193	0	c	0.85	90	-	0
