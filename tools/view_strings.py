@@ -17,12 +17,29 @@ from skill import SCRIPTS
 
 def catalog(rom):
     orig = NintendoDSRom.fromFile("rom/hayate.nds")
+    # build.py lists the lines it split into extra boxes: their literals follow the first one.
+    extra = {}
+    side = Path("build/extra_boxes.tsv")
+    if side.is_file():
+        for line in side.read_text("utf8").splitlines():
+            key, n, named = line.split("\t")
+            extra[key] = (int(n), named == "1")
     for i in range(2487, 2684):
         data = rom.files[i]
-        for (kind, old), (actual, pos) in zip(literals(i, orig.files[i]), literals(i, data), strict=True):
+        new = iter(literals(i, data))
+        for kind, old in literals(i, orig.files[i]):
+            key = f"{i}:{old:04X}"
+            actual, pos = next(new)
             assert kind == actual
             assert data[pos] == 92 and data[pos+1] >= 4
-            yield f"{i}:{old:04X}", (kind, bytes(data[pos+2:pos+data[pos+1]-2]))
+            yield key, (kind, bytes(data[pos+2:pos+data[pos+1]-2]))
+            n, named = extra.get(key, (0, False))
+            for page in range(2, n+2):
+                if named:
+                    assert next(new)[0] == "speaker"
+                actual, pos = next(new)
+                yield f"{key}#{page}", (actual, bytes(data[pos+2:pos+data[pos+1]-2]))
+        assert next(new, None) is None, f"file {i}: literals left over (stale build/extra_boxes.tsv?)"
     for row in menus(orig.arm9, "en"):
         if row["status"] == "data":
             continue
@@ -52,7 +69,10 @@ def torture():
             "ascii": ("line", b"@n".join(insert.literal(chars[i:i+25]) for i in range(0, 75, 25))),
             "symbols": ("line", insert.literal(chars[75:])),
             "edge": ("line", b"@n".join([b"1234567890"*3]*3)),
-            "wrap": ("line", b"W"*35+b"abcdef")}
+            "wrap": ("line", b"W"*35+b"abcdef"),
+            # Upper @N and a fourth row: does either open a new page?
+            "page": ("line", b"Row one@nRow two@nRow three@NNext row one@nNext row two"),
+            "rows4": ("line", b"Row one@nRow two@nRow three@nRow four@nRow five")}
 
 
 def main():

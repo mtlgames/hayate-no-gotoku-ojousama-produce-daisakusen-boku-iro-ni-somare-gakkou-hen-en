@@ -1,0 +1,20 @@
+[
+{"id": "2677:0104", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2677:0112", "box": "dialogue", "jp": "借りてきたビデオは、装備を@nしている時だけコンテストで@n使用できます。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2677:0164", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2677:0172", "box": "dialogue", "jp": "その数は、最高で５本まで。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2677:01C8", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2677:01D6", "box": "dialogue", "jp": "ビデオは自動で『スロット』に@n装備されますが、５本以上@n借りてしまっている場合、", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2677:0232", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2677:0240", "box": "dialogue", "jp": "使いたいビデオが『スロット』に入ってない時は、その中のものと入れ替える必要があります。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2677:02A2", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2677:02B0", "box": "dialogue", "jp": "まずは、『スロット』から@n交換したいビデオを@n選択します。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2677:030E", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2677:031C", "box": "dialogue", "jp": "そして、借りてきたビデオの@n一覧から、セットしたいビデオを選んで、決定します。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2677:038E", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2677:039C", "box": "dialogue", "jp": "これで新しいビデオを@nセットすることができます。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2677:03D8", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2677:03E6", "box": "dialogue", "jp": "コンテストで勝利するためには@nライバル達の力量を見極めて、", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2677:042C", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2677:043A", "box": "dialogue", "jp": "対戦時に有利になれそうなものをセットしておくのがコツですね。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"}
+]

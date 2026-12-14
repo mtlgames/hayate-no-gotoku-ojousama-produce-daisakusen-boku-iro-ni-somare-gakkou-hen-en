@@ -1,0 +1,12 @@
+[
+{"id": "2678:0104", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2678:0112", "box": "dialogue", "jp": "ここでは、現在のお嬢様の実力がどれくらいなのかが分かるようになっているんですよ。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2678:01A4", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2678:01B2", "box": "dialogue", "jp": "左画面にはお嬢様の属性や@n現在いるファンの数、", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2678:0204", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2678:0212", "box": "dialogue", "jp": "右画面にはパラメーターの高さや現在のコーディネイトについての情報が表示されています。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2678:0272", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2678:0280", "box": "dialogue", "jp": "パラメーターは高ければ@n高いほど、コンテストにおいて@n強い力を発揮するでしょう。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2678:02F4", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2678:0302", "box": "dialogue", "jp": "コンテストで勝つためには、@n自己管理は徹底的に…です！", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"}
+]

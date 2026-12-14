@@ -1,0 +1,10 @@
+[
+{"id": "2673:0122", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2673:0130", "box": "dialogue", "jp": "お疲れ様でした。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2673:014C", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2673:015A", "box": "dialogue", "jp": "レンタルしたビデオは、@n自動的にお嬢様に@nセットアップされます。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2673:01A6", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2673:01B4", "box": "dialogue", "jp": "たくさんビデオを借りた場合、@nコンテストで使うものを@n選ばないといけません。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2673:0226", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2673:0234", "box": "dialogue", "jp": "その詳細については@n『アピールセットアップ』の@nところでおいおいお話しします。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"}
+]

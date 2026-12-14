@@ -1,0 +1,6 @@
+[
+{"id": "2675:012A", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
+{"id": "2675:0142", "box": "dialogue", "jp": "発売日に買ってくれたのね。@n嬉しいわ。", "en": "", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2675:0184", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
+{"id": "2675:019C", "box": "dialogue", "jp": "ホワイトデーのお返しにくれた@nこの衣装も……@nちょっと恥ずかしいけど……", "en": "", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
+]

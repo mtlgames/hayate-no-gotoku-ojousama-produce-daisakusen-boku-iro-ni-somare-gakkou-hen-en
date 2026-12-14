@@ -1,0 +1,20 @@
+[
+{"id": "2564:012D", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
+{"id": "2564:0147", "box": "dialogue", "jp": "お嬢様コンテストも@nもう終わりか～。@n長かったなぁ～っ。", "en": "", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2564:0197", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
+{"id": "2564:01B9", "box": "dialogue", "jp": "いろいろあって大変だったけど@n……でも、@nすっごく楽しかった！", "en": "", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2564:0209", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
+{"id": "2564:0223", "box": "dialogue", "jp": "何ていうか、毎日が充実して@n過ごせたっていうのかな？@nやり甲斐があった、っていうか。", "en": "", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2564:0283", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
+{"id": "2564:029D", "box": "dialogue", "jp": "我が青春に一片の悔い無し！@nって感じかな？", "en": "", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2564:02DF", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
+{"id": "2564:02F1", "box": "dialogue", "jp": "でも……終わっちゃうのは@nちょっと寂しいかな。", "en": "", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2564:0337", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
+{"id": "2564:0351", "box": "dialogue", "jp": "……君には、いろいろと@n助けてもらったよね。@nどうもありがとう……。", "en": "", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2564:03AD", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
+{"id": "2564:03CF", "box": "dialogue", "jp": "……君が執事でいてくれるのも@n今日で最後なんだよね……。", "en": "", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2564:0425", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
+{"id": "2564:043F", "box": "dialogue", "jp": "最後だから……@n今日は、一緒に帰ってくれる？", "en": "", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2564:0483", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
+{"id": "2564:049D", "box": "dialogue", "jp": "うん……。@nそれじゃ、帰ろっか。", "en": "", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"}
+]

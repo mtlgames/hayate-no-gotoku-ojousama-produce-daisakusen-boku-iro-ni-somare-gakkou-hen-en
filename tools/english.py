@@ -1,0 +1,75 @@
+"""Insert the English from script/ (laid out by tools/textfit.py) into the unpacked ROM.
+
+Rows without English keep their original bytes, so a partial translation builds and boots.
+"""
+import json
+from pathlib import Path
+
+import insert
+import markers
+import textfit
+from extract import verify
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / "work/extract"
+SCRIPT = ROOT / "script"
+
+
+def english():
+    out = {}
+    for path in SCRIPT.glob("*.json"):
+        for e in json.loads(path.read_text("utf8")):
+            if e["en"]:
+                out[e["id"]] = e
+    return out
+
+
+def apply(rom):
+    tl = english()
+    insert.fonts(rom)
+    stats = {"rows": 0, "boxes": 0}
+    extra = []
+    for path in sorted(SOURCE.glob("*.json")):
+        bank = path.stem.split("_")[0]
+        data = rom.arm9 if bank == "arm" else rom.iconBanner if bank == "banner" else rom.files[int(bank)]
+        rows = json.loads(path.read_text("utf8"))
+        verify(data, rows)
+        replacements = []
+        name = None  # the speaker literal last set in this file: re-sent before each extra box
+        for r in rows:
+            e = tl.get(r["id"])
+            if r.get("status") == "data" or markers.group(r) == "data":
+                continue
+            if bank == "banner":
+                if e:
+                    text = "\n".join(row for row in textfit.layout(e["en"], "banner")[0])
+                    replacements.append((r, text.encode("utf-16le")))
+                continue
+            if bank == "arm":
+                if e:
+                    replacements.append((r, textfit.encode_arm(e["en"], e["box"])))
+                continue
+            pos = insert.offset(r)
+            if e:
+                raw = textfit.encode_script(e["en"], e["box"])
+                stats["boxes"] += len(raw) - 1
+            else:
+                raw = data[pos+2:pos+data[pos+1]-2]
+            if r["box"] == "speaker":
+                name = raw[0] if isinstance(raw, list) else raw
+            elif r["box"] == "line" and isinstance(raw, list) and len(raw) > 1:
+                raw = (raw, name if r.get("speaker") else None)
+                extra.append(f"{r['id']}\t{len(raw[0])-1}\t{int(bool(raw[1]))}\n")
+            replacements.append((r, raw))
+        stats["rows"] += sum(1 for r, _ in replacements if r["id"] in tl)
+        if bank == "arm":
+            if replacements:
+                rom.arm9 = insert.menus(data, replacements)
+        elif bank == "banner":
+            if replacements:
+                rom.iconBanner = insert.banner(data, replacements)
+        else:
+            rom.files[int(bank)] = insert.scenario(int(bank), data, replacements)
+    (ROOT / "build").mkdir(exist_ok=True)
+    (ROOT / "build/extra_boxes.tsv").write_text("".join(extra), "utf8")  # read by tools/view_strings.py
+    print(f"{stats['rows']} English rows inserted, {stats['boxes']} extra boxes")

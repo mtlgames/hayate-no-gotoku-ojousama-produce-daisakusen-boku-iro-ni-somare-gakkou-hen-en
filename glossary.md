@@ -1,29 +1,84 @@
 # Glossary - Hayate no Gotoku! Ojousama Produce Daisakusen - Boku Iro ni Somare! Gakkou Hen
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
+Names follow the official English release (Viz Media, "Hayate the Combat Butler") per D2.
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: kept, hyphenated (Hayate-kun, Nagi-ojousama). Name order: Western (given name first).
-- Romanisation source: official English (licensed manga/anime) where it exists, else an earlier fan patch, else Hepburn without macrons.
+- Honorifics: kept, hyphenated (Hayate-kun, Nagi-ojousama, Hina-chan, Maria-san). Name order: Western (given name first).
+- Romanisation source: official English (Viz manga/anime) where it exists, else an earlier fan patch, else Hepburn without macrons.
 - Credits: English.
-- Register / flavour: keep light JP flavour (honorifics, comedy beats). Sound effects: *Slam!*.
+- Register / flavour: keep light JP flavour (honorifics, comedy beats). Sound effects in asterisks: *Slam!*.
 - Abbreviations: full names and terms everywhere, prefer engine changes over shortening.
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
-- <voice notes per character, or point to docs/style-reference.md>
+- Punctuation map: 「」 -> "...", 『』 -> '...' (titles: plain), …… / … -> "...", ！？ -> ?!, ～ -> ~ (sparingly), ♪ ★ ☆ kept (they cost 2 cells).
+- お嬢様 after a name: "-ojousama" (Nagi-ojousama, @j-ojousama). Bare お嬢様 as a form of address (Hayate, butlers, maids): "Ojousama". お嬢様 as a common noun (the heroine you produce, "a young lady"): "young lady" or "ojousama" when it is the game's title term, e.g. "the Ojousama Contest".
+- Only ASCII plus ♪ ★ ☆. No literal @ { } % & in English: those are game codes.
+- Voices: see docs/style-reference.md.
 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| ハヤテ | Hayate | 14 | Hayate Ayasaki, Nagi's butler. Speaks politely (desu/masu), self-deprecating | |
+| 綾崎ハヤテ | Hayate Ayasaki | | | |
+| ハーマイオニー | Hermione | 14 | Hayate cross-dressed as a lady (his alias); a producible heroine | Herumione, Hermaioni |
+| 綾崎ハーマイオニー | Hermione Ayasaki | 16 | | |
+| ナギ | Nagi | 14 | Nagi Sanzenin, 13, rich otaku shut-in; haughty "da/no da" speech | |
+| 三千院ナギ | Nagi Sanzenin | 16 | | Sanzen-in |
+| マリア | Maria | 14 | Sanzenin head maid, 17; gentle, teasing, polite | |
+| ヒナギク | Hinagiku | 14 | Hinagiku Katsura, Student Council President; firm, honest | |
+| ヒナ | Hina | | Hinagiku's nickname | |
+| 桂ヒナギク | Hinagiku Katsura | 16 | | |
+| 雪路 | Yukiji | 14 | Yukiji Katsura, Hinagiku's older sister, teacher; broke, loves alcohol | |
+| 桂雪路 | Yukiji Katsura | 16 | | |
+| 歩 | Ayumu | 14 | Ayumu Nishizawa, ordinary girl with a crush on Hayate; casual, "~kana" | |
+| 西沢歩 | Ayumu Nishizawa | 16 | | |
+| 泉 | Izumi | 14 | Izumi Segawa, airheaded classmate; cutesy "~nano da!" | |
+| 瀬川泉 | Izumi Segawa | 16 | | |
+| 咲夜 | Sakuya | 14 | Sakuya Aizawa, Nagi's cousin, Kansai dialect comedian (ウチ = "I") | |
+| 愛沢咲夜 | Sakuya Aizawa | 16 | | |
+| 伊澄 | Isumi | 14 | Isumi Saginomiya, shrine maiden, quiet, polite, directionally hopeless | Izumi (that's Segawa) |
+| 鷺ノ宮伊澄 | Isumi Saginomiya | 16 | | |
+| ワタル | Wataru | 14 | Wataru Tachibana, Nagi's fiancé, rough boy speech (オレ) | |
+| 橘ワタル | Wataru Tachibana | 16 | | |
+| サキ | Saki | 14 | Saki Kijima, Wataru's clumsy maid; polite | |
+| 貴嶋サキ | Saki Kijima | 16 | | |
+| 伝説の樹 | Legendary Tree | 14 | Talking tree, hint giver | |
+| ？？？ | ??? | 14 | | |
+| ミキ | Miki | | Miki Hanabishi | |
+| 美希 | Miki | | Miki Hanabishi | |
+| 理沙 | Risa | | Risa Asakaze | |
+| クラウス | Klaus | | Sanzenin butler chief | |
+| タマ | Tama | | Nagi's white tiger "cat" | |
+| シラヌイ | Shiranui | | Kitten | |
+| マヤ | Maya | | | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 白皇学院 | Hakuo Academy | | | Hakuoh |
+| 三千院家 | Sanzenin family / Sanzenin mansion | | | |
+| ナギナギランド | Naginagi Land | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| お嬢様コンテスト | Ojousama Contest | | | Lady Contest |
+| お嬢様プロデュース大作戦 | Operation Ojousama Produce | | the game's title | |
+| ボク色にそまれっ | Take On My Colors | | title subtitle (ボク色にそまれっ！ -> Take On My Colors!) | |
+| ハムスター | Hamster | | Nagi's nickname for Ayumu (capitalised as a name) | |
+| いいんちょさん / 委員長 | Class Rep | | Izumi, the class representative; いいんちょさん -> Class Rep | |
+| ツンデレ | tsundere | | | |
+| 伝説の樹 | Legendary Tree | | grants the contest winner's wish | |
+| パトス / Ｐａｔｈｏｓ | Pathos | | a stat carried over from the first game | |
+| 執事 | butler | | | |
+| メイド | maid | | | |
+| 生徒会長 | Student Council President | | | |
+| プロデュース | produce | | the game's verb: you produce a young lady | |
+| プロデュースコマンド | Produce Command | | | |
+| アピール | appeal | | contest action | |
+| ファン | fans | | | |
+| 観客 | audience | | | |
 
 ## Decisions from earlier batches
 - <batch> <JP> -> <EN> (reason)

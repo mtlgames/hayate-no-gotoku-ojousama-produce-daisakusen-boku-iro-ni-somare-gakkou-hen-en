@@ -47,12 +47,29 @@ def scenario(i, data, replacements):
     out = bytearray()
     starts, deltas = [], [0]
     end = 0
+    expect = []
     for row, raw in replacements:
         pos = offset(row)
         assert end <= pos and data[pos] == 92
-        assert len(raw) <= 251 and 0 not in raw, row["id"]
         out.extend(data[end:pos])
-        out.extend(bytes([92, len(raw)+4])+raw+b"\0\0")
+        # A list is one box per item: each further box is "wait for touch" (26 06 24 00, which follows
+        # 14,948 of 15,348 original lines), the speaker command again (26 3E 24 01 + name literal; the
+        # wait clears the name plate) when there is one, then a new line command (26 3C 24 01).
+        speaker = None
+        if isinstance(raw, tuple):
+            raw, speaker = raw
+        for k, page in enumerate(raw if isinstance(raw, list) else [raw]):
+            assert len(page) <= 251 and 0 not in page, row["id"]
+            if k:
+                assert row["box"] == "line"
+                out.extend(b"&\x06$\x00")
+                if speaker:
+                    out.extend(b"&>$\x01")
+                    expect.append(("speaker", len(out)))
+                    out.extend(bytes([92, len(speaker)+4])+speaker+b"\0\0")
+                out.extend(b"&<$\x01")
+            expect.append((row["box"], len(out)))
+            out.extend(bytes([92, len(page)+4])+page+b"\0\0")
         end = pos+data[pos+1]
         starts.append(pos)
         deltas.append(len(out)-end)
@@ -67,7 +84,7 @@ def scenario(i, data, replacements):
         target = u32(data, pos)
         assert data[target] == out[move(target)] == 35
         struct.pack_into("<I", out, move(pos), move(target))
-    assert list(literals(i, out)) == [(r["box"], move(offset(r))) for r, _ in replacements]
+    assert list(literals(i, out)) == expect
     return bytes(out).ljust((len(out)+15) & ~15, b"\0")
 
 

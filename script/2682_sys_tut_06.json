@@ -1,0 +1,20 @@
+[
+{"id": "2682:0104", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2682:0112", "box": "dialogue", "jp": "さあ、土曜日は@nお出かけの日ですよ！", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2682:0142", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2682:0150", "box": "dialogue", "jp": "お嬢様コンテストは、毎週@n日曜日に開催されます。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2682:018C", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2682:019A", "box": "dialogue", "jp": "なので、本日はその準備を@n整えるため、お嬢様と一緒に@n街に行ってみましょうか。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2682:0218", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2682:0226", "box": "dialogue", "jp": "『街へ』をタッチすると、@n街中に到着します。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2682:0288", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2682:0296", "box": "dialogue", "jp": "街では、お嬢様コンテストで@n勝つために役立ちそうなものを@n探してみたり、", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2682:02EA", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2682:02F8", "box": "dialogue", "jp": "情報収集のために、様々な場所を周ると良いでしょう。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2682:0336", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2682:0344", "box": "dialogue", "jp": "たまには公園でお嬢様と@nデートを楽しんだり、", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2682:037C", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2682:038A", "box": "dialogue", "jp": "ミニゲームをプレイして@n息抜きをしてみるのも@nよろしいのではないでしょうか？", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2682:03E2", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
+{"id": "2682:03F0", "box": "dialogue", "jp": "ただし、１日に許されている@n行動回数は３回までですので@nよく考えて選んで下さいね。", "en": "", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"}
+]

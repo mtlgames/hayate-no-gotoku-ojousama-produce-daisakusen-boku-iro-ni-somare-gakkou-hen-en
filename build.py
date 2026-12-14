@@ -21,10 +21,13 @@ ORIG = ROOT / "rom/hayate.nds"
 OUT = ROOT / "build/hayate_en.nds"
 
 
-def build(orig_bytes, markers=False):
+def build(orig_bytes, mode="english"):
     rom = ndspy.rom.NintendoDSRom(orig_bytes)
-    if markers:
+    if mode == "markers":
         from markers import apply
+        apply(rom)
+    elif mode == "english":
+        from english import apply
         apply(rom)
     return ndsrom.save(rom, orig_bytes)
 
@@ -32,10 +35,11 @@ def build(orig_bytes, markers=False):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--markers", action="store_true", help="local engine and width test")
+    parser.add_argument("--identity", action="store_true", help="unpack and repack with no edits")
     args = parser.parse_args()
     check_rom.check()
     orig = ORIG.read_bytes()
-    out = build(orig, args.markers)
+    out = build(orig, "markers" if args.markers else "identity" if args.identity else "english")
     assert len(out) == len(orig)
     OUT.parent.mkdir(exist_ok=True)
     # scene_states --resume also checks mtime. A byte-identical rebuild

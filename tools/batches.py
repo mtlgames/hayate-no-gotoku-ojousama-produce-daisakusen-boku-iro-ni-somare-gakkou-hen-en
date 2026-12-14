@@ -37,12 +37,17 @@ JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
-TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
-FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
-VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
+sys.path.append(str(ROOT / "tools"))
+import textfit  # noqa: E402  widths, wrapping and paging shared with build.py
+
+TOKEN = textfit.TOKEN  # control codes and placeholders; must survive translation
+FREE = {"@n", "@N", "{lf}", "{page}"}  # layout codes the English may place freely
+VARIABLE = r"(?:@[jJpt12l]|%[0-9]*d)"  # a name or number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
-NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
+HONORIFICS = {"さん": "-san", "くん": "-kun", "君": "-kun", "ちゃん": "-chan", "お嬢様": "-ojousama",
+              "先生": "-sensei", "先輩": "-senpai"}
+NEWLINE = "@n"  # how the script writes a line break inside en; translators usually leave wrapping to textfit
+NOPAD = {"choice"}  # JP pads these with ideographic spaces for its own layout; English needs none
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
 LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
@@ -95,8 +100,9 @@ def dialect(path):
 
 
 def write_doc(path, doc):
-    if path.suffix == ".json":
-        path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    if path.suffix == ".json":  # one entry per line, as tools/script_tool.py writes it
+        body = ",\n".join(json.dumps(e, ensure_ascii=False) for e in doc)
+        path.write_text("[\n" + body + "\n]\n", encoding="utf-8", newline="\n")
         return
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, doc["fields"], lineterminator="\n", **dialect(path))
@@ -107,6 +113,8 @@ def write_doc(path, doc):
 def needs_english(entry):
     """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
     already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
+    if "same" in entry or entry.get("box") == "speaker":  # copied / filled by tools/script_tool.py sync
+        return False
     return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
 
 
@@ -127,21 +135,18 @@ def limit_label(entry):
     return f"{entry['max']}" if entry.get("max") else ""
 
 
-def lines(en):
-    """The English as the box shows it, one string per line."""
-    return TOKEN.sub("", en.replace(NEWLINE, "\n")).split("\n")
+def lines(en, box="dialogue"):
+    """The English as the box shows it, one string per line (textfit wraps and pages it)."""
+    return [TOKEN.sub("", row) for page in textfit.layout(en, box) for row in page]
 
 
 def width(line, entry):
-    """One line's width: replace with pixel widths from the measured font for VWF text (per entry["box"])."""
-    return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
+    return textfit.cells(line, entry.get("box", "dialogue"))
 
 
 def width_problems(entry, en):
-    """Over the box's real limit; add lines per page here when boxes have a page limit."""
-    if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
-        return [f"over the {entry['max']} limit"]
-    return []
+    """Rows, cells, boxes and font, exactly as build.py lays the line out."""
+    return textfit.problems(en, entry.get("box", "dialogue"), entry.get("jp", ""))
 
 
 def story(synopsis):
@@ -169,7 +174,7 @@ def encodable(char):
     if _glyphs is None:
         _glyphs = {line.split("=", 1)[1] for t in TABLES for line in (ROOT / t).read_text(encoding="utf-8").splitlines()
                    if "=" in line and not line.startswith("#")}
-    return " " <= char <= "~" or char in _glyphs
+    return " " <= char <= "~" or char in textfit.WIDE
 # ---- end of ADAPTER ----
 
 
@@ -221,7 +226,7 @@ def problems(entry, en, terms):
     padded = [TOKEN.sub(lambda m: " " if m[0] in PADS else m[0], t) for t in (jp, en)]
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job
     for side, cut, (j, e) in (("leading", str.lstrip, padded), ("trailing", str.rstrip, (jp, en))):
-        if cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
+        if cut(j, BLANK) != j and cut(e, BLANK) == e and entry.get("box") not in NOPAD:  # a pad the layout needs was lost; an added one centres
             out.append(f"{side} blank differs from the JP")
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
