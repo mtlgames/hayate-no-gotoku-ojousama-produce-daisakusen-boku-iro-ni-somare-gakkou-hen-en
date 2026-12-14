@@ -1,6 +1,6 @@
-# <Game title> English translation
+# Hayate no Gotoku! Ojousama Produce Daisakusen - Boku Iro ni Somare! Gakkou Hen English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
+Unofficial English fan translation of **Hayate no Gotoku! Ojousama Produce Daisakusen - Boku Iro ni Somare! Gakkou Hen** (Nintendo DS, Konami, 2008): the source text and tools
 that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
@@ -40,11 +40,13 @@ Known issues: <none known / see [Issues](../../issues)>.
 Needs Python 3.12+ and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
+git clone https://github.com/mtlgames/hayate-no-gotoku-ojousama-produce-daisakusen-boku-iro-ni-somare-gakkou-hen-en
+cd hayate-no-gotoku-ojousama-produce-daisakusen-boku-iro-ni-somare-gakkou-hen-en
+git config core.hooksPath tools/hooks
+# copy your dump to: rom/hayate.nds  (game code YHQJ)
+#   (67108864 bytes, SHA-1 e064c4d998f4096727a21a5ce2fa59ec65670523; the build refuses any other dump, see rom.sha1)
+pip install ndspy pytest
+python -X utf8 build.py                                # -> build/hayate_en.nds
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
@@ -56,8 +58,8 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
+Tools and English translation: MIT. The original Japanese text in `script/` is Konami's and is included only so
+the translation can be checked against it. Hayate no Gotoku! is (c) Kenjiro Hata / Shogakukan, the game (c) Konami Digital Entertainment; this project is not affiliated with them.
 Do not share patched ROMs.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.

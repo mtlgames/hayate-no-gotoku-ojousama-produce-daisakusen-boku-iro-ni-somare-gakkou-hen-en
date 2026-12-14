@@ -1,13 +1,13 @@
-# Glossary - <Game title>
+# Glossary - Hayate no Gotoku! Ojousama Produce Daisakusen - Boku Iro ni Somare! Gakkou Hen
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: <kept, hyphenated (Johannes-san) | dropped>. Name order: <JP | Western>.
-- Romanisation source: <official art / anime / Hepburn>.
-- Credits: <stay kanji | English>.
-- Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
-- Abbreviations: <default: full names and terms everywhere, prefer engine changes over shortening>.
+- Honorifics: kept, hyphenated (Hayate-kun, Nagi-ojousama). Name order: Western (given name first).
+- Romanisation source: official English (licensed manga/anime) where it exists, else an earlier fan patch, else Hepburn without macrons.
+- Credits: English.
+- Register / flavour: keep light JP flavour (honorifics, comedy beats). Sound effects: *Slam!*.
+- Abbreviations: full names and terms everywhere, prefer engine changes over shortening.
 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
