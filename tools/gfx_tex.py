@@ -155,15 +155,20 @@ def patched(rom, fid, name, png):
     return f[:off] + data + f[off + ln:]
 
 
-def apply(rom):
+def apply(rom, writes=None):
     """build.py: write every gfx/out/tex/<file>_<texture>.png back into its model file."""
     n = 0
     for p in sorted(OUTDIR.glob("*.png")):
         fid, name = p.stem.split("_", 1)
         fid = int(fid)
-        before = len(rom.files[fid])
-        rom.files[fid] = patched(rom, fid, name, p)
-        assert len(rom.files[fid]) == before
+        orig = bytes(rom.files[fid])
+        new = patched(rom, fid, name, p)
+        assert len(new) == len(orig)
+        if writes is not None:
+            texs, _ = locate(orig)
+            off, ln, _ = texs[name]
+            writes.setdefault(f"tex:{fid}", []).append((off, orig[off:off + ln], new[off:off + ln], f"tex:{fid}:{name}"))
+        rom.files[fid] = new
         n += 1
     if n:
         print(f"{n} model textures re-imported")

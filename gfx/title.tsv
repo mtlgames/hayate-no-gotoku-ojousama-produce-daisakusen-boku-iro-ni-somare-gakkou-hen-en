@@ -17,3 +17,4 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1365	c20	9,5,16,38	OK	MochiyPopOne-Regular.ttf	13	8	1	12	5	c	1	90	-	0
 1365	c21	9,5,16,38	OK	MochiyPopOne-Regular.ttf	13	24	17	28	21	c	1	90	-	0
 1365	c22	7,5,16,38	OK	MochiyPopOne-Regular.ttf	13	8	1	12	5	c	1	90	-	0
+1365	c24	0,0,40,128	TITLE  MENU	MochiyPopOne-Regular.ttf	14	8	1	12	0	c	1	90	-	0

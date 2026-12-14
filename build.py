@@ -21,20 +21,40 @@ ORIG = ROOT / "rom/hayate.nds"
 OUT = ROOT / "build/hayate_en.nds"
 
 
-def build(orig_bytes, mode="english"):
+def write_log(writes, path):
+    """Save per-component write log in romdiff --writes compatible fields: component<TAB>OFFSET ORIG NEW writer."""
+    lines = []
+    for comp in sorted(writes):
+        if comp.endswith(":literals"):
+            continue
+        for off, want_orig, want_new, by in writes[comp]:
+            lines.append(f"{comp}\t{off:X} {want_orig.hex()} {want_new.hex()} {by}\n")
+    Path(path).write_text("".join(lines), "utf8", newline="\n")
+
+
+def build(orig_bytes, mode="english", out_dir=None, writes=None):
     rom = ndspy.rom.NintendoDSRom(orig_bytes)
     if mode == "markers":
         from markers import apply
         apply(rom)
     elif mode == "english":
         from english import apply
-        apply(rom)
+        apply(rom, out_dir=out_dir, writes=writes)
         import gfx_vtr  # noqa: F401  (wraps gfx.apply: installs the repacked vtr NCERs, gfx/out/vtr/*.ncer)
         import gfx
         gfx.apply(rom)  # redrawn graphics text under gfx/out/
         import gfx_tex
-        gfx_tex.apply(rom)  # TEX0 model textures under gfx/out/tex/
-    return ndsrom.save(rom, orig_bytes)
+        gfx_tex.apply(rom, writes=writes)  # TEX0 model textures under gfx/out/tex/
+    out = ndsrom.save(rom, orig_bytes)
+    if writes is not None and mode == "english":
+        hdr = []
+        for off, ln, name in ((0x2C, 4, "arm9_size"), (0x30, 4, "arm7_off"), (0x40, 4, "fnt_off"),
+                              (0x48, 4, "fat_off"), (0x68, 4, "icon_off"), (0x80, 4, "used_size"),
+                              (0x15E, 2, "hdr_crc")):
+            if orig_bytes[off:off + ln] != out[off:off + ln]:
+                hdr.append((off, orig_bytes[off:off + ln], out[off:off + ln], f"header:{name}"))
+        writes["header"] = hdr
+    return out
 
 
 def main():
@@ -44,9 +64,13 @@ def main():
     args = parser.parse_args()
     check_rom.check()
     orig = ORIG.read_bytes()
-    out = build(orig, "markers" if args.markers else "identity" if args.identity else "english")
+    mode = "markers" if args.markers else "identity" if args.identity else "english"
+    writes = {} if mode == "english" else None
+    out = build(orig, mode, writes=writes)
     assert len(out) == len(orig)
     OUT.parent.mkdir(exist_ok=True)
+    if writes is not None:
+        write_log(writes, OUT.parent / "writes.tsv")
     # scene_states --resume also checks mtime. A byte-identical rebuild
     # should preserve the eligibility of hash-verified state proofs.
     if OUT.is_file() and OUT.read_bytes() == out:

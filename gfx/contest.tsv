@@ -101,7 +101,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 655	c5	9,3,20,42	OK	MochiyPopOne-Regular.ttf	12	8	1	12	-	c	1	90	under	0
 655	c3	9,3,20,42	OK	MochiyPopOne-Regular.ttf	12	24	17	28	-	c	1	90	under:c5:1+own	0
 655	c2	9,3,20,42	Select	MochiyPopOne-Regular.ttf	11	8	1	12	-	c	0.86	90	under:c6+own	0
-655	c6	9,3,20,42	Select	MochiyPopOne-Regular.ttf	11	8	1	12	-	c	0.86	90	under	0
+655	c6	9,5,19,40	Select	MochiyPopOne-Regular.ttf	11	8	1	12	-	c	0.86	90	under	0
 655	c4	9,3,20,42	Select	MochiyPopOne-Regular.ttf	11	24	17	28	-	c	0.86	90	under:c6:1+own	0
 655	c7	9,3,20,42	Yes	MochiyPopOne-Regular.ttf	12	8	1	12	-	c	1	90	under:c11+own	0
 655	c11	9,3,20,42	Yes	MochiyPopOne-Regular.ttf	12	8	1	12	-	c	1	90	under	0

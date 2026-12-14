@@ -33,9 +33,9 @@ def _shown_en(pages, group):
     return r"\n".join(lines)
 
 
-def apply(rom):
+def apply(rom, out_dir=None, writes=None):
     tl = english()
-    insert.fonts(rom)
+    insert.fonts(rom, writes=writes)
     stats = {"rows": 0, "boxes": 0}
     extra, manifest = [], []
     for path in sorted(SOURCE.glob("*.json")):
@@ -79,14 +79,15 @@ def apply(rom):
         stats["rows"] += sum(1 for r, _ in replacements if r["id"] in tl)
         if bank == "arm":
             if replacements:
-                rom.arm9 = insert.menus(data, replacements)
+                rom.arm9 = insert.menus(data, replacements, writes=writes)
         elif bank == "banner":
             if replacements:
-                rom.iconBanner = insert.banner(data, replacements)
+                rom.iconBanner = insert.banner(data, replacements, writes=writes)
         else:
-            rom.files[int(bank)] = insert.scenario(int(bank), data, replacements)
+            rom.files[int(bank)] = insert.scenario(int(bank), data, replacements, writes=writes)
     assert stats["rows"] == len(tl), f"inserted {stats['rows']} of {len(tl)} English rows"
-    (ROOT / "build").mkdir(exist_ok=True)
-    (ROOT / "build/extra_boxes.tsv").write_text("".join(extra), "utf8", newline="\n")  # read by tools/view_strings.py
-    (ROOT / "build/text.tsv").write_text("".join(manifest), "utf8", newline="\n")  # read by scripts/boxes.py
+    dest = Path(out_dir) if out_dir is not None else ROOT / "build"
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / "extra_boxes.tsv").write_text("".join(extra), "utf8", newline="\n")  # read by tools/view_strings.py
+    (dest / "text.tsv").write_text("".join(manifest), "utf8", newline="\n")  # read by scripts/boxes.py
     print(f"{stats['rows']} English rows inserted, {stats['boxes']} extra boxes")
