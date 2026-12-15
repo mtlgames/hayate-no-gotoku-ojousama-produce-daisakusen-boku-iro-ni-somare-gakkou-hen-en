@@ -1,4 +1,6 @@
 # ncgr_part<TAB>check<TAB>why: gfx_rects.py failures reviewed on diff sheets (original | redraw | changed-outside mask), 2026-12-15
+551_s552	spill	Character Select title occupies x216-255. The strip at x212-215 y96-148 clears the former shadow beside the portrait.
+553_s554	spill	Second Character Select layout has the same shadow and portrait boundary.
 202_raw	outside	adventure: 6 px of the map-label ink; art intact
 612_c0	outside	audience: 2 px of the SWAP plate edge; art intact
 612_c1	outside	audience: 2 px of the SWAP plate edge; art intact

@@ -32,7 +32,7 @@
 {"id": "2545:0789", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2545:07A1", "box": "dialogue", "jp": "ワルツのリズムで@n相手を攻撃する@n「社交ダンス」とか……。", "en": "Something like \"Ballroom Dance,\" where you attack your opponent to a waltz rhythm...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2545:0803", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2545:081B", "box": "dialogue", "jp": "…………なによ？", "en": "......What?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2545:081B", "box": "dialogue", "jp": "…………なによ？", "en": "...What?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2545:0849", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2545:0861", "box": "dialogue", "jp": "技名がまんまですって？@nそ、そんなことないわよ！", "en": "The move name is too on the nose? I-it is not!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2545:08C1", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

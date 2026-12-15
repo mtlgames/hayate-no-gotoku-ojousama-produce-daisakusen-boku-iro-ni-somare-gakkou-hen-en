@@ -5,6 +5,7 @@ local payload = file:read("*a")
 file:close()
 local index, installed, ready = 1, false, nil
 local starts, ends = {}, {}
+local accelerated, advanced = nil, 0
 L.on_frame(function(n)
   local vm = rd(0x02149604)
   local shift = rd(0x02009d20)-0x0214f420
@@ -25,13 +26,21 @@ L.on_frame(function(n)
   end
   local thread = rd(vm+0x1e6c)
   local pc = rd(thread+0x30)
+  -- In a no-shot census, tap once during typeout to complete the line.
+  -- Still require the real VM wait and a settled renderer before logging it.
+  if NO_SHOTS and n-advanced>=15 and pc==ends[index] and rd(vm+0x1fa0)~=0 and accelerated~=index then
+    accelerated=index
+    L.press("t128,96",3)
+  end
   if pc~=ends[index] or rd(vm+0x1fa0)~=0 then ready=nil; return end
   ready=ready or n
-  if n-ready<12 then return end
-  L.shot(string.format("f%06d.png",n))
-  L.log(string.format("TEXT %08X f%d",starts[index],n))
+  if n-ready<(NO_SHOTS and 6 or 12) then return end
+  if not NO_SHOTS then L.shot(string.format("f%06d.png",n)) end
+  local text_id = TEXT_IDS and TEXT_IDS[index] or starts[index]
+  L.log(string.format("TEXT %08X f%d",text_id,n))
   L.log("VIEW " .. IDS[index] .. " frame " .. n)
   if index==#IDS then L.stop(); return end
   index,ready=index+1,nil
+  advanced=n
   L.press("t128,96",6)
 end)

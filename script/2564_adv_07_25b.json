@@ -6,7 +6,7 @@
 {"id": "2564:0209", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2564:0223", "box": "dialogue", "jp": "何ていうか、毎日が充実して@n過ごせたっていうのかな？@nやり甲斐があった、っていうか。", "en": "How do I put it... every day felt really fulfilling, I guess? Like it was all worth it.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2564:0283", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2564:029D", "box": "dialogue", "jp": "我が青春に一片の悔い無し！@nって感じかな？", "en": "`\"I have not a single regret about my youth!\" Something like that, I guess?`", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2564:029D", "box": "dialogue", "jp": "我が青春に一片の悔い無し！@nって感じかな？", "en": "\"I have not a single regret about my youth!\" Something like that, I guess?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2564:02DF", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2564:02F1", "box": "dialogue", "jp": "でも……終わっちゃうのは@nちょっと寂しいかな。", "en": "But... it's a little lonely now that it's over.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2564:0337", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

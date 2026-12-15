@@ -339,7 +339,7 @@
 {"id": "2668:4CA9", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2668:4CC1", "box": "dialogue", "jp": "あなたにして欲しいことって、@n言ったらもっと、その……。", "en": "If you're asking what I want you to do, then it's more, um...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2668:4D05", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2668:4D1D", "box": "dialogue", "jp": "…………。@nなっ……何がいいかしらね？@n考えておくわ。", "en": "......Wh-what would be good, I wonder? I'll think about it.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2668:4D1D", "box": "dialogue", "jp": "…………。@nなっ……何がいいかしらね？@n考えておくわ。", "en": "...Wh-what would be good, I wonder? I'll think about it.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2668:4DD4", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2668:4DEC", "box": "dialogue", "jp": "別に？@n手伝ってもらうことはないわよ。", "en": "Not really? There's nothing I need help with.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2668:4E1E", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

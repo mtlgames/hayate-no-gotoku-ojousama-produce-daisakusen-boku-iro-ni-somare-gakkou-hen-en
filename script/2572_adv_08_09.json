@@ -48,7 +48,7 @@
 {"id": "2572:0925", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2572:0939", "box": "dialogue", "jp": "……そうとなったら長居は無用！@nアディオーーース！！！", "en": "...In that case, no reason to stick around! Adiooooos!!!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2572:0A05", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2572:0A17", "box": "dialogue", "jp": "…………ほえ？", "en": "......Huh?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2572:0A17", "box": "dialogue", "jp": "…………ほえ？", "en": "...Huh?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2572:0A45", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2572:0A57", "box": "dialogue", "jp": "にゃはは♪@n桂ちゃんは相変わらずだな～。", "en": "Nyahaha♪ Katsura-chan never changes~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2572:0A8B", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

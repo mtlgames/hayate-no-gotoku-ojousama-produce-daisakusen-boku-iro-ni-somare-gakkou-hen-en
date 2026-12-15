@@ -22,7 +22,7 @@
 {"id": "2631:050A", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2631:0520", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
 {"id": "2631:0544", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2631:0562", "box": "dialogue", "jp": "………あ！", "en": "......Ah!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2631:0562", "box": "dialogue", "jp": "………あ！", "en": "...Ah!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2631:058C", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2631:05AA", "box": "dialogue", "jp": "ぼ、ぼうっとしてました…！", "en": "I-I was spacing out...!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2631:05D8", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

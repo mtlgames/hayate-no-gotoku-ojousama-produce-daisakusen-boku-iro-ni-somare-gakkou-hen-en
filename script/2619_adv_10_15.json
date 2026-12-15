@@ -84,7 +84,7 @@
 {"id": "2619:12B8", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2619:12CE", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Hermione", "max": 30, "same": "2614:0356", "speaker_jp": "ハーマイオニー"},
 {"id": "2619:12F8", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2619:130E", "box": "dialogue", "jp": "グ、グスン……。", "en": "\\*S-sniff...\\*", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2619:130E", "box": "dialogue", "jp": "グ、グスン……。", "en": "*S-sniff...*", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2619:133E", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2619:1350", "box": "dialogue", "jp": "あ、泣いちゃった～。", "en": "Aw, he's crying~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2619:13A0", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

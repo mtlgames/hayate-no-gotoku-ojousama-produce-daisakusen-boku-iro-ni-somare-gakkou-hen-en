@@ -18,7 +18,7 @@
 {"id": "2501:0443", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2501:046F", "box": "dialogue", "jp": "それでもおまえ、@n一生懸命やってくれたからさ…。", "en": "Even so, you gave it everything you had...", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2501:04AB", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2501:04B7", "box": "dialogue", "jp": "…………。", "en": "............", "speaker": "Nagi", "max": 30, "same": "2487:09D2", "speaker_jp": "ナギ"},
+{"id": "2501:04B7", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Nagi", "max": 30, "same": "2487:09D2", "speaker_jp": "ナギ"},
 {"id": "2501:04D9", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2501:050D", "box": "dialogue", "jp": "あーー、もうっ！！", "en": "Aaargh, enough already!!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2501:0531", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

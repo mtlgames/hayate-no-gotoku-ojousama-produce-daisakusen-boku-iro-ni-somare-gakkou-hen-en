@@ -52,7 +52,7 @@
 {"id": "2626:09FF", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2626:0A1D", "box": "dialogue", "jp": "あなたは、@n私がこの姿のままでも@nいいんですか！？", "en": "Are you okay with me staying like this?!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2626:0A67", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2626:0A85", "box": "dialogue", "jp": "……へ？@nそれでも構わない！？", "en": "......Huh? You don't mind either way?!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2626:0A85", "box": "dialogue", "jp": "……へ？@nそれでも構わない！？", "en": "...Huh? You don't mind either way?!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2626:0AC7", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2626:0AE5", "box": "dialogue", "jp": "むしろ、この３ヶ月で@n立派なお嬢様になれたこと@nの方がうれしい！？", "en": "You're actually happier that I became a fine ojousama in these three months?!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2626:0B33", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

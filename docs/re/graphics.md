@@ -39,7 +39,7 @@ Read `index.tsv` as file ID, path, part, sheet, x, y, duplicate of. After the do
 | OBJ | 1103,1104 | Eleven room banners including duty and attic rooms, action icons, navigation, schedule and date labels. |
 | BG | 1059,1060 | Town MAP subtitle, linear and tiled versions. |
 | OBJ | 1062,1063,1065,1093,1094 | Remaining actions, town destinations, academy entrance, courtyard, clock tower, classroom, auditorium, council room, campus and dialogue buttons. Include sign fragments in buildings and linear twins. |
-| BG | 1275,1277,1317,1319 | Rental and item shop titles, genres, descriptions, stock and quantity fields, rent, buy and number prompts, alternate screens. |
+| BG | 1275,1277,1317,1319 | Rental and item shop titles, genres, descriptions, stock and quantity fields, rent, buy and number prompts, alternate screens. 1319 also draws the quantity and confirmation prompts from raw strips at (208,112,16,144) and (192,112,16,144) over the mapped panels. |
 | OBJ | 1280-1285 | All six Japanese rental video series logos with split lettering and leftover tiles. |
 | OBJ | 1286,1293,1323 | Episode 1–8 and finale banners, rental stamp, shop navigation, actions, clothing, head and accessory categories and circular icons. |
 | BG | 1327,1334,1339,1342,1350,1352 | Schedule confirmation, training selection and result panels, Produce, status, name, twelve stats with readings, fans, six personalities, effects and details. Check small activity icons. |

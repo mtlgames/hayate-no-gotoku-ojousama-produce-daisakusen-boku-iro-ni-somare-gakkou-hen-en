@@ -28,7 +28,7 @@
 {"id": "2538:0931", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2538:0947", "box": "dialogue", "jp": "伝説の樹の下で、@n……渡せるといいですね。", "en": "I hope you can give it to them... under the Legendary Tree.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2538:097D", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2538:098D", "box": "dialogue", "jp": "……うん。", "en": "......Yeah.", "speaker": "Hinagiku", "max": 30, "same": "2532:033B", "speaker_jp": "ヒナギク"},
+{"id": "2538:098D", "box": "dialogue", "jp": "……うん。", "en": "...Yeah.", "speaker": "Hinagiku", "max": 30, "same": "2532:033B", "speaker_jp": "ヒナギク"},
 {"id": "2538:09C6", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2538:09D6", "box": "dialogue", "jp": "負けちゃいました。@nマリアさんは@nやっぱりお強いですね。", "en": "I lost. You really are strong, Maria-san.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2538:0A2E", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

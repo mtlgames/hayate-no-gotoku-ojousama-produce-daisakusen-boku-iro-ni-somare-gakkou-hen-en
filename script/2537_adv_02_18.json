@@ -134,7 +134,7 @@
 {"id": "2537:1B0A", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2537:1B28", "box": "dialogue", "jp": "ふっ……ヒナギクさん。@nニュー・ハーマイオニーは@n伊達じゃないんですよ！", "en": "Heh... Hinagiku-san. The New Hermione isn't just for show!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2537:1B84", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2537:1B94", "box": "dialogue", "jp": "…………なんか@n調子にのってるわね…。", "en": "......He's getting a little full of himself...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2537:1B94", "box": "dialogue", "jp": "…………なんか@n調子にのってるわね…。", "en": "...He's getting a little full of himself...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2537:1D3F", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2537:1D57", "box": "dialogue", "jp": "はい、賞品よ。", "en": "Here, the prize.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2537:1D85", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

@@ -4,6 +4,8 @@ Usage: python -X utf8 tools/gfx_minigames.py export|draw|check ... (same argumen
 import sys
 from pathlib import Path
 
+import numpy as np
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gfx  # noqa: E402
 import gfx_plate  # noqa: E402,F401
@@ -24,6 +26,14 @@ _render = gfx.render
 
 def _render_repaired(rom, ncgr, part):
     img, idx, extra = _render(rom, ncgr, part)
+    # Keep the tree canopy on both screens, removing ochre kanji hidden
+    # between branches. Inpainting spreads the hanging strokes into blobs.
+    canopy = {(995, "s996"): (228, 78, 15, 104, 0),
+              (989, "s990"): (194, 84, 18, 106, 12)}.get((ncgr, part))
+    if canopy:
+        x, y, w, h, black = canopy
+        edge = idx[y:y+h, x:x+w]
+        edge[~np.isin(edge, [2, 5, 7, 9, 10])] = black
     for x, y, w, h, src in REPAIRS.get((ncgr, part), ()):
         for yy in range(y, y + h):
             idx[yy, x:x + w] = idx[src, x:x + w]

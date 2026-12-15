@@ -2,7 +2,7 @@
 {"id": "2620:0476", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2620:048C", "box": "dialogue", "jp": "や、やった……！", "en": "I-I did it...!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2620:04BC", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2620:04C8", "box": "dialogue", "jp": "グスン……！@n私をいじめて、@nそんなに楽しいのか！　バカ！", "en": "\\*Sniff...!\\* Is bullying me that much fun for you?! Idiot!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2620:04C8", "box": "dialogue", "jp": "グスン……！@n私をいじめて、@nそんなに楽しいのか！　バカ！", "en": "*Sniff...!* Is bullying me that much fun for you?! Idiot!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2620:053C", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2620:0552", "box": "dialogue", "jp": "うぅ……。@nせっかく勝ったのに、@nざ、罪悪感が……。", "en": "Ugh... I finally won, and n-now I feel guilty...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2620:05BD", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

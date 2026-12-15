@@ -4,7 +4,7 @@
 {"id": "2520:01DB", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2520:01E9", "box": "dialogue", "jp": "ちょっとこれ@n露出度が高くありません？", "en": "Isn't this outfit a bit too revealing?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2520:021B", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2520:0229", "box": "dialogue", "jp": "…………って、", "en": "......Hey,", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2520:0229", "box": "dialogue", "jp": "…………って、", "en": "...Hey,", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2520:0243", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2520:0251", "box": "dialogue", "jp": "そんなにジロジロ@n見ないでください！", "en": "Please don't stare at me like that!", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2520:0281", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
@@ -81,7 +81,7 @@
 {"id": "2520:0CC7", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2520:0CDD", "box": "dialogue", "jp": "ふ～ん…。", "en": "Hmm~...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2520:0CF3", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2520:0D09", "box": "dialogue", "jp": "そうハッキリ言われると@nなんだかおもしろくないですね。", "en": "`Well, it does sting a little when you put it so bluntly.`", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2520:0D09", "box": "dialogue", "jp": "そうハッキリ言われると@nなんだかおもしろくないですね。", "en": "Well, it does sting a little when you put it so bluntly.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2520:0D57", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2520:0D6D", "box": "dialogue", "jp": "人がこ～んなに恥ずかしい思いをしてるっていうのに…", "en": "Here I am, going through all this embarrassment...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2520:0DAB", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
@@ -107,7 +107,7 @@
 {"id": "2520:1169", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2520:1187", "box": "dialogue", "jp": "な～んてね。", "en": "Just kidding~.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2520:119F", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2520:11B5", "box": "dialogue", "jp": "……って、@nなんだかにやけてますわ。", "en": "......Oh, you're grinning in your sleep.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2520:11B5", "box": "dialogue", "jp": "……って、@nなんだかにやけてますわ。", "en": "...Oh, you're grinning in your sleep.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2520:11E5", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2520:1203", "box": "dialogue", "jp": "ふふふっ。@n一体どんな夢を@n見てるんでしょう…。", "en": "Hehehe. I wonder what you're dreaming about...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"}
 ]

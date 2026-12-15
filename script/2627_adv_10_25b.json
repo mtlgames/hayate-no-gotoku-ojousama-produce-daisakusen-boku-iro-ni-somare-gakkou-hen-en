@@ -24,7 +24,7 @@
 {"id": "2627:0543", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2627:0561", "box": "dialogue", "jp": "あなたのことは、@n絶対に忘れませんから！", "en": "I'll never forget you!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2627:05A1", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2627:05BF", "box": "dialogue", "jp": "………でも、@n早く忘れたい気もします…。", "en": "`...But part of me wants to forget you as soon as possible...`", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2627:05BF", "box": "dialogue", "jp": "………でも、@n早く忘れたい気もします…。", "en": "...But part of me wants to forget you as soon as possible...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2627:05FF", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2627:061D", "box": "dialogue", "jp": "それでは、@nまた出逢える日まで……、", "en": "Well then, until the day we meet again...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2627:065F", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

@@ -46,7 +46,7 @@
 {"id": "2618:0C5C", "box": "speaker", "jp": "伊澄", "en": "Isumi", "max": 14},
 {"id": "2618:0C68", "box": "dialogue", "jp": "………。", "en": "...", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
 {"id": "2618:0C84", "box": "speaker", "jp": "伊澄", "en": "Isumi", "max": 14},
-{"id": "2618:0C98", "box": "dialogue", "jp": "……ハヤテさま。@n…………怖い。", "en": "...Hayate-sama. ......Scary.", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
+{"id": "2618:0C98", "box": "dialogue", "jp": "……ハヤテさま。@n…………怖い。", "en": "...Hayate-sama. ...Scary.", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
 {"id": "2618:0CC4", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2618:0CDA", "box": "dialogue", "jp": "あ、す、すいません……！", "en": "Ah, s-sorry...!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2618:0D06", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

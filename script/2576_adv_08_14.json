@@ -100,5 +100,5 @@
 {"id": "2576:12E0", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2576:12EA", "box": "dialogue", "jp": "ということは、@n日ごとにお嬢様らしく@nなっていくってことだよね～♪", "en": "So you're becoming more of a proper young lady every day, huh~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2576:1344", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2576:136A", "box": "dialogue", "jp": "…………うっ！", "en": "......Urk!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
+{"id": "2576:136A", "box": "dialogue", "jp": "…………うっ！", "en": "...Urk!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"}
 ]

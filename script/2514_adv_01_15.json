@@ -58,7 +58,7 @@
 {"id": "2514:0DC8", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2514:0DDA", "box": "dialogue", "jp": "ふっふっふっふっ…@nいいんちょさんレッド登場！", "en": "Heh heh heh heh... Class Rep Red has arrived!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2514:0E30", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2514:0E3E", "box": "dialogue", "jp": "…………え？", "en": "......Huh?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2514:0E3E", "box": "dialogue", "jp": "…………え？", "en": "...Huh?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2514:0E84", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2514:0E96", "box": "dialogue", "jp": "わぁーん…@n最後なんだから盛り上げてよ～！", "en": "Waaah... It's the last one, so get into it~!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2514:0EF8", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

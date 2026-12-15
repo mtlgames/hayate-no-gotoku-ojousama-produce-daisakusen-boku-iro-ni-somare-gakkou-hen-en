@@ -1,4 +1,18 @@
 ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
+227	s228	242,60,14,84		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+227	s228	240,81,2,52		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+229	s230	242,60,14,84		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+229	s230	240,81,2,52		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+231	s232	242,60,14,84		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+231	s232	240,81,2,52		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+233	s234	242,60,14,84		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+233	s234	240,81,2,52		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+235	s236	242,60,14,84		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+235	s236	240,81,2,52		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+237	s238	242,60,14,84		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+237	s238	240,81,2,52		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+239	s240	242,60,14,84		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
+239	s240	240,81,2,52		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
 227	s228	8,6,56,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
 227	s228	160,6,16,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
 227	s228	177,6,23,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
@@ -54,7 +68,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 235	s236	23,160,10,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
 235	s236	11,14,10,95	Mystic Video	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
 235	s236	11,160,10,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
-235	s236	181,24,16,144	Tachibana Rentals	Silkscreen-Regular.ttf	16	14	-	-	-	c	0.78	90	-	0
+235	s236	181,7,16,178	Rental Shop Tachibana	PressStart2P-Regular.ttf	8	14	-	-	-	c	1	90	-	0
 235	s236	162,16,10,159	About Renting Videos	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
 237	s238	8,6,56,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
 237	s238	160,6,16,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0

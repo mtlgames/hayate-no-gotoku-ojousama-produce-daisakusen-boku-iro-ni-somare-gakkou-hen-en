@@ -76,7 +76,7 @@
 {"id": "2549:1112", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2549:112A", "box": "dialogue", "jp": "大丈夫、@n教えてあげるわよ。", "en": "Don't worry, I'll teach you.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2549:116C", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2549:1184", "box": "dialogue", "jp": "私がちゃんと、@n手取り足取り……。", "en": "`I'll give you some very thorough, hands-on instruction...`", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2549:1184", "box": "dialogue", "jp": "私がちゃんと、@n手取り足取り……。", "en": "I'll give you some very thorough, hands-on instruction...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2549:11CE", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2549:11DE", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
 {"id": "2549:1222", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

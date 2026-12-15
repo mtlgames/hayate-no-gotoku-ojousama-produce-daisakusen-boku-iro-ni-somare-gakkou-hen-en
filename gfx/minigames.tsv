@@ -3,12 +3,17 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 976	s977	128,8,24,176	Shoot the bells in the clouds\nwith the mystery UFO! Get the\nred Tsundere Bell!	Silkscreen-Regular.ttf	8	187	-	-	191	c	1	90	-	0
 976	s977	40,8,24,176	Touch the UFO to fire. Touch\nthe sides to move left and right!	Silkscreen-Regular.ttf	8	190	-	-	191	c	1	90	-	3
 976	s977	6,46,14,48	1 Play	MochiyPopOne-Regular.ttf	10	15	-	-	10	l	1	90	-	0
+984	s985	216,32,32,80	Sanzenin\nOlympics	MochiyPopOne-Regular.ttf	11	175	162	165	172	c	1	90	-	-2
+984	s985	193,93,20,30	Can't\nshow\nyou!	Silkscreen-Regular.ttf	8	148	-	-	159	c	1	90	-	-2
 984	s985	158,50,22,92	Rules	MochiyPopOne-Regular.ttf	16	15	-	-	10	c	1	90	-	0
 984	s985	128,8,24,176	A deadly footrace: Hayate vs.\nTama! Reach the goal before\nhe catches you!	Silkscreen-Regular.ttf	8	121	-	-	127	c	1	90	-	0
 984	s985	40,8,24,176	Slide left and right to dash!\nShake off Tama and\nreach the goal!	Silkscreen-Regular.ttf	8	126	-	-	127	c	1	90	-	0
 984	s985	6,46,14,48	1 Play	MochiyPopOne-Regular.ttf	10	15	-	-	10	l	1	90	-	0
+995	s996	228,78,15,104		MochiyPopOne-Regular.ttf	10	0	-	-	-	c	1	90	-	0
+995	s996	200,8,48,70	After All	MochiyPopOne-Regular.ttf	15	10	1	-	0	c	0.8	90	-	0
+995	s996	200,78,28,106	Garden Quest	MochiyPopOne-Regular.ttf	15	11	3	-	0	c	0.8	90	-	0
 995	s996	158,50,22,92	Rules	MochiyPopOne-Regular.ttf	16	31	-	-	28	c	1	90	-	0
-995	s996	128,8,24,176	Get back from the Sanzenin\ngarden to the mansion,\nHermione!	Silkscreen-Regular.ttf	8	139	-	-	138	c	1	90	-	0
+995	s996	128,8,24,176	Hermione, get back to the\nmansion from the\nSanzenin garden!	Silkscreen-Regular.ttf	8	139	-	-	138	c	1	90	-	0
 995	s996	38,8,38,176	Touch the screen twice to\njump over the holes!\nTouch the sides to move!	Silkscreen-Regular.ttf	8	143	-	-	138	c	1	90	-	3
 995	s996	6,46,14,48	1 Play	MochiyPopOne-Regular.ttf	10	31	-	-	28	l	1	90	-	0
 1004	s1005	158,50,22,92	Rules	MochiyPopOne-Regular.ttf	16	31	-	-	27	c	1	90	-	0
@@ -23,7 +28,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1019	s1020	128,8,24,176	Touch the food flying through\nthe air and eat it all up!	Silkscreen-Regular.ttf	8	154	-	-	159	c	1	90	-	3
 1019	s1020	39,8,32,176	Touch the food in the air\nto score points! Hit it in a row\nfor a high score!	Silkscreen-Regular.ttf	8	158	-	-	159	c	1	90	-	0
 1019	s1020	6,46,14,48	1 Play	MochiyPopOne-Regular.ttf	10	143	-	-	138	l	1	90	-	0
-989	s990	191,82,19,108		MochiyPopOne-Regular.ttf	10	0	-	-	ink:3,4,6,8,11,14,15	c	1	90	-	0
+989	s990	194,84,18,106		MochiyPopOne-Regular.ttf	10	0	-	-	-	c	1	90	-	0
 989	s990	166,4,48,80	After All	MochiyPopOne-Regular.ttf	15	10	1	-	12	c	0.8	90	-	0
 989	s990	166,82,28,108	Garden Quest	MochiyPopOne-Regular.ttf	15	11	3	-	12	c	0.8	90	-	0
 1021	c42	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:81,82,83,84,87,88:d1	c	1	90	-	0
@@ -64,6 +69,8 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 998	c45	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	120	113	124	117	c	1	90	-	0
 1022	s1024	99,14,22,80	Rewards	MochiyPopOne-Regular.ttf	15	79	73	-	-	c	1	90	-	0
 1022	s1025	222,142,13,43	Scores	MochiyPopOne-Regular.ttf	10	36	-	-	46	c	0.92	90	-	0
-980	s981	150,87,24,36	Can't\nshow\nyou!	Silkscreen-Regular.ttf	8	151	-	-	159	c	1	90	-	0
+980	s981	184,8,40,104	Sanzenin\nOlympics	MochiyPopOne-Regular.ttf	14	175	162	165	172	c	1	90	-	-1
+980	s981	176,8,8,96		MochiyPopOne-Regular.ttf	10	0	-	-	172	c	1	90	-	0
+980	s981	150,87,24,36	Can't\nshow\nyou!	Silkscreen-Regular.ttf	8	148	-	-	159	c	1	90	-	0
 1015	s1017	175,57,16,80		MochiyPopOne-Regular.ttf	10	0	-	-	40	c	1	90	-	0
 1015	s1017	176,57,8,80	BUTLER	Silkscreen-Bold.ttf	8	33	-	-	-	c	1	90	-	0

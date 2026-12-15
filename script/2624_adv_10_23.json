@@ -63,7 +63,7 @@
 {"id": "2624:0C79", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2624:0C97", "box": "dialogue", "jp": "では、これはバレンタインの、@n私からのプレゼントです！", "en": "Then this is my Valentine's present to you!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2624:0CE5", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2624:0D03", "box": "dialogue", "jp": "今、アドリブで@nそういう事にしました！", "en": "`I just made that part up on the spot!`", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2624:0D03", "box": "dialogue", "jp": "今、アドリブで@nそういう事にしました！", "en": "I just made that part up on the spot!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2624:0D47", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2624:0D65", "box": "dialogue", "jp": "あなたには、いろいろと@n良くしていただいてますから。", "en": "You've been so good to me in so many ways.", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2624:0DC5", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
@@ -116,5 +116,5 @@
 {"id": "2624:14AE", "box": "dialogue", "jp": "とは言っても、@nこれは恋ではありませんよ……。", "en": "That said, this isn't love, okay...?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2624:14E8", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2624:14FE", "box": "dialogue", "jp": "何度も言いますが、@n本当は男ですからね…！", "en": "I'll say it as many times as it takes: I'm actually a guy...!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
-{"id": "2624:1580", "box": "narration", "jp": "@jお嬢様は@n{style3}マジカルハーマイオニーパワ～！{close}をマスターした！", "en": "`@j-ojousama has mastered {style3}Magical Hermione Power~!{close}!`", "max": 30}
+{"id": "2624:1580", "box": "narration", "jp": "@jお嬢様は@n{style3}マジカルハーマイオニーパワ～！{close}をマスターした！", "en": "@j-ojousama has mastered {style3}Magical Hermione Power~!{close}!", "max": 30}
 ]

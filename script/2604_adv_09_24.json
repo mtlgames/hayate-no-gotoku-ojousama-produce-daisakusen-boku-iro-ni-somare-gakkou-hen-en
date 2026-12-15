@@ -47,7 +47,7 @@
 {"id": "2604:098E", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2604:099A", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Yukiji", "max": 30, "same": "2602:0931", "speaker_jp": "雪路"},
 {"id": "2604:09B0", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2604:09C4", "box": "dialogue", "jp": "……いやいや、@nそんなに必死で否定しなくても。@nこっちも冗談で言ってるし。", "en": "......Whoa, whoa, no need to deny it that desperately. I was only joking anyway.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2604:09C4", "box": "dialogue", "jp": "……いやいや、@nそんなに必死で否定しなくても。@nこっちも冗談で言ってるし。", "en": "...Whoa, whoa, no need to deny it that desperately. I was only joking anyway.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2604:0A37", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2604:0A53", "box": "dialogue", "jp": "ほっほー。@nアンタがザ・お嬢様の@n手本を見せるっての！？", "en": "Oho. You're gonna show me how a true ojousama does it?!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2604:0AA3", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
@@ -61,7 +61,7 @@
 {"id": "2604:0C12", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2604:0C26", "box": "dialogue", "jp": "私を立派な@nお嬢様に導くこと！", "en": "Guide me to becoming a fine ojousama!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2604:0C5C", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2604:0C78", "box": "dialogue", "jp": "で、それには@nなんつーか……@n先立つものが大事っつーかさ！", "en": "And for that, how do I put it...... you need money up front, sorta!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2604:0C78", "box": "dialogue", "jp": "で、それには@nなんつーか……@n先立つものが大事っつーかさ！", "en": "And for that, how do I put it... you need money up front, sorta!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2604:0CCA", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2604:0CEE", "box": "dialogue", "jp": "教育費よ教育費！@nもっとかけてもいいと思うのよ！", "en": "Education costs! Education costs! I think you could spend more on them!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2604:0D30", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
@@ -85,7 +85,7 @@
 {"id": "2604:1142", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2604:114E", "box": "dialogue", "jp": "まずいわね…@n今度ガラス割ったら、@n３倍で弁償って言われてたのに！", "en": "Uh-oh... They told me if I broke another window, I'd have to pay triple!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2604:119C", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2604:11A8", "box": "dialogue", "jp": "……執事と主は一心同体。", "en": "......Butler and master are one in body and soul.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2604:11A8", "box": "dialogue", "jp": "……執事と主は一心同体。", "en": "...Butler and master are one in body and soul.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2604:11CC", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2604:11D8", "box": "dialogue", "jp": "そいじゃヨロシクーっ！！", "en": "So I'm counting on yooou!!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"}
 ]

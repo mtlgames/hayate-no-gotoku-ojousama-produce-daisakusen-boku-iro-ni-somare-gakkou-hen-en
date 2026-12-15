@@ -26,6 +26,17 @@ _erase = gfx_plate.erase
 
 
 def erase(a, rect, spec):
+    if spec.endswith((":stripe", ":skip")):
+        x, y, w, h = map(int, rect.split(","))
+        a = a.copy()
+        if spec.endswith(":stripe"):
+            # Continue the gold rule behind the heading from the exposed edge.
+            a[y:y+h, x:x+w] = a[191, x:x+w].copy()
+        else:
+            # Extend the original slider under the Japanese skip lettering.
+            a[y:y+h, x:x+w] = 255
+            a[14:y+h, x:92] = a[107, x:92].copy()
+        return a
     if not spec.endswith(":edge"):
         return _erase(a, rect, spec)
     x, y, w, h = map(int, rect.split(","))

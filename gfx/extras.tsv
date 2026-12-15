@@ -24,7 +24,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1261	s1262	118,91,16,58	Play All	MochiyPopOne-Regular.ttf	11	24	-	-	-	c	1	90	-	0
 1261	s1262	94,91,16,36	Loop	MochiyPopOne-Regular.ttf	11	24	-	-	-	c	1	90	-	0
 1261	s1262	102,3,23,43	Tap to\nswitch	MochiyPopOne-Regular.ttf	8	88	-	-	-	c	1	90	-	0
-1261	s1262	18,6,43,112	Plug in headphones\nand BGM plays on\neven with the DS\nclosed!	Silkscreen-Regular.ttf	8	24	-	-	-	c	1	90	-	2
+1261	s1262	18,6,43,112	Plug in headphones\nand BGM plays on\neven when you\nclose the DS!	Silkscreen-Regular.ttf	8	24	-	-	-	c	1	90	-	2
 1252	s1253	200,8,11,67	NOW PLAYING	Silkscreen-Bold.ttf	8	16	-	-	34	c	0.95	90	-	0
 1264	c0	0,0,32,144	Sound Test	MochiyPopOne-Regular.ttf	13	105	110	104	0	c	1	90	-	0
 1264	c1	0,0,32,80	CG Gallery	MochiyPopOne-Regular.ttf	13	68	79	65	0	c	0.8	90	-	0

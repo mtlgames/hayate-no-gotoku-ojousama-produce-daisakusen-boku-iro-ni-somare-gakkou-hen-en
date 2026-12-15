@@ -1,4 +1,5 @@
 ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
+1307	c24	0,0,16,16		MochiyPopOne-Regular.ttf	10	97	-	-	0	c	1	90	-	0
 1300	s1301	88,104,22,88		MochiyPopOne-Regular.ttf	10	31	-	-	ink:17,18,19,20,21,22,23,26,28,30,31:d1	c	1	90	-	0
 1300	s1301	88,104,22,88	Current Fans	MochiyPopOne-Regular.ttf	10	31	23	23	-	c	0.9	90	-	0
 1300	s1301	132,33,30,36		MochiyPopOne-Regular.ttf	10	31	-	-	ink:17,18,19,20,21,22,23,24,26,28,30,31:d1	c	1	90	-	0

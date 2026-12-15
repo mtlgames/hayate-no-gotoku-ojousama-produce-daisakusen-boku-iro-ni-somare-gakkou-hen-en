@@ -62,12 +62,18 @@ def run(name, ink, tags):
 def main(names):
     rom = NintendoDSRom.fromFile(ROM)
     data = rom.files[2497]
-    start = data.index(b"&\x99$\0")
-    end = data.index(b"&\x9c$\x01", start)+9
-    (OUT/"choice.bin").write_bytes(data[start:end])
-    tags = {i: key for key,i,g in (l.split("\t") for l in (OUT/"ids.tsv").read_text().splitlines())}
-    pos = data.index(tags["2497:1179"].encode())
-    (OUT/"narrator.bin").write_bytes(block([("2497:1179", data[pos:pos+data[pos-1]-4])]))
+    selected = set(names or TESTS)
+    if "choice" in selected:
+        start = data.index(b"&\x99$\0")
+        end = data.index(b"&\x9c$\x01", start)+9
+        (OUT/"choice.bin").write_bytes(data[start:end])
+    tags = {}
+    if selected & {"narrator", "room"}:
+        tags = {i: key for key,i,g in (l.split("\t") for l in (OUT/"ids.tsv").read_text().splitlines())}
+    if "narrator" in selected:
+        from view_strings import catalog
+        rows = dict(catalog(rom))
+        (OUT/"narrator.bin").write_bytes(block([("2497:1179", rows["2497:1179"][1])]))
     ink = Ink(rom)
     with ThreadPoolExecutor(4) as pool:
         list(pool.map(lambda name: run(name,ink,tags), names or TESTS))

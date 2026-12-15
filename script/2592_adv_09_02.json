@@ -12,7 +12,7 @@
 {"id": "2592:0320", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2592:033C", "box": "dialogue", "jp": "ちょ！　そこのアンタ！@nそれ拾って！　今すぐ！@n野犬に食われる前にいい！！", "en": "Hey! You there! Pick that up! Right now! Before a wild dog eats iiit!!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2592:03A4", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2592:03C8", "box": "dialogue", "jp": "……って、ん？", "en": "......Huh?", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2592:03C8", "box": "dialogue", "jp": "……って、ん？", "en": "...Huh?", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2592:03F4", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2592:0408", "box": "dialogue", "jp": "その格好、もしやあんたは！", "en": "That outfit... Could it be, you're...!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2592:0450", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

@@ -6,7 +6,7 @@
 {"id": "2586:01FB", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2586:020D", "box": "dialogue", "jp": "今度こそ、@nホントに終わりなんだね～。", "en": "It's really over this time, huh~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:0257", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2586:0269", "box": "dialogue", "jp": "……ところで、@nコンテスト終わっちゃったけど、@nきみはこの後どーするの？", "en": "......By the way, the contest's over now, so what'll you do next?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2586:0269", "box": "dialogue", "jp": "……ところで、@nコンテスト終わっちゃったけど、@nきみはこの後どーするの？", "en": "...By the way, the contest's over now, so what'll you do next?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:02CF", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2586:02E1", "box": "dialogue", "jp": "…って、@nこの前考えてないって@n言ってたっけ…。", "en": "...Oh wait, you said the other day you hadn't thought about it...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2586:0329", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

@@ -10,7 +10,7 @@
 {"id": "2503:02FE", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2503:0312", "box": "dialogue", "jp": "どうせ、私が勝ってしまうのは@n火を見るより明らかだ。", "en": "It's plain as day that I'd win anyway.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2503:0378", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2503:0394", "box": "dialogue", "jp": "…………。", "en": "............", "speaker": "Nagi", "max": 30, "same": "2487:09D2", "speaker_jp": "ナギ"},
+{"id": "2503:0394", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Nagi", "max": 30, "same": "2487:09D2", "speaker_jp": "ナギ"},
 {"id": "2503:03B8", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2503:03CC", "box": "dialogue", "jp": "……今は気分がのらない。", "en": "...I'm not in the mood right now.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2503:03F0", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

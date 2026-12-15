@@ -54,7 +54,7 @@
 {"id": "2629:0BC1", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2629:0BDF", "box": "dialogue", "jp": "確かに、@n優勝はしたいですけど、", "en": "Sure, I want to win,", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2629:0C27", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2629:0C45", "box": "dialogue", "jp": "僕にだって、@n元々の性格というか@n性別があるわけで……。", "en": "`but I was born with a certain personality... I mean, I was born a boy...`", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2629:0C45", "box": "dialogue", "jp": "僕にだって、@n元々の性格というか@n性別があるわけで……。", "en": "but I was born with a certain personality... I mean, I was born a boy...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2629:0CA8", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2629:0CC6", "box": "dialogue", "jp": "あ、あのぅ……。", "en": "Um, excuse me...", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2629:0CEA", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

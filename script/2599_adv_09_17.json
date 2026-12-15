@@ -64,7 +64,7 @@
 {"id": "2599:0E8E", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2599:0E9A", "box": "dialogue", "jp": "そうね！　じゃあ@n下北沢で勘弁してあげるわ！", "en": "Fine! Then I'll let you off with Shimokitazawa!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2599:0EE6", "box": "speaker", "jp": "伊澄", "en": "Isumi", "max": 14},
-{"id": "2599:0EFA", "box": "dialogue", "jp": "……下北沢は@n迷いやすくて@n苦手です…。", "en": "......Shimokitazawa is so easy to get lost in... I don't like it...", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
+{"id": "2599:0EFA", "box": "dialogue", "jp": "……下北沢は@n迷いやすくて@n苦手です…。", "en": "...Shimokitazawa is so easy to get lost in... I don't like it...", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
 {"id": "2599:0F45", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2599:0F51", "box": "dialogue", "jp": "く、くそーっ！", "en": "D-dammiiit!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2599:0F7F", "box": "speaker", "jp": "伊澄", "en": "Isumi", "max": 14},

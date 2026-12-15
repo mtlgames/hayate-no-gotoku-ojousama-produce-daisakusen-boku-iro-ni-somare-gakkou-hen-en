@@ -108,7 +108,7 @@
 {"id": "2578:14B3", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2578:14BD", "box": "dialogue", "jp": "な～んちゃって♪@nまぁ、いっか～♪", "en": "Just kiddiiing♪ Oh well~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2578:14FF", "box": "speaker", "jp": "ワタル", "en": "Wataru", "max": 14},
-{"id": "2578:1525", "box": "dialogue", "jp": "…………う、@nウソ泣きかよ…。", "en": "......F-fake tears, huh...", "speaker": "Wataru", "max": 30, "speaker_jp": "ワタル"},
+{"id": "2578:1525", "box": "dialogue", "jp": "…………う、@nウソ泣きかよ…。", "en": "...F-fake tears, huh...", "speaker": "Wataru", "max": 30, "speaker_jp": "ワタル"},
 {"id": "2578:157B", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2578:1585", "box": "dialogue", "jp": "にゃはは～♪@n勝っちゃった♪", "en": "Nyahaha~♪ I won♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2578:15C1", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

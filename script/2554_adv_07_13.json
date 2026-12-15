@@ -14,7 +14,7 @@
 {"id": "2554:069E", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2554:06A8", "box": "dialogue", "jp": "（……うぅっ！？）", "en": "(...Eek?!)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2554:06C6", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2554:06D0", "box": "dialogue", "jp": "（いま背後にちらりと見えた@n　波動的なものは殺意の……@n　かなっ？）", "en": "`(That flash of murderous intent behind her... was that the Satsui no Hado?)`", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2554:06D0", "box": "dialogue", "jp": "（いま背後にちらりと見えた@n　波動的なものは殺意の……@n　かなっ？）", "en": "(That flash of murderous intent behind her... was that the Satsui no Hado?)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2554:073E", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2554:0756", "box": "dialogue", "jp": "……歩。@nいつかあなたと戦う日が@n来ると思っていたわ。", "en": "...Ayumu. I knew the day would come when I'd have to fight you.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2554:0798", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

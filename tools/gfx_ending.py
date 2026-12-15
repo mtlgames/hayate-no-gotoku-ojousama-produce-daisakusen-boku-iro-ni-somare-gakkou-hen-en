@@ -242,7 +242,7 @@ def write_tsv():
     print(path, len(out) - 1, "rows")
 
 
-CURTAIN = {"s891": "THE", "s892": "END"}  # おし / まい on the two screens, in both animation frames (x 0 and x 256)
+CURTAIN = {"s891": "THE", "s892": "END"}  # おし / まい on the two screens
 
 
 def draw_curtains(rom):
@@ -252,21 +252,21 @@ def draw_curtains(rom):
     out.mkdir(parents=True, exist_ok=True)
     for part, word in CURTAIN.items():
         img, idx, _ = gfx.render(rom, 890, part)
-        a = idx.copy()
-        for x0 in (0, 256):
-            xa, xb = x0 + 117, x0 + 170  # lettering spans x 119..166 (stored sideways), y 8..88
-            for y in range(0, 96):
-                a[y, xa:xb] = a[y, x0 + 114]  # the band behind the lettering is constant along x
-            row = {"text": word, "font": "MochiyPopOne-Regular.ttf", "size": "46", "xscale": "0.64", "rot": "90", "leading": "0"}
-            m = gfx.text_mask(row)
-            gh, gw = m.shape  # gh runs along y (the reading direction), gw across x
-            ox, oy = x0 + 119 + (48 - gw) // 2, 12 + (76 - gh) // 2
-            for dy in (-1, 0, 1):
-                for dx in (-1, 0, 1):
-                    sub = a[oy + dy:oy + dy + gh, ox + dx:ox + dx + gw]
-                    sub[m[:sub.shape[0], :sub.shape[1]]] = 201
-            sub = a[oy:oy + gh, ox:ox + gw]
-            sub[m[:sub.shape[0], :sub.shape[1]]] = 204
+        # This 512x192 NSCR is loaded as consecutive 256px-wide rows.
+        # Its left/right half-rows are even/odd tile rows
+        # of the same screen, not duplicates. Work in display coordinates.
+        screen = idx.reshape(-1, 8, 2, 256).transpose(0, 2, 1, 3).reshape(-1, 256).copy()
+        screen[:192, 117:170] = screen[:192, 114:115]
+        row = {"text": word, "font": "MochiyPopOne-Regular.ttf", "size": "46", "xscale": "1.18", "rot": "90", "leading": "0"}
+        m = gfx.text_mask(row)
+        gh, gw = m.shape
+        ox, oy = 119 + (48 - gw) // 2, (192 - gh) // 2
+        for dy in (-1, 0, 1):
+            for dx in (-1, 0, 1):
+                sub = screen[oy + dy:oy + dy + gh, ox + dx:ox + dx + gw]
+                sub[m] = 201
+        screen[oy:oy + gh, ox:ox + gw][m] = 204
+        a = screen.reshape(-1, 2, 8, 256).transpose(0, 2, 1, 3).reshape(idx.shape)
         for x, y, tile, hf, vf, pal in gfx.layout(rom, 890, part)[0]:  # every tile may only use its own palette row
             blk = a[y:y+8, x:x+8]
             wrong = (blk != 0) & (blk // 16 != pal)

@@ -13,41 +13,42 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1203	s1205	204,134,18,56		MochiyPopOne-Regular.ttf	8	15	-	-	15	c	1	90	-	0
 1234	s1236	212,88,20,104		MochiyPopOne-Regular.ttf	8	31	-	-	15	c	1	90	-	0
 1163	s1165	171,2,16,62		MochiyPopOne-Regular.ttf	8	32	-	-	col:32,38,49,65,77,85,90,97,105,108,120,121,134,136,146,161,176:d2	c	1	90	-	0
-1163	s1165	176,4,8,58	Strength	Silkscreen-Bold.ttf	8	32	-	-	-	c	fit	90	-	0
+1163	s1165	176,1,8,46	Strength	pix3x5	8	32	-	-	-	c	fit	90	-	0
 1163	s1165	171,64,16,56		MochiyPopOne-Regular.ttf	8	32	-	-	col:32,38,49,65,77,85,90,97,105,108,120,121,134,136,146,161,176:d2	c	1	90	-	0
-1163	s1165	176,68,8,50	Pride	Silkscreen-Bold.ttf	8	32	-	-	-	c	fit	90	-	0
+1163	s1165	176,71,8,44	Pride	pix3x5	8	32	-	-	-	c	fit	90	-	0
 1163	s1165	153,2,16,62		MochiyPopOne-Regular.ttf	8	11	-	-	col:11,16,21,30,35,39,47,57,64,78,80,88,100:d2	c	1	90	-	0
-1163	s1165	160,4,8,58	Stamina	Silkscreen-Bold.ttf	8	11	-	-	-	c	fit	90	-	0
+1163	s1165	160,1,8,46	Stamina	pix3x5	8	11	-	-	-	c	fit	90	-	0
 1163	s1165	153,64,16,56		MochiyPopOne-Regular.ttf	8	11	-	-	col:11,16,21,30,35,39,47,57,64,78,80,88,100:d2	c	1	90	-	0
-1163	s1165	160,68,8,50	Freshness	Silkscreen-Bold.ttf	8	11	-	-	-	c	fit	90	-	0
+1163	s1165	160,71,8,44	Freshness	pix3x5	8	11	-	-	-	c	fit	90	-	0
 1163	s1165	135,2,16,62		MochiyPopOne-Regular.ttf	8	4	-	-	col:4,6,10,14,18,24,28,34,40,42,48,54,61,63,75,76,82,91,94:d2	c	1	90	-	0
-1163	s1165	136,4,8,58	Etiquette	Silkscreen-Bold.ttf	8	4	-	-	-	c	fit	90	-	0
+1163	s1165	136,1,8,46	Etiquette	pix3x5	8	4	-	-	-	c	fit	90	-	0
 1163	s1165	135,64,16,56		MochiyPopOne-Regular.ttf	8	4	-	-	col:4,6,10,14,18,24,28,34,40,42,48,54,61,63,75,76,82,91,94:d2	c	1	90	-	0
-1163	s1165	136,68,8,50	Kindness	Silkscreen-Bold.ttf	8	4	-	-	-	c	fit	90	-	0
+1163	s1165	136,71,8,44	Kindness	pix3x5	8	4	-	-	-	c	fit	90	-	0
 1163	s1165	117,2,16,62		MochiyPopOne-Regular.ttf	8	124	-	-	col:1,2,5,9,15,19,25,36,45,46,59,60,72,124:d2	c	1	90	-	0
-1163	s1165	120,4,8,58	Smarts	Silkscreen-Bold.ttf	8	124	-	-	-	c	fit	90	-	0
+1163	s1165	120,1,8,46	Smarts	pix3x5	8	124	-	-	-	c	fit	90	-	0
 1163	s1165	117,64,16,56		MochiyPopOne-Regular.ttf	8	124	-	-	col:1,2,5,9,15,19,25,36,45,46,59,60,72,124:d2	c	1	90	-	0
-1163	s1165	120,68,8,50	Diligence	Silkscreen-Bold.ttf	8	124	-	-	-	c	fit	90	-	0
+1163	s1165	120,71,8,44	Diligence	pix3x5	8	124	-	-	-	c	fit	90	-	0
 1163	s1165	99,2,16,62		MochiyPopOne-Regular.ttf	8	8	-	-	col:8,13,22,29,33,41,44,51,56,68,81,86,96,101,111:d2	c	1	90	-	0
-1163	s1165	104,4,8,58	Expression	Silkscreen-Bold.ttf	8	8	-	-	-	c	fit	90	-	0
+1163	s1165	104,1,8,46	Expression	pix3x5	8	8	-	-	-	c	fit	90	-	0
 1163	s1165	99,64,16,56		MochiyPopOne-Regular.ttf	8	8	-	-	col:8,13,22,29,33,41,44,51,56,68,81,86,96,101,111:d2	c	1	90	-	0
-1163	s1165	104,68,8,50	Cuddliness	Silkscreen-Bold.ttf	8	8	-	-	-	c	fit	90	-	0
+1163	s1165	104,71,8,44	Cuddliness	pix3x5	8	8	-	-	-	c	fit	90	-	0
 1163	s1165	80,2,16,62		MochiyPopOne-Regular.ttf	8	3	-	-	col:3,7,12,17,23,31,41,50,58,66,67,74,83,89,104:d2	c	1	90	-	0
-1163	s1165	80,4,8,58	Imagination	Silkscreen-Bold.ttf	8	3	-	-	-	c	fit	90	-	0
+1163	s1165	80,1,8,46	Imagination	pix3x5	8	3	-	-	-	c	fit	90	-	0
 1163	s1165	80,64,16,56		MochiyPopOne-Regular.ttf	8	3	-	-	col:3,7,12,17,23,31,41,50,58,66,67,74,83,89,104:d2	c	1	90	-	0
-1163	s1165	80,68,8,50	Cuteness	Silkscreen-Bold.ttf	8	3	-	-	-	c	fit	90	-	0
+1163	s1165	80,71,8,44	Cuteness	pix3x5	8	3	-	-	-	c	fit	90	-	0
 1163	s1165	38,8,16,86		MochiyPopOne-Regular.ttf	8	85	-	-	ink:85,97,110,121,136,152,166,173,181:d2	c	1	90	-	0
-1163	s1165	40,12,8,76	Tsundere	Silkscreen-Bold.ttf	8	85	-	-	-	c	fit	90	-	0
+1163	s1165	58,177,14,13		Silkscreen-Bold.ttf	8	20	-	-	255	c	1	90	-	0
+1163	s1165	40,6,8,54	Tsundere	pix3x5	8	85	-	-	-	c	fit	90	-	0
 1163	s1165	38,98,16,86		MochiyPopOne-Regular.ttf	8	69	-	-	ink:69,79,93,114,140,163,174,200:d2	c	1	90	-	0
-1163	s1165	40,102,8,76	Cool	Silkscreen-Bold.ttf	8	69	-	-	-	c	fit	90	-	0
+1163	s1165	40,99,8,54	Cool	pix3x5	8	69	-	-	-	c	fit	90	-	0
 1163	s1165	23,8,16,86		MochiyPopOne-Regular.ttf	8	39	-	-	ink:39,80,95,113,155,171,183,193:d2	c	1	90	-	0
-1163	s1165	24,12,8,76	Lively	Silkscreen-Bold.ttf	8	39	-	-	-	c	fit	90	-	0
+1163	s1165	24,6,8,54	Lively	pix3x5	8	39	-	-	-	c	fit	90	-	0
 1163	s1165	23,98,16,86		MochiyPopOne-Regular.ttf	8	127	-	-	ink:127,138,150,168,196,201:d2	c	1	90	-	0
-1163	s1165	24,102,8,76	Moe	Silkscreen-Bold.ttf	8	127	-	-	-	c	fit	90	-	0
+1163	s1165	24,99,8,54	Moe	pix3x5	8	127	-	-	-	c	fit	90	-	0
 1163	s1165	7,8,16,86		MochiyPopOne-Regular.ttf	8	28	-	-	ink:28,34,48,63,75,94,142,185:d2	c	1	90	-	0
-1163	s1165	8,12,8,76	Lovely	Silkscreen-Bold.ttf	8	28	-	-	-	c	fit	90	-	0
+1163	s1165	8,6,8,54	Lovely	pix3x5	8	28	-	-	-	c	fit	90	-	0
 1163	s1165	7,98,16,86		MochiyPopOne-Regular.ttf	8	103	-	-	ink:103,115,125,137,148,157,170,179,182,194:d2	c	1	90	-	0
-1163	s1165	8,102,8,76	Mystic	Silkscreen-Bold.ttf	8	103	-	-	-	c	fit	90	-	0
+1163	s1165	8,99,8,54	Mystic	pix3x5	8	103	-	-	-	c	fit	90	-	0
 1163	s1165	54,2,26,62		MochiyPopOne-Regular.ttf	8	255	-	-	col:27,43,52,53,62,71,73,84,87,92,98,107,112,119,129,135,143,151,156,162,165,175,177,184,186,199,202,218,219,230,234,240,243,247,252,255:d2	c	1	90	-	0
 1163	s1165	58,8,17,54	Fans	MochiyPopOne-Regular.ttf	15	255	107	43	-	c	fit	90	-	0
 1173	s1176	197,6,12,58		MochiyPopOne-Regular.ttf	8	47	-	-	ink:45,46,47	c	1	90	-	0
@@ -142,22 +143,22 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1219	c8	6,12,20,96	Auto	MochiyPopOne-Regular.ttf	13	79	74	-	-	c	fit	90	-	0
 1177	c4	2,13,13,43		MochiyPopOne-Regular.ttf	8	0	-	-	33	c	1	90	-	0
 1177	c4	3,14,11,41		MochiyPopOne-Regular.ttf	8	0	-	-	47	c	1	90	-	0
-1177	c4	4,15,9,39	Tsundere	Silkscreen-Bold.ttf	8	38	-	-	-	c	fit	90	-	0
+1177	c4	4,15,9,39	Tsundere	pix3x5	8	38	-	-	-	c	fit	90	-	0
 1177	c5	2,18,14,30		MochiyPopOne-Regular.ttf	8	0	-	-	33	c	1	90	-	0
 1177	c5	3,19,12,28		MochiyPopOne-Regular.ttf	8	0	-	-	47	c	1	90	-	0
-1177	c5	4,20,10,26	Lively	Silkscreen-Bold.ttf	8	34	-	-	-	c	fit	90	-	0
+1177	c5	4,20,10,26	Lively	pix3x5	8	34	-	-	-	c	fit	90	-	0
 1177	c6	2,14,14,34		MochiyPopOne-Regular.ttf	8	0	-	-	33	c	1	90	-	0
 1177	c6	3,15,12,32		MochiyPopOne-Regular.ttf	8	0	-	-	47	c	1	90	-	0
-1177	c6	4,16,10,30	Moe	Silkscreen-Bold.ttf	8	35	-	-	-	c	fit	90	-	0
+1177	c6	4,16,10,30	Moe	pix3x5	8	35	-	-	-	c	fit	90	-	0
 1177	c7	2,14,15,34		MochiyPopOne-Regular.ttf	8	0	-	-	51	c	1	90	-	0
 1177	c7	3,15,13,32		MochiyPopOne-Regular.ttf	8	0	-	-	63	c	1	90	-	0
-1177	c7	4,16,11,30	Lovely	Silkscreen-Bold.ttf	8	50	-	-	-	c	fit	90	-	0
+1177	c7	4,16,11,30	Lovely	pix3x5	8	50	-	-	-	c	fit	90	-	0
 1177	c8	2,14,14,42		MochiyPopOne-Regular.ttf	8	0	-	-	51	c	1	90	-	0
 1177	c8	3,15,12,40		MochiyPopOne-Regular.ttf	8	0	-	-	63	c	1	90	-	0
-1177	c8	4,16,10,38	Cool	Silkscreen-Bold.ttf	8	50	-	-	-	c	fit	90	-	0
+1177	c8	4,16,10,38	Cool	pix3x5	8	50	-	-	-	c	fit	90	-	0
 1177	c9	2,14,15,42		MochiyPopOne-Regular.ttf	8	0	-	-	51	c	1	90	-	0
 1177	c9	3,15,13,40		MochiyPopOne-Regular.ttf	8	0	-	-	63	c	1	90	-	0
-1177	c9	4,16,11,38	Mystic	Silkscreen-Bold.ttf	8	52	-	-	-	c	fit	90	-	0
+1177	c9	4,16,11,38	Mystic	pix3x5	8	52	-	-	-	c	fit	90	-	0
 1177	c10	0,0,16,72	Nagi	MochiyPopOne-Regular.ttf	11	31	17	17	0	c	fit	90	-	0
 1177	c11	0,0,16,40	Maria	MochiyPopOne-Regular.ttf	11	31	17	17	0	c	fit	90	-	0
 1177	c12	0,0,16,72	Hinagiku	MochiyPopOne-Regular.ttf	11	31	17	17	0	c	fit	90	-	0

@@ -1,6 +1,6 @@
 [
 {"id": "2555:0468", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2555:048C", "box": "dialogue", "jp": "まだいたのか、庶民。@nこんなセレブだらけの場所で@n恥ずかしくないのか？", "en": "`Still here, commoner? Aren't you embarrassed to be surrounded by high society?`", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2555:048C", "box": "dialogue", "jp": "まだいたのか、庶民。@nこんなセレブだらけの場所で@n恥ずかしくないのか？", "en": "Still here, commoner? Aren't you embarrassed to be surrounded by high society?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2555:04E4", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2555:04EE", "box": "dialogue", "jp": "う、うるさいわねっ。@n余計なお世話じゃないかなっ。", "en": "Sh-shut up! That's none of your business, is it?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2555:0540", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

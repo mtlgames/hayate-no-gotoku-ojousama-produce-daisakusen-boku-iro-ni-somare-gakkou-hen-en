@@ -27,7 +27,7 @@ gfx.PALETTES.update(PALETTES)
 
 # Button stickers whose Japanese overlapped the plate's rounded ends (rows 0-6 and 41-47): after drawing, the ends
 # are copied from the shortest label of the same state (c23/c24/c25 "Back"), whose plate ends are untouched.
-CAP_RESTORE = {1293: range(26, 32), 1323: range(29, 32)}
+CAP_RESTORE = {1293: range(26, 32)}  # 1323 uses the unmodified plate under its label sprites
 CAP_TEMPLATE = {0: 23, 1: 24, 2: 25}   # state (cell - first cell of its trio) -> template cell
 
 

@@ -390,7 +390,7 @@
 {"id": "2670:520F", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2670:5221", "box": "dialogue", "jp": "あ、そっか！@n言われてみれば、確かに！", "en": "Oh, I get it! Now that you say it, you're right!", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2670:5275", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
-{"id": "2670:5287", "box": "dialogue", "jp": "……ぷっ！@n…いや、きみの@nヒゲ姿を想像しちゃって…。", "en": "......Pfft! ...No, I just pictured you with a beard...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
+{"id": "2670:5287", "box": "dialogue", "jp": "……ぷっ！@n…いや、きみの@nヒゲ姿を想像しちゃって…。", "en": "...Pfft! ...No, I just pictured you with a beard...", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2670:52DD", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2670:52EF", "box": "dialogue", "jp": "…きみにヒゲは似合わないね～♪", "en": "...A beard doesn't suit you~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2670:538E", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},

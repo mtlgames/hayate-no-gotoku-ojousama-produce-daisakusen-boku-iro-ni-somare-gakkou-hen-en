@@ -37,7 +37,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 202	raw	64,24,16,110	Hakuo Hall	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
 202	raw	48,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
 202	raw	48,24,16,110	Event Stage	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
-202	raw	32,24,16,128		MochiyPopOne-Regular.ttf	11	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
+202	raw	32,21,16,131		MochiyPopOne-Regular.ttf	11	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
 202	raw	32,24,16,110	Alexan Marco Church	MochiyPopOne-Regular.ttf	11	14	10	-	-	c	0.72	90	-	0
 202	raw	16,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
 202	raw	16,24,16,110	Maya's Spaceship	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	0.79	90	-	0

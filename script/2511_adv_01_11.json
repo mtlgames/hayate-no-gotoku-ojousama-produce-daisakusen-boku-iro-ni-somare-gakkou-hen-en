@@ -46,7 +46,7 @@
 {"id": "2511:094B", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2511:0959", "box": "dialogue", "jp": "それが私の役目、ですよね？", "en": "That's my role, isn't it?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2511:09A3", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
-{"id": "2511:09AF", "box": "dialogue", "jp": "…………えーっと。", "en": "......Uhhh.", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
+{"id": "2511:09AF", "box": "dialogue", "jp": "…………えーっと。", "en": "...Uhhh.", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2511:09FB", "box": "speaker", "jp": "咲夜", "en": "Sakuya", "max": 14},
 {"id": "2511:0A0F", "box": "dialogue", "jp": "マ、マリアさん、@nあいつはまだまだヒヨっ子やし！@nそないに本気をださんでも…", "en": "M-Maria-san, she's still a rookie! C'mon, there's no need to go all out on her...", "speaker": "Sakuya", "max": 30, "speaker_jp": "咲夜"},
 {"id": "2511:0A6D", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

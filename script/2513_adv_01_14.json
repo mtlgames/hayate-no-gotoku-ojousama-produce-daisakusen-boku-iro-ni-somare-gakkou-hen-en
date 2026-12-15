@@ -70,7 +70,7 @@
 {"id": "2513:0FD2", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2513:0FE6", "box": "dialogue", "jp": "あなたの愛が必ずや@n世界を…そして私を……@n救ってくれるでしょう。", "en": "Your love shall surely save the world... and me... yes, me.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2513:1040", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2513:104E", "box": "dialogue", "jp": "……飲んでるのかしら？", "en": "......Has she been drinking?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2513:104E", "box": "dialogue", "jp": "……飲んでるのかしら？", "en": "...Has she been drinking?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2513:1082", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2513:1090", "box": "dialogue", "jp": "あの、魔法を唱えている間に@n攻撃なんてしませんから@n安心してもらっていいんですよ？", "en": "Um, I won't attack you while you're casting a spell, so you can relax, all right?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2513:10F6", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

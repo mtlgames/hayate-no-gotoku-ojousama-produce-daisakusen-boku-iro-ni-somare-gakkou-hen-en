@@ -14,7 +14,7 @@
 {"id": "2523:03A1", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2523:03AF", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2523:03CD", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2523:03E3", "box": "dialogue", "jp": "……あなたのせいです。", "en": "......It's your fault.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2523:03E3", "box": "dialogue", "jp": "……あなたのせいです。", "en": "...It's your fault.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2523:0405", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2523:041B", "box": "dialogue", "jp": "あなたが私をお嬢様に@nなんてしなければ…", "en": "If you hadn't gone and made me an ojousama...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2523:0463", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
@@ -24,9 +24,9 @@
 {"id": "2523:0523", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2523:0531", "box": "dialogue", "jp": "なんて、冗談です。ふふっ。", "en": "Just kidding. Hehe.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2523:0569", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2523:0577", "box": "dialogue", "jp": "でも…少なくとも、@n離れ難く思うくらいには…", "en": "`But... I can say this much. It's hard to say goodbye...`", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2523:0577", "box": "dialogue", "jp": "でも…少なくとも、@n離れ難く思うくらいには…", "en": "But... I can say this much. It's hard to say goodbye...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2523:05C1", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2523:05CF", "box": "dialogue", "jp": "あなたと逢えて良かったと…@nそう思っているんです…だから…", "en": "`That's how glad I am to have met you... So...`", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2523:05CF", "box": "dialogue", "jp": "あなたと逢えて良かったと…@nそう思っているんです…だから…", "en": "That's how glad I am to have met you... So...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2523:0627", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2523:0635", "box": "dialogue", "jp": "お屋敷で一緒に働きますか？", "en": "Would you like to work with me at the mansion?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"}
 ]

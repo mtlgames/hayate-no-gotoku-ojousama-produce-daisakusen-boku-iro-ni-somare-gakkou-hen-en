@@ -20,7 +20,7 @@
 {"id": "2603:0461", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2603:0485", "box": "dialogue", "jp": "…ん？　なに？@nなにか言いたそうじゃない？", "en": "...Hm? What? Looks like you've got something to say?", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2603:04CF", "box": "choice", "jp": "まさに今この状況ですね！", "en": "Just like right now!", "max": 24},
-{"id": "2603:04F1", "box": "choice", "jp": "……はぁ……", "en": "......Sigh......", "max": 24},
+{"id": "2603:04F1", "box": "choice", "jp": "……はぁ……", "en": "...Sigh...", "max": 24},
 {"id": "2603:0507", "box": "choice", "jp": "バレンタインの　　　　　チョコとかは…", "en": "Valentine's chocolate...", "max": 24},
 {"id": "2603:05A3", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2603:05BF", "box": "dialogue", "jp": "それよそれ！@nわかってんじゃない。", "en": "That's it, that's it! You get it.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},

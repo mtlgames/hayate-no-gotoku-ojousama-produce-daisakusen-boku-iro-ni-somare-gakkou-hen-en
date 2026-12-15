@@ -28,7 +28,7 @@
 {"id": "2508:072A", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2508:074C", "box": "dialogue", "jp": "怒りませんから正直に@nお話ししてください。", "en": "I won't get angry, so please tell me honestly.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2508:078E", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2508:07A4", "box": "dialogue", "jp": "…………@n………は？", "en": "......Excuse me?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2508:07A4", "box": "dialogue", "jp": "…………@n………は？", "en": "...Excuse me?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2508:07C4", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2508:07F2", "box": "dialogue", "jp": "私を三千院家のお嬢様と@n勘違いして、コンテストに@nエントリーした…ですって？", "en": "You mistook me for the Sanzenin family's young lady and entered me in the contest?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2508:0850", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},

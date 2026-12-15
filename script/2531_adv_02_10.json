@@ -22,7 +22,7 @@
 {"id": "2531:0503", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2531:0513", "box": "dialogue", "jp": "マリアさんは、@n誰かにチョコレート、@n渡したんですか？", "en": "Maria-san, did you give chocolate to anyone?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2531:0579", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2531:058F", "box": "dialogue", "jp": "……え？@nそれは、その……。", "en": "......Huh? Well, that's...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2531:058F", "box": "dialogue", "jp": "……え？@nそれは、その……。", "en": "...Huh? Well, that's...", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2531:05C9", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2531:05D7", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Maria", "max": 30, "same": "2508:06B2", "speaker_jp": "マリア"},
 {"id": "2531:05ED", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

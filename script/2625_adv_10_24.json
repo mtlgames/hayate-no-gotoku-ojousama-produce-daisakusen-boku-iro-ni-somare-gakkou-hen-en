@@ -30,7 +30,7 @@
 {"id": "2625:0667", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2625:0685", "box": "dialogue", "jp": "私に、なにか@nいいアドバイスをください！", "en": "Give me some good advice!", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2625:06DB", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
-{"id": "2625:06F9", "box": "dialogue", "jp": "……え？@n渡したい物がある？", "en": "......Huh? There's something you want to give me?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
+{"id": "2625:06F9", "box": "dialogue", "jp": "……え？@n渡したい物がある？", "en": "...Huh? There's something you want to give me?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2625:0735", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},
 {"id": "2625:0753", "box": "dialogue", "jp": "何ですか？", "en": "What is it?", "speaker": "Hermione", "max": 30, "speaker_jp": "ハーマイオニー"},
 {"id": "2625:07AF", "box": "speaker", "jp": "ハーマイオニー", "en": "Hermione", "max": 14},

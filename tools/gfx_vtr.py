@@ -38,7 +38,13 @@ TITLES = {
     1434: "Tears... Who Cares?!", 1435: "Stupid Geppetto~~!!", 1436: "Magic Hermione Power",
 }
 BIG = "MochiyPopOne-Regular.ttf"
-TINY = "Silkscreen-Regular.ttf"
+TINY = "Silkscreen-Bold.ttf"
+
+
+def subtitle_font(ncgr):
+    # These strips are one or two tiles short of the bold lettering.
+    # Use the regular cut at native resolution to preserve every stroke.
+    return gfx.font("Silkscreen-Regular.ttf" if ncgr in (1384, 1396, 1399) else TINY, 8)
 
 
 def _colours(rom, ncgr, idx):
@@ -345,7 +351,7 @@ def repack_title(rom, ncgr, title, out_dir):
         # cell 0: the whole title in one tiny line, also re-laid out (its own tiles are layered in the original)
         _, w0, h0, (cx0, cy0) = cells[0]
         ink0, outline0 = _colours(rom, ncgr, rend[0][1])
-        f = gfx.font(TINY, 8)
+        f = subtitle_font(ncgr)
         width = int(f.getlength(title)) + 2
         lines = [title]
         if width > h0 - 2 and w0 >= 14:  # two short lines of tiny text when the strip is two tiles wide
@@ -360,7 +366,7 @@ def repack_title(rom, ncgr, title, out_dir):
         capb = f.getbbox("A")  # tight cap-height rows, so two lines fit a 16 px strip
         top = (w0 - (capb[3] - capb[1]) * len(lines) - 2 * (len(lines) - 1)) // 2
         for k, s in enumerate(lines):
-            d.text((1, top + k * (capb[3] - capb[1] + 2) - capb[1]), s, font=f, fill=255)
+            d.text(((width - f.getlength(s)) / 2, top + k * (capb[3] - capb[1] + 2) - capb[1]), s, font=f, fill=255)
         if width > h0 - 2:
             img = img.resize((h0 - 2, w0), Image.NEAREST)
         t0s = sorted(t0)
@@ -371,7 +377,9 @@ def repack_title(rom, ncgr, title, out_dir):
             m0 = _place_tiny(np.array(im2) > 127, np.ones((w0, h0), bool))
             if m0 is None:
                 continue
-            stored0 = _stored(m0, ink0, outline0, 0)
+            # A one-pixel white keyline keeps the subtitle legible over the
+            # moving character and the speed lines of the same palette.
+            stored0 = _stored(m0, ink0, outline0)
             ink, st0, pad0 = _blocks(stored0, np.zeros(stored0.shape, int))
             for waste in (0.5, 1.0, 2.0, 4.0):
                 rects0 = _cover_pack(ink, st0, len(t0s), waste)
@@ -547,18 +555,14 @@ def draw_titles(rom, out_dir):
         # cell 0: the whole title in one tiny line
         _, w, h, _ = cells[0]
         ink0, outline0 = _colours(rom, ncgr, rend[0][1])
-        f = gfx.font(TINY, 8)
+        f = subtitle_font(ncgr)
         width = int(f.getlength(title)) + 2
         img = Image.new("L", (width, w), 0)
         d = ImageDraw.Draw(img)
         d.fontmode = "1"
         d.text((1, (w - f.getbbox("Ag")[3]) // 2), title, font=f, fill=255)
-        if width > h - 2:
-            img = img.resize((h - 2, w), Image.NEAREST)
-        m0 = np.zeros((w, h), bool)
-        m = np.array(img) > 127
-        m0[:, 1:1 + m.shape[1]] = m
-        images[0] = _stored(m0, ink0, outline0, 0)
+        m0 = _place_tiny(np.array(img) > 127, np.ones((w, h), bool))
+        images[0] = _stored(m0, ink0, outline0)
         bad = [c for c, a in images.items()
                if gfx.imported(rom, ncgr, f"c{c}", a, gfx.tiles(rom.files[ncgr]))]
         if bad:
@@ -581,13 +585,34 @@ def _save(out_dir, ncgr, c, a, img):
     np.save(out_dir / f"{ncgr}_c{c}.npy", a.astype(np.uint16))
 
 
-_draw = gfx.draw
+_draw, _render = gfx.draw, gfx.render
 
 
-def draw(group, rom=None):
+def skip_plate(rom, ncgr, part):
+    """Rebuild both button states. The JP strokes extend into the base."""
+    img, a, extra = _render(rom, ncgr, part)
+    if ncgr == 1437 and part in ("c0", "c1"):
+        plate = np.rot90(a)
+        plate.fill(0)
+        top, bottom = (5, 22) if part == "c0" else (7, 21)
+        for r in range(top, bottom + 1):
+            edge = min(r - top, bottom - r)
+            left = 4 + max(0, 5 - edge)
+            plate[r, left:49-left] = 252
+            if edge:
+                colour = 253 if r == bottom - 1 else 245 if r > top + 2 else 244
+                plate[r, left+1:48-left] = colour
+    return img, a, extra
+
+
+def draw(group, rom=None, only=None):
     rom = rom or gfx.rom_files()
-    _draw(group, rom)
-    if group == "vtr":
+    gfx.render = skip_plate
+    try:
+        _draw(group, rom, only)
+    finally:
+        gfx.render = _render
+    if group == "vtr" and not only:
         out_dir = gfx.GFX / "out" / group
         print(f"vtr titles: {draw_titles(rom, out_dir)} cells")
         install_cells(rom)

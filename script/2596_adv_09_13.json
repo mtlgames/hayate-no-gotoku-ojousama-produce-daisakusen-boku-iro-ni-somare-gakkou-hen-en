@@ -2,7 +2,7 @@
 {"id": "2596:0454", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2596:0460", "box": "dialogue", "jp": "ナギちゃん！@n本当のお嬢様がどっちか@n宇宙に知らしめてやるわ！", "en": "Nagi-chan! I'll show the whole universe which of us is the real ojousama!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2596:04B6", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2596:04CA", "box": "dialogue", "jp": "……それだと先生には@n勝ち目がなさそうですが。", "en": "......Put like that, Sensei, you don't seem to stand a chance.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
+{"id": "2596:04CA", "box": "dialogue", "jp": "……それだと先生には@n勝ち目がなさそうですが。", "en": "...Put like that, Sensei, you don't seem to stand a chance.", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2596:0522", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2596:0538", "box": "dialogue", "jp": "桂先生。@nこの試合でしっかり@nお仕置きさせてもらいます。", "en": "Katsura-sensei. I'll be giving you a proper punishment in this match.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2596:057C", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

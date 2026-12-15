@@ -1,84 +1,104 @@
 ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
-1286	c0	5,12,14,48	Episode 1	MochiyPopOne-Regular.ttf	11	151	-	-	145	c	0.62	90	-	0
-1286	c1	5,12,14,48	Episode 2	MochiyPopOne-Regular.ttf	11	151	-	-	145	c	0.62	90	-	0
-1286	c2	5,12,14,48	Episode 3	MochiyPopOne-Regular.ttf	11	151	-	-	145	c	0.62	90	-	0
-1286	c3	5,12,14,48	Episode 4	MochiyPopOne-Regular.ttf	11	151	-	-	145	c	0.62	90	-	0
-1286	c4	5,12,14,48	Episode 5	MochiyPopOne-Regular.ttf	11	151	-	-	145	c	0.62	90	-	0
-1286	c5	5,12,14,48	Episode 6	MochiyPopOne-Regular.ttf	11	151	-	-	145	c	0.62	90	-	0
-1286	c6	5,12,14,48	Episode 7	MochiyPopOne-Regular.ttf	11	151	-	-	145	c	0.62	90	-	0
-1286	c7	5,12,14,48	Episode 8	MochiyPopOne-Regular.ttf	11	151	-	-	145	c	0.62	90	-	0
-1286	c8	5,12,14,48	Finale	MochiyPopOne-Regular.ttf	11	151	-	-	145	c	0.62	90	-	0
-1286	c9	5,12,14,48	Episode 1	MochiyPopOne-Regular.ttf	11	167	-	-	161	c	0.62	90	-	0
-1286	c10	5,12,14,48	Episode 2	MochiyPopOne-Regular.ttf	11	167	-	-	161	c	0.62	90	-	0
-1286	c11	5,12,14,48	Episode 3	MochiyPopOne-Regular.ttf	11	167	-	-	161	c	0.62	90	-	0
-1286	c12	5,12,14,48	Episode 4	MochiyPopOne-Regular.ttf	11	167	-	-	161	c	0.62	90	-	0
-1286	c13	5,12,14,48	Episode 5	MochiyPopOne-Regular.ttf	11	167	-	-	161	c	0.62	90	-	0
-1286	c14	5,12,14,48	Episode 6	MochiyPopOne-Regular.ttf	11	167	-	-	161	c	0.62	90	-	0
-1286	c15	5,12,14,48	Episode 7	MochiyPopOne-Regular.ttf	11	167	-	-	161	c	0.62	90	-	0
-1286	c16	5,12,14,48	Episode 8	MochiyPopOne-Regular.ttf	11	167	-	-	161	c	0.62	90	-	0
-1286	c17	5,12,14,48	Finale	MochiyPopOne-Regular.ttf	11	167	-	-	161	c	0.62	90	-	0
-1286	c18	5,12,14,48	Episode 1	MochiyPopOne-Regular.ttf	11	183	-	-	177	c	0.62	90	-	0
-1286	c19	5,12,14,48	Episode 2	MochiyPopOne-Regular.ttf	11	183	-	-	177	c	0.62	90	-	0
-1286	c20	5,12,14,48	Episode 3	MochiyPopOne-Regular.ttf	11	183	-	-	177	c	0.62	90	-	0
-1286	c21	5,12,14,48	Episode 4	MochiyPopOne-Regular.ttf	11	183	-	-	177	c	0.62	90	-	0
-1286	c22	5,12,14,48	Episode 5	MochiyPopOne-Regular.ttf	11	183	-	-	177	c	0.62	90	-	0
-1286	c23	5,12,14,48	Episode 6	MochiyPopOne-Regular.ttf	11	183	-	-	177	c	0.62	90	-	0
-1286	c24	5,12,14,48	Episode 7	MochiyPopOne-Regular.ttf	11	183	-	-	177	c	0.62	90	-	0
-1286	c25	5,12,14,48	Episode 8	MochiyPopOne-Regular.ttf	11	183	-	-	177	c	0.62	90	-	0
-1286	c26	5,12,14,48	Finale	MochiyPopOne-Regular.ttf	11	183	-	-	177	c	0.62	90	-	0
-1286	c27	5,12,14,48	Episode 1	MochiyPopOne-Regular.ttf	11	199	-	-	193	c	0.62	90	-	0
-1286	c28	5,12,14,48	Episode 2	MochiyPopOne-Regular.ttf	11	199	-	-	193	c	0.62	90	-	0
-1286	c29	5,12,14,48	Episode 3	MochiyPopOne-Regular.ttf	11	199	-	-	193	c	0.62	90	-	0
-1286	c30	5,12,14,48	Episode 4	MochiyPopOne-Regular.ttf	11	199	-	-	193	c	0.62	90	-	0
-1286	c31	5,12,14,48	Episode 5	MochiyPopOne-Regular.ttf	11	199	-	-	193	c	0.62	90	-	0
-1286	c32	5,12,14,48	Episode 6	MochiyPopOne-Regular.ttf	11	199	-	-	193	c	0.62	90	-	0
-1286	c33	5,12,14,48	Episode 7	MochiyPopOne-Regular.ttf	11	199	-	-	193	c	0.62	90	-	0
-1286	c34	5,12,14,48	Episode 8	MochiyPopOne-Regular.ttf	11	199	-	-	193	c	0.62	90	-	0
-1286	c35	5,12,14,48	Finale	MochiyPopOne-Regular.ttf	11	199	-	-	193	c	0.62	90	-	0
-1286	c36	5,12,14,48	Episode 1	MochiyPopOne-Regular.ttf	11	215	-	-	209	c	0.62	90	-	0
-1286	c37	5,12,14,48	Episode 2	MochiyPopOne-Regular.ttf	11	215	-	-	209	c	0.62	90	-	0
-1286	c38	5,12,14,48	Episode 3	MochiyPopOne-Regular.ttf	11	215	-	-	209	c	0.62	90	-	0
-1286	c39	5,12,14,48	Episode 4	MochiyPopOne-Regular.ttf	11	215	-	-	209	c	0.62	90	-	0
-1286	c40	5,12,14,48	Episode 5	MochiyPopOne-Regular.ttf	11	215	-	-	209	c	0.62	90	-	0
-1286	c41	5,12,14,48	Episode 6	MochiyPopOne-Regular.ttf	11	215	-	-	209	c	0.62	90	-	0
-1286	c42	5,12,14,48	Episode 7	MochiyPopOne-Regular.ttf	11	215	-	-	209	c	0.62	90	-	0
-1286	c43	5,12,14,48	Episode 8	MochiyPopOne-Regular.ttf	11	215	-	-	209	c	0.62	90	-	0
-1286	c44	5,12,14,48	Finale	MochiyPopOne-Regular.ttf	11	215	-	-	209	c	0.62	90	-	0
-1286	c45	5,12,14,48	Episode 1	MochiyPopOne-Regular.ttf	11	231	-	-	225	c	0.62	90	-	0
-1286	c46	5,12,14,48	Episode 2	MochiyPopOne-Regular.ttf	11	231	-	-	225	c	0.62	90	-	0
-1286	c47	5,12,14,48	Episode 3	MochiyPopOne-Regular.ttf	11	231	-	-	225	c	0.62	90	-	0
-1286	c48	5,12,14,48	Episode 4	MochiyPopOne-Regular.ttf	11	231	-	-	225	c	0.62	90	-	0
-1286	c49	5,12,14,48	Episode 5	MochiyPopOne-Regular.ttf	11	231	-	-	225	c	0.62	90	-	0
-1286	c50	5,12,14,48	Episode 6	MochiyPopOne-Regular.ttf	11	231	-	-	225	c	0.62	90	-	0
-1286	c51	5,12,14,48	Episode 7	MochiyPopOne-Regular.ttf	11	231	-	-	225	c	0.62	90	-	0
-1286	c52	5,12,14,48	Episode 8	MochiyPopOne-Regular.ttf	11	231	-	-	225	c	0.62	90	-	0
-1286	c53	5,12,14,48	Finale	MochiyPopOne-Regular.ttf	11	231	-	-	225	c	0.62	90	-	0
+1286	c0	0,0,24,72	Episode 1	MochiyPopOne-Regular.ttf	11	151	145	156	0	c	1	90	-	0
+1286	c1	0,0,24,72	Episode 2	MochiyPopOne-Regular.ttf	11	151	145	156	0	c	1	90	-	0
+1286	c2	0,0,24,72	Episode 3	MochiyPopOne-Regular.ttf	11	151	145	156	0	c	1	90	-	0
+1286	c3	0,0,24,72	Episode 4	MochiyPopOne-Regular.ttf	11	151	145	156	0	c	1	90	-	0
+1286	c4	0,0,24,72	Episode 5	MochiyPopOne-Regular.ttf	11	151	145	156	0	c	1	90	-	0
+1286	c5	0,0,24,72	Episode 6	MochiyPopOne-Regular.ttf	11	151	145	156	0	c	1	90	-	0
+1286	c6	0,0,24,72	Episode 7	MochiyPopOne-Regular.ttf	11	151	145	156	0	c	1	90	-	0
+1286	c7	0,0,24,72	Episode 8	MochiyPopOne-Regular.ttf	11	151	145	156	0	c	1	90	-	0
+1286	c8	0,0,24,64	Finale	MochiyPopOne-Regular.ttf	11	151	145	156	0	c	1	90	-	0
+1286	c9	0,0,24,72	Episode 1	MochiyPopOne-Regular.ttf	11	167	161	172	0	c	1	90	-	0
+1286	c10	0,0,24,72	Episode 2	MochiyPopOne-Regular.ttf	11	167	161	172	0	c	1	90	-	0
+1286	c11	0,0,24,72	Episode 3	MochiyPopOne-Regular.ttf	11	167	161	172	0	c	1	90	-	0
+1286	c12	0,0,24,72	Episode 4	MochiyPopOne-Regular.ttf	11	167	161	172	0	c	1	90	-	0
+1286	c13	0,0,24,72	Episode 5	MochiyPopOne-Regular.ttf	11	167	161	172	0	c	1	90	-	0
+1286	c14	0,0,24,72	Episode 6	MochiyPopOne-Regular.ttf	11	167	161	172	0	c	1	90	-	0
+1286	c15	0,0,24,72	Episode 7	MochiyPopOne-Regular.ttf	11	167	161	172	0	c	1	90	-	0
+1286	c16	0,0,24,72	Episode 8	MochiyPopOne-Regular.ttf	11	167	161	172	0	c	1	90	-	0
+1286	c17	0,0,24,64	Finale	MochiyPopOne-Regular.ttf	11	167	161	172	0	c	1	90	-	0
+1286	c18	0,0,24,72	Episode 1	MochiyPopOne-Regular.ttf	11	183	177	188	0	c	1	90	-	0
+1286	c19	0,0,24,72	Episode 2	MochiyPopOne-Regular.ttf	11	183	177	188	0	c	1	90	-	0
+1286	c20	0,0,24,72	Episode 3	MochiyPopOne-Regular.ttf	11	183	177	188	0	c	1	90	-	0
+1286	c21	0,0,24,72	Episode 4	MochiyPopOne-Regular.ttf	11	183	177	188	0	c	1	90	-	0
+1286	c22	0,0,24,72	Episode 5	MochiyPopOne-Regular.ttf	11	183	177	188	0	c	1	90	-	0
+1286	c23	0,0,24,72	Episode 6	MochiyPopOne-Regular.ttf	11	183	177	188	0	c	1	90	-	0
+1286	c24	0,0,24,72	Episode 7	MochiyPopOne-Regular.ttf	11	183	177	188	0	c	1	90	-	0
+1286	c25	0,0,24,72	Episode 8	MochiyPopOne-Regular.ttf	11	183	177	188	0	c	1	90	-	0
+1286	c26	0,0,24,64	Finale	MochiyPopOne-Regular.ttf	11	183	177	188	0	c	1	90	-	0
+1286	c27	0,0,24,72	Episode 1	MochiyPopOne-Regular.ttf	11	199	193	204	0	c	1	90	-	0
+1286	c28	0,0,24,72	Episode 2	MochiyPopOne-Regular.ttf	11	199	193	204	0	c	1	90	-	0
+1286	c29	0,0,24,72	Episode 3	MochiyPopOne-Regular.ttf	11	199	193	204	0	c	1	90	-	0
+1286	c30	0,0,24,72	Episode 4	MochiyPopOne-Regular.ttf	11	199	193	204	0	c	1	90	-	0
+1286	c31	0,0,24,72	Episode 5	MochiyPopOne-Regular.ttf	11	199	193	204	0	c	1	90	-	0
+1286	c32	0,0,24,72	Episode 6	MochiyPopOne-Regular.ttf	11	199	193	204	0	c	1	90	-	0
+1286	c33	0,0,24,72	Episode 7	MochiyPopOne-Regular.ttf	11	199	193	204	0	c	1	90	-	0
+1286	c34	0,0,24,72	Episode 8	MochiyPopOne-Regular.ttf	11	199	193	204	0	c	1	90	-	0
+1286	c35	0,0,24,64	Finale	MochiyPopOne-Regular.ttf	11	199	193	204	0	c	1	90	-	0
+1286	c36	0,0,24,72	Episode 1	MochiyPopOne-Regular.ttf	11	215	209	220	0	c	1	90	-	0
+1286	c37	0,0,24,72	Episode 2	MochiyPopOne-Regular.ttf	11	215	209	220	0	c	1	90	-	0
+1286	c38	0,0,24,72	Episode 3	MochiyPopOne-Regular.ttf	11	215	209	220	0	c	1	90	-	0
+1286	c39	0,0,24,72	Episode 4	MochiyPopOne-Regular.ttf	11	215	209	220	0	c	1	90	-	0
+1286	c40	0,0,24,72	Episode 5	MochiyPopOne-Regular.ttf	11	215	209	220	0	c	1	90	-	0
+1286	c41	0,0,24,72	Episode 6	MochiyPopOne-Regular.ttf	11	215	209	220	0	c	1	90	-	0
+1286	c42	0,0,24,72	Episode 7	MochiyPopOne-Regular.ttf	11	215	209	220	0	c	1	90	-	0
+1286	c43	0,0,24,72	Episode 8	MochiyPopOne-Regular.ttf	11	215	209	220	0	c	1	90	-	0
+1286	c44	0,0,24,64	Finale	MochiyPopOne-Regular.ttf	11	215	209	220	0	c	1	90	-	0
+1286	c45	0,0,24,72	Episode 1	MochiyPopOne-Regular.ttf	11	231	225	236	0	c	1	90	-	0
+1286	c46	0,0,24,72	Episode 2	MochiyPopOne-Regular.ttf	11	231	225	236	0	c	1	90	-	0
+1286	c47	0,0,24,72	Episode 3	MochiyPopOne-Regular.ttf	11	231	225	236	0	c	1	90	-	0
+1286	c48	0,0,24,72	Episode 4	MochiyPopOne-Regular.ttf	11	231	225	236	0	c	1	90	-	0
+1286	c49	0,0,24,72	Episode 5	MochiyPopOne-Regular.ttf	11	231	225	236	0	c	1	90	-	0
+1286	c50	0,0,24,72	Episode 6	MochiyPopOne-Regular.ttf	11	231	225	236	0	c	1	90	-	0
+1286	c51	0,0,24,72	Episode 7	MochiyPopOne-Regular.ttf	11	231	225	236	0	c	1	90	-	0
+1286	c52	0,0,24,72	Episode 8	MochiyPopOne-Regular.ttf	11	231	225	236	0	c	1	90	-	0
+1286	c53	0,0,24,64	Finale	MochiyPopOne-Regular.ttf	11	231	225	236	0	c	1	90	-	0
 1275	s1276	186,11,12,60	Tsundere	MochiyPopOne-Regular.ttf	10	146	-	-	152	l	1	90	-	0
 1275	s1276	170,11,12,60	Lively	MochiyPopOne-Regular.ttf	10	145	-	-	151	l	1	90	-	0
 1275	s1276	154,11,12,60	Lovely	MochiyPopOne-Regular.ttf	10	159	-	-	150	l	1	90	-	0
 1275	s1276	138,11,12,60	Cool	MochiyPopOne-Regular.ttf	10	175	-	-	166	l	1	90	-	0
 1275	s1276	122,11,12,60	Moe	MochiyPopOne-Regular.ttf	10	162	-	-	168	l	1	90	-	0
 1275	s1276	106,11,12,60	Mystic	MochiyPopOne-Regular.ttf	10	161	-	-	167	l	1	90	-	0
-1275	raw	82,67,12,60	Tsundere	MochiyPopOne-Regular.ttf	10	10	-	-	13	l	1	90	-	0
-1275	raw	66,67,12,60	Lively	MochiyPopOne-Regular.ttf	10	9	-	-	12	l	1	90	-	0
-1275	raw	50,67,12,60	Lovely	MochiyPopOne-Regular.ttf	10	9	-	-	11	l	1	90	-	0
-1275	raw	34,67,12,60	Cool	MochiyPopOne-Regular.ttf	10	9	-	-	11	l	1	90	-	0
-1275	raw	18,67,12,60	Moe	MochiyPopOne-Regular.ttf	10	10	-	-	13	l	1	90	-	0
-1275	raw	2,67,12,60	Mystic	MochiyPopOne-Regular.ttf	10	10	-	-	12	l	1	90	-	0
-1275	raw	178,67,12,60	Tsundere	MochiyPopOne-Regular.ttf	10	2	-	-	8	l	1	90	-	0
-1275	raw	162,67,12,60	Lively	MochiyPopOne-Regular.ttf	10	1	-	-	7	l	1	90	-	0
-1275	raw	146,67,12,60	Lovely	MochiyPopOne-Regular.ttf	10	15	-	-	6	l	1	90	-	0
-1275	raw	130,67,12,60	Cool	MochiyPopOne-Regular.ttf	10	15	-	-	6	l	1	90	-	0
-1275	raw	114,67,12,60	Moe	MochiyPopOne-Regular.ttf	10	2	-	-	8	l	1	90	-	0
-1275	raw	98,67,12,60	Mystic	MochiyPopOne-Regular.ttf	10	1	-	-	7	l	1	90	-	0
+1275	raw	82,67,12,52	Tsundere	Silkscreen-Regular.ttf	8	10	-	-	13	c	1	90	-	0
+1275	raw	66,67,12,52	Lively	Silkscreen-Regular.ttf	8	9	-	-	12	c	1	90	-	0
+1275	raw	50,67,12,52	Lovely	Silkscreen-Regular.ttf	8	9	-	-	11	c	1	90	-	0
+1275	raw	34,67,12,52	Cool	Silkscreen-Regular.ttf	8	9	-	-	11	c	1	90	-	0
+1275	raw	18,67,12,52	Moe	Silkscreen-Regular.ttf	8	10	-	-	13	c	1	90	-	0
+1275	raw	2,67,12,52	Mystic	Silkscreen-Regular.ttf	8	10	-	-	12	c	1	90	-	0
+1275	raw	178,67,12,52	Tsundere	Silkscreen-Regular.ttf	8	2	-	-	8	c	1	90	-	0
+1275	raw	162,67,12,52	Lively	Silkscreen-Regular.ttf	8	1	-	-	7	c	1	90	-	0
+1275	raw	146,67,12,52	Lovely	Silkscreen-Regular.ttf	8	15	-	-	6	c	1	90	-	0
+1275	raw	130,67,12,52	Cool	Silkscreen-Regular.ttf	8	15	-	-	6	c	1	90	-	0
+1275	raw	114,67,12,52	Moe	Silkscreen-Regular.ttf	8	2	-	-	8	c	1	90	-	0
+1275	raw	98,67,12,52	Mystic	Silkscreen-Regular.ttf	8	1	-	-	7	c	1	90	-	0
 1275	s1276	43,9,16,44	Details	MochiyPopOne-Regular.ttf	10	31	-	-	22	c	0.9	90	-	0
-1277	s1278	219,96,16,96		MochiyPopOne-Regular.ttf	10	46	-	-	46	c	1	90	-	0
-1277	s1279	219,96,16,96		MochiyPopOne-Regular.ttf	10	46	-	-	46	c	1	90	-	0
+1277	s1278	245,64,11,128		MochiyPopOne-Regular.ttf	14	37	-	-	40	c	1	90	-	0
+1277	s1278	243,64,2,128		MochiyPopOne-Regular.ttf	14	37	-	-	34	c	1	90	-	0
+1277	s1278	240,64,3,128		MochiyPopOne-Regular.ttf	14	37	-	-	41	c	1	90	-	0
+1277	s1278	218,64,22,128		MochiyPopOne-Regular.ttf	14	37	-	-	46	c	1	90	-	0
+1277	s1278	218,64,36,128	RENTAL SHOP	MochiyPopOne-Regular.ttf	14	37	46	47	-	c	1	90	-	0
+1277	s1279	245,64,11,128		MochiyPopOne-Regular.ttf	14	37	-	-	40	c	1	90	-	0
+1277	s1279	243,64,2,128		MochiyPopOne-Regular.ttf	14	37	-	-	34	c	1	90	-	0
+1277	s1279	240,64,3,128		MochiyPopOne-Regular.ttf	14	37	-	-	41	c	1	90	-	0
+1277	s1279	218,64,22,128		MochiyPopOne-Regular.ttf	14	37	-	-	46	c	1	90	-	0
+1277	s1279	218,64,36,128	RENTAL SHOP	MochiyPopOne-Regular.ttf	14	37	46	47	-	c	1	90	-	0
 1277	s1279	111,8,16,44	Details	MochiyPopOne-Regular.ttf	10	31	-	-	22	c	0.9	90	-	0
 1277	s1279	150,4,19,182	Rent this video?	MochiyPopOne-Regular.ttf	13	79	78	-	72	c	1	90	-	0
-1317	s1318	219,92,16,100		MochiyPopOne-Regular.ttf	10	79	-	-	79	c	1	90	-	0
-1319	s1321	219,92,16,100		MochiyPopOne-Regular.ttf	10	79	-	-	79	c	1	90	-	0
-1319	s1322	219,92,16,100		MochiyPopOne-Regular.ttf	10	79	-	-	79	c	1	90	-	0
+1317	s1318	245,80,11,112		MochiyPopOne-Regular.ttf	14	68	-	-	72	c	1	90	-	0
+1317	s1318	243,80,2,112		MochiyPopOne-Regular.ttf	14	68	-	-	65	c	1	90	-	0
+1317	s1318	240,80,3,112		MochiyPopOne-Regular.ttf	14	68	-	-	73	c	1	90	-	0
+1317	s1318	218,80,22,112		MochiyPopOne-Regular.ttf	14	68	-	-	79	c	1	90	-	0
+1317	s1318	218,80,36,112	DRESS SHOP	MochiyPopOne-Regular.ttf	14	68	79	70	-	c	1	90	-	0
+1319	s1321	245,80,11,112		MochiyPopOne-Regular.ttf	15	68	-	-	72	c	1	90	-	0
+1319	s1321	243,80,2,112		MochiyPopOne-Regular.ttf	15	68	-	-	65	c	1	90	-	0
+1319	s1321	240,80,3,112		MochiyPopOne-Regular.ttf	15	68	-	-	73	c	1	90	-	0
+1319	s1321	218,80,22,112		MochiyPopOne-Regular.ttf	15	68	-	-	79	c	1	90	-	0
+1319	s1321	218,80,36,112	ITEM SHOP	MochiyPopOne-Regular.ttf	15	68	79	70	-	c	1	90	-	0
+1319	s1322	245,80,11,112		MochiyPopOne-Regular.ttf	15	68	-	-	72	c	1	90	-	0
+1319	s1322	243,80,2,112		MochiyPopOne-Regular.ttf	15	68	-	-	65	c	1	90	-	0
+1319	s1322	240,80,3,112		MochiyPopOne-Regular.ttf	15	68	-	-	73	c	1	90	-	0
+1319	s1322	218,80,22,112		MochiyPopOne-Regular.ttf	15	68	-	-	79	c	1	90	-	0
+1319	s1322	218,80,36,112	ITEM SHOP	MochiyPopOne-Regular.ttf	15	68	79	70	-	c	1	90	-	0
 1317	s1318	63,8,16,44	Details	MochiyPopOne-Regular.ttf	10	46	-	-	37	c	0.9	90	-	0
 1319	s1321	63,8,16,44	Details	MochiyPopOne-Regular.ttf	10	46	-	-	37	c	0.9	90	-	0
 1319	s1322	167,132,13,42	Owned	MochiyPopOne-Regular.ttf	10	49	-	-	59	c	1	90	-	0
@@ -90,8 +110,14 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1280	c0	0,0,32,176	Ojousama Rangers\nTsunBuster	MochiyPopOne-Regular.ttf	12	44	143	39	0	c	1	90	-	-2
 1275	s1276	72,8,16,64	Appeal Skill	MochiyPopOne-Regular.ttf	10	94	-	-	88	c	0.82	90	-	0
 1319	s1322	128,32,16,128	How many to buy?	MochiyPopOne-Regular.ttf	12	85	95	-	88	c	0.88	90	-	0
+1319	raw	208,112,16,144	How many to buy?	MochiyPopOne-Regular.ttf	12	5	15	-	8	c	1	90	-	0
+1319	raw	192,112,16,144	Is this correct?	MochiyPopOne-Regular.ttf	12	5	15	-	8	c	1	90	-	0
 1275	s1276	200,8,16,40	Stats	MochiyPopOne-Regular.ttf	10	127	-	-	117	c	0.9	90	-	0
-1317	s1320	219,92,16,100		MochiyPopOne-Regular.ttf	10	79	-	-	79	c	1	90	-	0
+1317	s1320	245,80,11,112		MochiyPopOne-Regular.ttf	14	68	-	-	72	c	1	90	-	0
+1317	s1320	243,80,2,112		MochiyPopOne-Regular.ttf	14	68	-	-	65	c	1	90	-	0
+1317	s1320	240,80,3,112		MochiyPopOne-Regular.ttf	14	68	-	-	73	c	1	90	-	0
+1317	s1320	218,80,22,112		MochiyPopOne-Regular.ttf	14	68	-	-	79	c	1	90	-	0
+1317	s1320	218,80,36,112	DRESS SHOP	MochiyPopOne-Regular.ttf	14	68	79	70	-	c	1	90	-	0
 1317	s1320	113,12,12,39	Details	MochiyPopOne-Regular.ttf	10	63	-	-	53	c	0.8	90	-	0
 1317	s1320	152,24,23,144	Buy this item?	MochiyPopOne-Regular.ttf	13	85	95	-	88	c	1	90	-	0
 1293	c23	8,7,20,34	Back	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
@@ -106,21 +132,21 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1293	c32	8,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
 1293	c33	6,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
 1293	c34	8,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	24	17	28	0	c	1	90	-	0
-1323	c23	8,7,20,34	Back	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
-1323	c24	6,7,20,34	Back	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
-1323	c25	8,7,20,34	Back	MochiyPopOne-Regular.ttf	11	24	17	28	0	c	1	90	-	0
-1323	c26	8,7,19,34	Buy	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
-1323	c27	6,7,20,34	Buy	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
-1323	c28	8,7,19,34	Buy	MochiyPopOne-Regular.ttf	11	24	17	28	0	c	1	90	-	0
-1323	c29	7,7,19,34	No	MochiyPopOne-Regular.ttf	12	8	1	12	0	c	1.55	90	-	0
-1323	c30	5,7,19,34	No	MochiyPopOne-Regular.ttf	12	8	1	12	0	c	1.55	90	-	0
-1323	c31	7,7,19,34	No	MochiyPopOne-Regular.ttf	12	24	17	28	0	c	1.55	90	-	0
-1323	c32	8,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
-1323	c33	6,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1	90	-	0
-1323	c34	8,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	24	17	28	0	c	1	90	-	0
-1323	c35	8,6,20,36	OK	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1.35	90	-	0
-1323	c36	6,6,20,36	OK	MochiyPopOne-Regular.ttf	11	8	1	12	0	c	1.35	90	-	0
-1323	c37	8,6,20,36	OK	MochiyPopOne-Regular.ttf	11	24	17	28	0	c	1.35	90	-	0
+1323	c23	8,7,20,34	Back	MochiyPopOne-Regular.ttf	11	8	1	12	-	c	1	90	oam:4-	0
+1323	c24	6,7,20,34	Back	MochiyPopOne-Regular.ttf	11	8	1	12	-	c	1	90	oam:4-	0
+1323	c25	8,7,20,34	Back	MochiyPopOne-Regular.ttf	11	24	17	28	-	c	1	90	oam:4-	0
+1323	c26	8,7,19,34	Buy	MochiyPopOne-Regular.ttf	11	8	1	12	-	c	1	90	oam:4-	0
+1323	c27	6,7,20,34	Buy	MochiyPopOne-Regular.ttf	11	8	1	12	-	c	1	90	oam:4-	0
+1323	c28	8,7,19,34	Buy	MochiyPopOne-Regular.ttf	11	24	17	28	-	c	1	90	oam:4-	0
+1323	c29	7,7,19,34	No	MochiyPopOne-Regular.ttf	12	8	1	12	-	c	1.55	90	oam:4-	0
+1323	c30	5,7,19,34	No	MochiyPopOne-Regular.ttf	12	8	1	12	-	c	1.55	90	oam:4-	0
+1323	c31	7,7,19,34	No	MochiyPopOne-Regular.ttf	12	24	17	28	-	c	1.55	90	oam:4-	0
+1323	c32	8,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	8	1	12	-	c	1	90	oam:4-	0
+1323	c33	6,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	8	1	12	-	c	1	90	oam:4-	0
+1323	c34	8,7,18,34	Yes	MochiyPopOne-Regular.ttf	11	24	17	28	-	c	1	90	oam:4-	0
+1323	c35	8,6,20,36	OK	MochiyPopOne-Regular.ttf	11	8	1	12	-	c	1.35	90	oam:4-	0
+1323	c36	6,6,20,36	OK	MochiyPopOne-Regular.ttf	11	8	1	12	-	c	1.35	90	oam:4-	0
+1323	c37	8,6,20,36	OK	MochiyPopOne-Regular.ttf	11	24	17	28	-	c	1.35	90	oam:4-	0
 1293	c58	0,0,16,48	Tsundere	MochiyPopOne-Regular.ttf	9	33	38	47	0	c	0.75	90	-	0
 1293	c59	0,0,16,24	Lively	MochiyPopOne-Regular.ttf	8	33	45	-	0	c	0.6	90	-	0
 1293	c60	0,0,16,32	Lovely	MochiyPopOne-Regular.ttf	8	49	56	-	0	c	0.7	90	-	0

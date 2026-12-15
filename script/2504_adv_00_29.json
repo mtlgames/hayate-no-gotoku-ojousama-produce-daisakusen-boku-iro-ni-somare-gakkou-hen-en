@@ -56,7 +56,7 @@
 {"id": "2504:0CF4", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2504:0D18", "box": "dialogue", "jp": "……え？@n…そこまでは言ってないって？", "en": "...Huh? ...She didn't go that far?", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2504:0D5C", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
-{"id": "2504:0D68", "box": "dialogue", "jp": "…………。", "en": "............", "speaker": "Nagi", "max": 30, "same": "2487:09D2", "speaker_jp": "ナギ"},
+{"id": "2504:0D68", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Nagi", "max": 30, "same": "2487:09D2", "speaker_jp": "ナギ"},
 {"id": "2504:0D92", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},
 {"id": "2504:0DB6", "box": "dialogue", "jp": "まぁ、とにかく！@nそう言う事だから@n覚えておけよ！", "en": "W-well, anyway! That's how it is, so remember it!", "speaker": "Nagi", "max": 30, "speaker_jp": "ナギ"},
 {"id": "2504:0E19", "box": "speaker", "jp": "ナギ", "en": "Nagi", "max": 14},

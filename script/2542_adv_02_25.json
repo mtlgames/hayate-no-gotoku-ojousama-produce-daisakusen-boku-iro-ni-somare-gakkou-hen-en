@@ -50,7 +50,7 @@
 {"id": "2542:09A7", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2542:09B7", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
 {"id": "2542:09E1", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2542:09F9", "box": "dialogue", "jp": "………もお！@nまたからかって！！", "en": "......Geez! You're teasing me again!!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2542:09F9", "box": "dialogue", "jp": "………もお！@nまたからかって！！", "en": "...Geez! You're teasing me again!!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2542:0A6B", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2542:0A7B", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
 {"id": "2542:0A91", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

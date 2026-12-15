@@ -2643,8 +2643,8 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 843	c28	12,40,5,1		MochiyPopOne-Regular.ttf	8	0	-	-	28	c	1	90	-	0
 843	c28	8,8,17,32	Wear	MochiyPopOne-Regular.ttf	12	27	17	17	-	c	0.8	90	-	0
 242	s245	190,10,13,143	Equipped  Appeal  Video	MochiyPopOne-Regular.ttf	10	207	114	-	80	c	0.88	90	-	0
-242	s244	223,86,10,104		MochiyPopOne-Regular.ttf	8	207	-	-	207	c	1	90	-	0
-242	s244	218,80,15,112		MochiyPopOne-Regular.ttf	8	207	-	-	207	c	1	90	-	0
+242	s244	218,45,38,147		MochiyPopOne-Regular.ttf	8	207	-	-	eyt	c	1	90	-	0
+242	s244	226,47,30,143	APPEAL SETUP	MochiyPopOne-Regular.ttf	16	75	207	11	-	c	0.9	90	-	0
 840	s842	220,6,17,60	Outfit	MochiyPopOne-Regular.ttf	11	238	-	-	110	c	1	90	-	0
 840	s842	221,106,15,86		MochiyPopOne-Regular.ttf	9	238	-	-	238	c	1	90	-	0
 840	s842	79,9,2,50		MochiyPopOne-Regular.ttf	10	238	-	-	176	c	1	90	-	0

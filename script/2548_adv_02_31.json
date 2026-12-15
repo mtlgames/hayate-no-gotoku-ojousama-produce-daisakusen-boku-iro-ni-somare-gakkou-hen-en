@@ -32,7 +32,7 @@
 {"id": "2548:0734", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2548:074C", "box": "dialogue", "jp": "だから私は女の子だってば！！", "en": "I keep telling you, I AM a girl!!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2548:07A3", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2548:07BB", "box": "dialogue", "jp": "最近気がついたんだけど、@n「生徒会長の号令」って周囲の人も巻き込んじゃうのよね。", "en": "`I've noticed lately that my \"President's Command\" sweeps up everyone around me, too.`", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2548:07BB", "box": "dialogue", "jp": "最近気がついたんだけど、@n「生徒会長の号令」って周囲の人も巻き込んじゃうのよね。", "en": "I've noticed lately that my \"President's Command\" sweeps up everyone around me, too.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2548:0833", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2548:084B", "box": "dialogue", "jp": "あなたも、ほら！@n私の号令に従って、@n動く感じになるでしょ？", "en": "You too, see! You end up moving to my command, right?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2548:08A1", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

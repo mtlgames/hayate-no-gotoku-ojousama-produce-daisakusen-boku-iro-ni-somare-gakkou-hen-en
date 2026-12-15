@@ -2,13 +2,13 @@
 {"id": "2532:013B", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2532:0153", "box": "dialogue", "jp": "コンテストも、@nこれが最後か。", "en": "So this is the last contest.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2532:0191", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2532:01A9", "box": "dialogue", "jp": "……なんだか、@n信じられないわね。", "en": "......Somehow, I can't believe it.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2532:01A9", "box": "dialogue", "jp": "……なんだか、@n信じられないわね。", "en": "...Somehow, I can't believe it.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2532:0273", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2532:0285", "box": "dialogue", "jp": "ほんと～に@nあっという間@nだったよね～♪", "en": "It went by sooo fast, didn't it~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2532:02DD", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2532:02EF", "box": "dialogue", "jp": "でもなんか@nお祭りみたいで@n楽しかった～♪", "en": "But it was kinda like a festival, sooo fun~♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2532:032B", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2532:033B", "box": "dialogue", "jp": "……うん。", "en": "......Yeah.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2532:033B", "box": "dialogue", "jp": "……うん。", "en": "...Yeah.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2532:0351", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2532:0361", "box": "dialogue", "jp": "初めは正直、@n気が進まなかったけど…", "en": "Honestly, at first I wasn't keen on it, but...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2532:0391", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
@@ -24,5 +24,5 @@
 {"id": "2532:0531", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2532:0543", "box": "dialogue", "jp": "でもさ～！@nもうこれは、楽とは@n言えないんじゃないかな♪", "en": "But y'know~! This much work can't really be called easy, right♪", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2532:0587", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2532:0597", "box": "dialogue", "jp": "……あ！@nたしかに…。", "en": "......Ah! True...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
+{"id": "2532:0597", "box": "dialogue", "jp": "……あ！@nたしかに…。", "en": "...Ah! True...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
 ]

@@ -11,6 +11,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gfx  # noqa: E402
+import gfx_cg_env  # noqa: E402,F401  (pix3x5 for the room map)
 import gfx_plate  # noqa: E402,F401  (fill "ink:a,b,c" erases lettering and inpaints the plate: 702 pills)
 
 for _n in (637, 639):
@@ -31,6 +32,34 @@ def blocks_obj(cell, n):
 gfx.blocks_obj = blocks_obj
 
 _orig_draw_rows = gfx.draw_rows
+
+# Allow 8 letters in the 32px beside a five-digit result. These are row
+# masks of a three-pixel-wide display face, at native resolution.
+_P7 = {
+    "A": "2557555", "G": "3445553", "Z": "7112447",
+    "C": "3444443", "D": "6555556", "E": "7446447", "I": "7222227",
+    "L": "4444447", "M": "9ff9999", "N": "9ddb999", "O": "2555552",
+    "R": "6556555", "S": "3442116", "T": "7222222", "U": "5555557",
+    "V": "5555552", "Y": "5552222",
+}
+_mask = gfx.text_mask
+
+
+def text_mask(r):
+    if r["font"] != "pix3x7":
+        return _mask(r)
+    chars = []
+    name = r["text"].upper()
+    for ch in name:
+        if ch == "I" and len(name) >= 10:  # Saginomiya needs two narrow stems in a 40px cell
+            chars.append([[1, 0]] * 7)
+            continue
+        bits = (8, 4, 2, 1, 0) if ch in "MN" else (4, 2, 1, 0)
+        chars.append([[int(row, 16) & bit for bit in bits] for row in _P7[ch]])
+    return np.rot90(np.hstack(chars)[:, :-1].astype(bool), -1)
+
+
+gfx.text_mask = text_mask
 
 
 def _under_other(rom, ncgr, part, src, row, src_ncgr=None):

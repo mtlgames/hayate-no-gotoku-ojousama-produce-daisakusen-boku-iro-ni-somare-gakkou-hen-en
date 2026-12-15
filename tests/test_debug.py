@@ -8,7 +8,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 
-from view_strings import NintendoDSRom, block, catalog  # noqa: E402
+from view_strings import NintendoDSRom, block, catalog, menu_preview  # noqa: E402
 
 DUMP = ROOT / "rom/hayate.nds"
 
@@ -18,6 +18,46 @@ def test_viewer_payload():
     assert block([("test", b"a@nb")]) == b"&<$\x01\\\x08a@nb\0\0&\x06$\0"
     with pytest.raises(ValueError):
         block([("too big", b"a"*252)])
+
+
+def test_widest_menu_preview():
+    rows = {
+        "arm:10129C": ("arm", b"%2d/%2d %02d:%02d"),
+        "arm:1011AC": ("arm", b'%s@n"%s"@nis now for sale!'),
+        "arm:1036E0": ("arm", b"Wrap in demon power, restore HP!@nAttack: Mystic@nDefense: Cool"),
+        "2503:0665": ("line", b"I've come up with a killer@nspecial move!"),
+    }
+    shown = menu_preview(rows.copy())
+    assert shown["arm:10129C"][1] == b"12/31 23:59"
+    assert shown["arm:1011AC"][1].count(b"W") == 40
+    assert shown["2503:0665"] == rows["2503:0665"]
+    assert shown["arm:1036E0~2"][1] == b"Defense: Cool"
+    for kind, data in shown.values():
+        assert len(data.split(b"@n")) <= 3
+        assert all(len(line) <= 30 for line in data.split(b"@n"))
+
+
+def test_tour_uses_same_topic_in_both_roms():
+    from tour import read_scenes
+
+    names = [name for name, _, _ in read_scenes()
+             if name.startswith("adv_") and name[-3:] in ("_28", "_29", "_30", "_31", "_32")]
+    assert len(names) == 35
+    if not DUMP.is_file():
+        pytest.skip("no dump in rom/")
+    for path in (DUMP, ROOT / "build/hayate_en.nds"):
+        if not path.exists():
+            continue
+        rom = NintendoDSRom.fromFile(str(path))
+        for name in names:
+            bank, = (int(p.name[:4]) for p in (ROOT / "script").glob(f"*_{name}.json"))
+            data = rom.files[bank]
+            assert data[0x122:0x12a] == bytes.fromhex("26 cd 24 02 0d 00 03 00")
+            for topic in range(4):
+                off = 0x13a + 20 * topic
+                assert data[off:off+4] == bytes.fromhex("26 0d 24 04")
+                assert int.from_bytes(data[off+14:off+16], "little") == topic
+                assert data[int.from_bytes(data[off+16:off+20], "little")] == ord("#")
 
 
 @pytest.mark.skipif(not DUMP.is_file(), reason="no dump in rom/")

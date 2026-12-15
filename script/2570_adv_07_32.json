@@ -48,7 +48,7 @@
 {"id": "2570:091A", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2570:092C", "box": "dialogue", "jp": "いい感じだと思うけど……@n残念。", "en": "I thought it was pretty good... Too bad.", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2570:0995", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2570:09B7", "box": "dialogue", "jp": "……へ？@nＭＴＢをチューンアップ？", "en": "`...Huh? Tune up my mountain bike?`", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2570:09B7", "box": "dialogue", "jp": "……へ？@nＭＴＢをチューンアップ？", "en": "...Huh? Tune up my mountain bike?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2570:09F7", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2570:0A09", "box": "dialogue", "jp": "ピンチの時のために@nもっとスピードとパワーが@n出るようにしたい？", "en": "You want it to put out more speed and power for when I'm in a pinch?", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2570:0A69", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

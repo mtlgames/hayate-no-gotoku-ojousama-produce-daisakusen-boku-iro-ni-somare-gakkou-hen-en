@@ -12,7 +12,7 @@
 {"id": "2606:02DF", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2606:02FB", "box": "dialogue", "jp": "私は完璧だったわけだから@n今ごろ札束を手にしていたはず。でも札束がないということは…。", "en": "I was perfect! I should be rolling in cash! But I'm broke, so that means...", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2606:0369", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2606:037D", "box": "dialogue", "jp": "……やっぱり執事に責任が。", "en": "......It's the butler's fault after all.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2606:037D", "box": "dialogue", "jp": "……やっぱり執事に責任が。", "en": "...It's the butler's fault after all.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2606:03AF", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2606:03CB", "box": "dialogue", "jp": "なんだとぉ！？@nめちゃくちゃなことなんて@n言ってないわよ！", "en": "What was that?! I'm not saying anything crazy!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2606:0411", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

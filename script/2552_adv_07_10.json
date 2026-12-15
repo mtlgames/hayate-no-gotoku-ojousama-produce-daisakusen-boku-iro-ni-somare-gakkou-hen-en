@@ -54,7 +54,7 @@
 {"id": "2552:0AC3", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2552:0ACD", "box": "dialogue", "jp": "（でも……やっぱり@n　チョコレートくらいは誰かに@n　あげてみたいかな……？）", "en": "(But... I guess I'd still like to give chocolate to someone, at least...?)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2552:0B25", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
-{"id": "2552:0B2F", "box": "dialogue", "jp": "（………………）", "en": "(......)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
+{"id": "2552:0B2F", "box": "dialogue", "jp": "（………………）", "en": "(...)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2552:0B5D", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},
 {"id": "2552:0B67", "box": "dialogue", "jp": "（……いやいやいやいや、@n　いくら何でもそれはちょっと@n　まずいんじゃないかなっ？）", "en": "(...No no no no, that would be kinda bad, wouldn't it, no matter how you look at it?)", "speaker": "Ayumu", "max": 30, "speaker_jp": "歩"},
 {"id": "2552:0BC7", "box": "speaker", "jp": "歩", "en": "Ayumu", "max": 14},

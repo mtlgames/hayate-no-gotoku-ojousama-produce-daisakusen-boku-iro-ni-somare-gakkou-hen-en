@@ -36,7 +36,7 @@
 {"id": "2595:07FF", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2595:0817", "box": "dialogue", "jp": "こんなに頑張るお姉ちゃん@n初めて見たもの。@n良い人が執事になってくれたのね。", "en": "I've never seen you work@nso hard, Sis. You're lucky to@nhave a butler like that.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2595:086F", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2595:087B", "box": "dialogue", "jp": "あ～…えーと……。", "en": "Ahh... um......", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2595:087B", "box": "dialogue", "jp": "あ～…えーと……。", "en": "Ahh... um...", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2595:0899", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2595:08A5", "box": "dialogue", "jp": "で、でもさー！@nそれ言うなら、私以上になぜか@n頑張ってる奴らいるわよね～！", "en": "B-but hey! If we're talking about that, some people are working even harder than me for some reason~!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2595:090F", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

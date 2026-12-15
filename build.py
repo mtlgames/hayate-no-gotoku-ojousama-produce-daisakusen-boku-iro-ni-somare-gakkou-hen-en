@@ -71,6 +71,9 @@ def main():
     OUT.parent.mkdir(exist_ok=True)
     if writes is not None:
         write_log(writes, OUT.parent / "writes.tsv")
+    if mode == "english":
+        from view_strings import write_string_table
+        write_string_table(ndspy.rom.NintendoDSRom(out), OUT.parent / "strings.tsv")
     # scene_states --resume also checks mtime. A byte-identical rebuild
     # should preserve the eligibility of hash-verified state proofs.
     if OUT.is_file() and OUT.read_bytes() == out:

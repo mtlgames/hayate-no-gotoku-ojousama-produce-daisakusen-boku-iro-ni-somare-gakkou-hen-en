@@ -54,6 +54,43 @@ def catalog(rom):
         yield f"banner:{p:04X}", ("banner", title.replace("\n","@n").encode("cp932"))
 
 
+def write_string_table(rom, path="build/strings.tsv"):
+    """Stable synthetic ids for textcover: the viewer draws RAM-resident strings.
+
+    Each viewer run logs these ids rather than transient RAM addresses. The table
+    is a build artifact, so later textcover runs still map logs by literal id.
+    """
+    rows = dict(catalog(rom))
+    Path(path).write_text(
+        "".join(f"{key}\t{index:08X}\n" for index, key in enumerate(rows, 1)), "utf8", newline="\n")
+    return rows
+
+
+def menu_preview(rows):
+    """Adapt menu-only formats to the narrower ADV viewer for widest.py.
+
+    Keep the census byte-exact. For visual previews the ADV VM has neither
+    printf arguments nor a fourth line, so supply test values and paginate.
+    """
+    import textfit
+    for key, (kind, data) in list(rows.items()):
+        if kind != "arm":
+            continue
+        if key in ("arm:10129C", "arm:12B224"):
+            data = data % (12, 31, 23, 59)
+        elif key == "arm:0FF2F0":
+            data = data % 99
+        elif key in ("arm:101178", "arm:1011AC", "arm:1011D0"):
+            data = data % ((b"W" * 20,) * data.count(b"%s"))
+        lines = data.decode("cp932").split("@n")
+        if any(textfit.cells(s, "dialogue") > 30 for s in lines) or len(lines) > 3:
+            lines = [line for s in lines for line in textfit.wrap(s, 30, "dialogue")]
+        for i in range(0, len(lines), 3):
+            page_id = key if not i else f"{key}~{i//3+1}"
+            rows[page_id] = kind, "@n".join(lines[i:i+3]).encode("cp932")
+    return rows
+
+
 def block(rows):
     # 3C (line), literal, 06 (wait for touch). Keep code below COMMON_INIT.
     code = bytearray()
@@ -81,11 +118,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ids", nargs="*")
     parser.add_argument("--list", action="store_true")
+    parser.add_argument("--menu-preview", action="store_true")
     parser.add_argument("--rom", default="build/hayate_en.nds")
     parser.add_argument("--out", type=Path, default=Path("work/qa/viewer"))
+    parser.add_argument("--coverage", action="store_true",
+                        help="log stable textcover ids and skip per-string PNGs")
     args = parser.parse_args()
     rows = dict(catalog(NintendoDSRom.fromFile(args.rom)))
-    rows.update(torture())
+    if args.menu_preview:
+        if args.coverage:
+            parser.error("menu previews cannot be used for coverage")
+        menu_preview(rows)
+    if not args.coverage:
+        rows.update(torture())
     if args.list:
         for key, (kind, data) in rows.items():
             print(key, kind, data.decode("cp932", errors="backslashreplace"))
@@ -103,6 +148,10 @@ def main():
            "--script", "tools/debug/warp.lua", "--var", "SCENE='adv_00_02'",
            "--script", "tools/debug/viewer.lua", "--var", f"VIEW='{path.resolve().as_posix()}'",
            "--var", "IDS={" + ",".join(repr(key) for key in args.ids) + "}", "--smoke"]
+    if args.coverage:
+        order = {key: index for index, key in enumerate(rows, 1)}
+        cmd.extend(["--var", "NO_SHOTS=true", "--var", "TEXT_IDS={"
+                    + ",".join(f"0x{order[key]:X}" for key in args.ids) + "}"])
     subprocess.run(cmd, check=True)
     log = (args.out/"log.txt").read_text("utf8").splitlines()
     pages = [line.split() for line in log if line.startswith("VIEW ")]
@@ -110,9 +159,10 @@ def main():
     addresses = [line.split()[1] for line in log if line.startswith("TEXT ")]
     if seen != args.ids or len(addresses) != len(seen):
         sys.exit(f"viewer reached {seen}, expected {args.ids}")
-    for _, key, _, frame in pages:
-        if not (args.out / f"f{int(frame):06d}.png").is_file():
-            sys.exit(f"missing screenshot for {key}")
+    if not args.coverage:
+        for _, key, _, frame in pages:
+            if not (args.out / f"f{int(frame):06d}.png").is_file():
+                sys.exit(f"missing screenshot for {key}")
     # The same RAM serves different blocks. Keep its mapping with each run.
     (args.out / "strings.tsv").write_text(
         "".join(f"{key}\t{addr}\n" for key, addr in zip(seen, addresses)), "utf8")

@@ -64,7 +64,7 @@
 {"id": "2536:0E48", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2536:0E58", "box": "dialogue", "jp": "うーん、やっぱり負けると@n悔しいわね……。", "en": "Hmm, losing really is frustrating after all...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2536:0E9A", "box": "speaker", "jp": "伊澄", "en": "Isumi", "max": 14},
-{"id": "2536:0EAE", "box": "dialogue", "jp": "………では。", "en": "......Well then.", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
+{"id": "2536:0EAE", "box": "dialogue", "jp": "………では。", "en": "...Well then.", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
 {"id": "2536:0F0C", "box": "speaker", "jp": "サキ", "en": "Saki", "max": 14},
 {"id": "2536:0F20", "box": "dialogue", "jp": "あのっ？@nどっちが勝ったんでしょうか？", "en": "Um? Who won, exactly?", "speaker": "Saki", "max": 30, "speaker_jp": "サキ"},
 {"id": "2536:0F5E", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
@@ -218,7 +218,7 @@
 {"id": "2536:2C30", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2536:2C48", "box": "dialogue", "jp": "あなたの顔見たら、@nなんだか今までの緊張が、@nいっぺんに解けちゃった。", "en": "The moment I saw your face, all the tension just melted away at once.", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2536:2CAE", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2536:2CC6", "box": "dialogue", "jp": "………その…", "en": "......Um...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2536:2CC6", "box": "dialogue", "jp": "………その…", "en": "...Um...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2536:2CE6", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2536:2CFE", "box": "dialogue", "jp": "……頑張ったって、@n言ってくれるかな？", "en": "...Would you tell me I did a good job?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2536:2D3C", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
@@ -244,7 +244,7 @@
 {"id": "2536:3118", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2536:3130", "box": "dialogue", "jp": "…………。", "en": "...", "speaker": "Hinagiku", "max": 30, "same": "2529:0906", "speaker_jp": "ヒナギク"},
 {"id": "2536:3152", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2536:316A", "box": "dialogue", "jp": "………えっと…", "en": "......Um...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2536:316A", "box": "dialogue", "jp": "………えっと…", "en": "...Um...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2536:3190", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2536:31A0", "box": "dialogue", "jp": "……なんて考えると、@nちょっとは涼しく@nなるかな、と思って…。", "en": "...I thought that might give you the chills and cool you off a little...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"}
 ]

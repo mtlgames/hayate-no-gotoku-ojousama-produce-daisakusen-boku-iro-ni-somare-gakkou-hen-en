@@ -144,9 +144,9 @@
 {"id": "2526:1BA0", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2526:1BB6", "box": "dialogue", "jp": "いい加減、認めたらどうですか？", "en": "Isn't it about time you admitted it?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2526:1BFA", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2526:1C10", "box": "dialogue", "jp": "どこからどう見ても１７歳です。", "en": "`\"You're clearly 17, any way you look at it.\"`", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2526:1C10", "box": "dialogue", "jp": "どこからどう見ても１７歳です。", "en": "\"You're clearly 17, any way you look at it.\"", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2526:1C40", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
-{"id": "2526:1C56", "box": "dialogue", "jp": "一言、それで済むんですよ？", "en": "`That's all you have to say, you know?`", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
+{"id": "2526:1C56", "box": "dialogue", "jp": "一言、それで済むんですよ？", "en": "That's all you have to say, you know?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2526:1C9A", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2526:1CB0", "box": "dialogue", "jp": "さ、それはもう真剣に…@n感情を込めて@n言ってみてください。", "en": "Now, say it... in all seriousness, with real feeling.", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"}
 ]

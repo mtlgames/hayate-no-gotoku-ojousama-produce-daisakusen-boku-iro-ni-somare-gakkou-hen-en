@@ -34,7 +34,7 @@
 {"id": "2611:06D4", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2611:06E8", "box": "dialogue", "jp": "ああ………。", "en": "Ahh...", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2611:070A", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2611:0716", "box": "dialogue", "jp": "………。@nすーすー…すぴー。", "en": "...... *Zzz... Zzzzz...*", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2611:0716", "box": "dialogue", "jp": "………。@nすーすー…すぴー。", "en": "... *Zzz... Zzzzz...*", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2611:0783", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2611:0797", "box": "dialogue", "jp": "「ダメっこシスター！」に@nついても言わせてもらうけど！", "en": "While we're at it, let me say something about \"Hopeless Sister!\"", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2611:07E5", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

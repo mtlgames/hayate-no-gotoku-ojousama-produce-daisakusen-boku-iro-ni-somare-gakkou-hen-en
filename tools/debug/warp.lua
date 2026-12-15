@@ -60,7 +60,7 @@ local SCENES = {
   rent={24,"t18,168"},
   artwork={57,"t18,168"},
   music_play={56,"t53,66"},
-  battle={29,stage=3},
+  battle={27},
   performance={29,stage=6},
   results={29,stage=17,score=0x98},
   loss={29,stage=17,score=0xb0},
@@ -71,6 +71,25 @@ local SCENES = {
   keyboard={41,"t180,14","t19,138"},
   room_actions={15},
 }
+-- A direct jump into the command task leaves the rival's assets uninitialized.
+-- Select Maria in the first contest and let the game load the venue and rivals.
+for i=1,22 do
+  local tap="t18,168"
+  if i==7 or i==8 then tap="t135,96" end
+  if i==14 or i==15 then tap="t48,130" end
+  table.insert(SCENES.battle,tap)
+end
+if SCENE=="battle" then
+  L.on_exec(0x020bd788,function()
+    local child=reg(0)
+    -- End the audience presentation through its own fade-out and cleanup.
+    if rd(child+32)==2 then
+      wr(child+52,0)
+      wr(child+32,9)
+      L.log("AUDIENCE_EXIT")
+    end
+  end)
+end
 for i=1,9 do SCENES["venue_"..(i+1)]={70,venue=i} end
 for i=0,17 do SCENES["move_"..i]={29,stage=6,move=i} end
 for _,name in ipairs({"mayonbee","yukiji","penguin","road_fighter","heayan","butler"}) do
@@ -122,7 +141,7 @@ L.on_exec(0x02023428, function()
     L.log("WARP " .. tostring(SCENE) .. " frame " .. L.frame)
   end
 end)
-local queued, switched
+local queued, switched, pinned
 L.on_frame(function(n)
   if not warped then return end
   local active = rd(main+4)==mode and rd(main+32)==task
@@ -155,8 +174,29 @@ L.on_frame(function(n)
     local vm, script = rd(0x02149604), rd(task+44)
     active = rd(task)==0x0211b5ac and rd(task+40)==event and rd(task+36)==5
       and script~=0 and rd(vm)==script and rd(script)==0x20414b49 and rd(vm+28)==1
+    -- ADV 28..32 rolls a topic into local 13. Only the paired tour pins
+    -- its four branch destinations, using this ROM's own relocated labels.
+    if active and TALK_TOPIC and not pinned then
+      local function word(p) return memory.readbyte(p)+256*memory.readbyte(p+1) end
+      local function number(p) return word(p)+65536*word(p+2) end
+      assert(number(script+0x122)==0x0224cd26 and number(script+0x126)==0x3000d,
+             string.format("topic selector %x %x", number(script+0x122), number(script+0x126)))
+      local first = script+0x13a
+      local target = number(first+20*TALK_TOPIC+16)
+      assert(memory.readbyte(script+target)==35, "topic label")
+      for i=0,3 do
+        local op = first+20*i
+        assert(number(op)==0x04240d26 and word(op+14)==i, "topic branch")
+        for j=0,3 do memory.writebyte(op+16+j,math.floor(target/256^j)%256) end
+      end
+      pinned=true
+      L.log("TALK_TOPIC " .. TALK_TOPIC)
+    end
   end
   if scene and (scene.stage or scene.card) then active = active and switched end
+  if SCENE=="battle" then
+    active = rd(main+4)==29 and rd(main+32)==task and rd(task+32)==4
+  end
   if scene and scene.score then active = active and rd(task+32)==18 end
   if scene and scene.move then
     local child=rd(task+0x3c)

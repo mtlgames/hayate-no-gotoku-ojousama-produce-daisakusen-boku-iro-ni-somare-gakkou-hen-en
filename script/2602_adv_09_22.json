@@ -19,7 +19,7 @@
 {"id": "2602:0465", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2602:0479", "box": "dialogue", "jp": "いや、その、悪くないとは@n思ってたけど。", "en": "I mean, well, I thought it wasn't bad.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2602:04AD", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2602:04C1", "box": "dialogue", "jp": "まさか、そこまで@n誉められるとは……。", "en": "But I never thought you'd praise it that much......", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2602:04C1", "box": "dialogue", "jp": "まさか、そこまで@n誉められるとは……。", "en": "But I never thought you'd praise it that much...", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2602:04F3", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2602:0507", "box": "dialogue", "jp": "…恐ろしい。我ながら@n自分の美貌とファッション@nセンスが恐ろしいわ！", "en": "...Frightening. Even I'm frightened by my own beauty and fashion sense!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2602:05AA", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

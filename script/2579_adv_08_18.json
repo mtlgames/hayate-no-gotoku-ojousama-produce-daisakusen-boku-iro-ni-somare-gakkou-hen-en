@@ -78,7 +78,7 @@
 {"id": "2579:1013", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2579:101D", "box": "dialogue", "jp": "…もしかして、@n鷺ノ宮さんって仕事人？", "en": "...Saginomiya-san, are you secretly a hired assassin?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2579:1057", "box": "speaker", "jp": "伊澄", "en": "Isumi", "max": 14},
-{"id": "2579:106B", "box": "dialogue", "jp": "……違います。", "en": "......I am not.", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
+{"id": "2579:106B", "box": "dialogue", "jp": "……違います。", "en": "...I am not.", "speaker": "Isumi", "max": 30, "speaker_jp": "伊澄"},
 {"id": "2579:10AB", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2579:10B5", "box": "dialogue", "jp": "私の勝ちですね～。", "en": "I win~.", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2579:10E7", "box": "speaker", "jp": "サキ", "en": "Saki", "max": 14},

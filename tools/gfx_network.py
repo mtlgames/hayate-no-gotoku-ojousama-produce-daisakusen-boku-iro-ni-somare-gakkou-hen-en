@@ -6,6 +6,7 @@ Extra `fill` values for a row's rect (all others as in gfx.py):
   ey    every column of the rect takes the pixel just above/below it (exported image y), i.e. a band plate whose
         stripes run along the text of a sideways (rot 90) label is continued under the new text
   ex    the same along x (upright art)
+  eyt   use only the upper neighbour when the lower one lies outside the visible screen
   ep    like ey but only where the neighbour is not transparent (leaves 0 where the plate has an end)
 Extra `xscale` value `fit`: squeeze the text just enough to fit the rect along the reading direction
 (never wider than 1); a number is still honoured and also capped by the fit.
@@ -19,6 +20,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gfx  # noqa: E402
+import gfx_cg_env  # noqa: E402,F401  native 3x5 capitals next to variable-width numbers
 import gfx_plate  # noqa: E402  (fill "ink:a,b,c[:dN]" erases lettering and inpaints; palette-row remap of BG art)
 
 PALETTES = {
@@ -29,6 +31,9 @@ gfx.PALETTES.update({k: v for k, v in PALETTES.items() if k not in gfx.PALETTES}
 
 
 def _fill(a, x, y, w, h, mode):
+    if mode == "eyt":
+        a[y:y + h, x:x + w] = a[y - 1, x:x + w]
+        return
     if mode in ("ey", "ep"):
         for xx in range(x, x + w):
             top = a[y - 1, xx] if y > 0 else 0
@@ -142,7 +147,7 @@ def draw_rows(rom, ncgr, part, rows):
             a = _erase_col(a, (x, y, w, h), r["fill"])
         elif str(r["fill"]).startswith("ink:"):
             a = gfx_plate.erase(a, r["rect"], r["fill"])
-        elif r["fill"] in ("ey", "ex", "ep"):
+        elif r["fill"] in ("ey", "ex", "ep", "eyt"):
             _fill(a, x, y, w, h, r["fill"])
         elif r["fill"] == "auto":
             border = np.concatenate([a[y, x:x+w], a[y+h-1, x:x+w], a[y:y+h, x], a[y:y+h, x+w-1]])

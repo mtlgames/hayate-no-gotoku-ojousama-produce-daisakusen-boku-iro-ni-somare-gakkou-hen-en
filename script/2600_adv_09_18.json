@@ -30,7 +30,7 @@
 {"id": "2600:08C6", "box": "speaker", "jp": "マリア", "en": "Maria", "max": 14},
 {"id": "2600:08EC", "box": "dialogue", "jp": "怒りますよ？", "en": "I'm going to get angry, you know?", "speaker": "Maria", "max": 30, "speaker_jp": "マリア"},
 {"id": "2600:090A", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2600:0916", "box": "dialogue", "jp": "………ごめんなさい。", "en": "......I'm sorry.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2600:0916", "box": "dialogue", "jp": "………ごめんなさい。", "en": "...I'm sorry.", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2600:0970", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2600:0998", "box": "dialogue", "jp": "お姉ちゃんに負けるなんて…！@n私、絶対呪われてる！", "en": "Losing to you, Sis...! I must be cursed!", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2600:09DC", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

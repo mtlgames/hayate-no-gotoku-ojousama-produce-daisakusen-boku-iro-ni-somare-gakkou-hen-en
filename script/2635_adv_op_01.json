@@ -8,7 +8,7 @@
 {"id": "2635:01A1", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2635:01AF", "box": "dialogue", "jp": "コホン！@n失礼しました。@n……えっと。", "en": "*Ahem!* Excuse me. ...So, um.", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2635:01EB", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
-{"id": "2635:01F9", "box": "dialogue", "jp": "執事の仕事は大変ですが、@nお嬢様が喜んでくださった時の@n喜びは何ものにも勝りますよね！", "en": "A butler's job is hard, but nothing beats the joy of seeing your ojousama happy, right?", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
+{"id": "2635:01F9", "box": "dialogue", "jp": "執事の仕事は大変ですが、@nお嬢様が喜んでくださった時の@n喜びは何ものにも勝りますよね！", "en": "Being a butler is hard work.{page}But nothing beats seeing your ojousama smile, right?", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2635:025B", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
 {"id": "2635:0269", "box": "dialogue", "jp": "まずは手始めに、@nお嬢様コンテストに出てみるのはいかがでしょう？", "en": "To start things off, how about entering the Ojousama Contest?", "speaker": "Hayate", "max": 30, "speaker_jp": "ハヤテ"},
 {"id": "2635:02B5", "box": "speaker", "jp": "ハヤテ", "en": "Hayate", "max": 14},
