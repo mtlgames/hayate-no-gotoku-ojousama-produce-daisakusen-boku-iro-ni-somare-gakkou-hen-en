@@ -8,6 +8,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 
+import textfit  # noqa: E402
 from view_strings import NintendoDSRom, block, catalog, menu_preview  # noqa: E402
 
 DUMP = ROOT / "rom/hayate.nds"
@@ -24,7 +25,7 @@ def test_widest_menu_preview():
     rows = {
         "arm:10129C": ("arm", b"%2d/%2d %02d:%02d"),
         "arm:1011AC": ("arm", b'%s@n"%s"@nis now for sale!'),
-        "arm:1036E0": ("arm", b"Wrap in demon power, restore HP!@nAttack: Mystic@nDefense: Cool"),
+        "arm:1036E0": ("arm", b"Wrap yourself in demon power and restore HP!@nAttack: Mystic@nDefense: Cool"),
         "2503:0665": ("line", b"I've come up with a killer@nspecial move!"),
     }
     shown = menu_preview(rows.copy())
@@ -34,7 +35,7 @@ def test_widest_menu_preview():
     assert shown["arm:1036E0~2"][1] == b"Defense: Cool"
     for kind, data in shown.values():
         assert len(data.split(b"@n")) <= 3
-        assert all(len(line) <= 30 for line in data.split(b"@n"))
+        assert all(textfit.cells(line.decode("cp932"), "dialogue") <= 30 for line in data.split(b"@n"))
 
 
 def test_tour_uses_same_topic_in_both_roms():

@@ -19,7 +19,43 @@ import gfx  # noqa: E402
 import gfx_plate  # noqa: E402
 import gfx_save  # noqa: E402,F401  (band fill)
 
-EDGE_PTS = [(0, 28), (6, 31), (12, 34), (20, 36), (45, 36), (65, 35), (78, 35), (84, 33), (90, 30), (96, 29)]
+# Font column "MochiyTight" (the contest group's hand-fixed 1-bit glyphs: its "s" reads as an s, the font's own as an
+# "a"/"ɛ"). Only its mask is borrowed: the rest of gfx_contest's hooks are undone so the other charsel rows draw as before.
+_saved = (gfx.text_mask, gfx.draw_rows, gfx.blocks_obj)
+import gfx_contest  # noqa: E402
+
+_tight_mask = gfx_contest._tight_mask
+gfx.text_mask, gfx.draw_rows, gfx.blocks_obj = _saved
+_plain_mask = gfx.text_mask
+
+
+# Silkscreen-Bold fills its W in (6 x 5 px, no inner strokes). Font column "SilkscreenBoldW": a first "W" is the hand
+# drawn bold W below (7 x 5, 2 px outer strokes, 1 px centre stem, visible gaps), the rest is Silkscreen-Bold.
+_BOLD_W = ["##...##",
+           "##.#.##",
+           "##.#.##",
+           "#######",
+           ".##.##."]
+
+
+def _mask_with_tight(r):
+    if r["font"] == "MochiyTight":
+        return _tight_mask(r)
+    if r["font"] == "SilkscreenBoldW" and r["text"][:1] in "Ww":
+        w = np.array([[c == "#" for c in row] for row in _BOLD_W])
+        rest = _plain_mask(dict(r, font="Silkscreen-Bold.ttf", text=r["text"][1:], rot="0"))
+        h = max(w.shape[0], rest.shape[0])
+        m = np.zeros((h, w.shape[1] + 1 + rest.shape[1]), bool)
+        m[h - w.shape[0]:, :w.shape[1]] = w
+        m[h - rest.shape[0]:, w.shape[1] + 1:] = rest
+        rot = int(r.get("rot") or 0)
+        return np.rot90(m, -(rot // 90)) if rot else m
+    return _plain_mask(r)
+
+
+gfx.text_mask = _mask_with_tight
+
+EDGE_PTS =[(0, 28), (6, 31), (12, 34), (20, 36), (45, 36), (65, 35), (78, 35), (84, 33), (90, 30), (96, 29)]
 STRIPE = [108, 97, 104, 104, 102]
 
 _erase = gfx_plate.erase

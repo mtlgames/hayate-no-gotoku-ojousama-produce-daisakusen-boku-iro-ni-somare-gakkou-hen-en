@@ -60,7 +60,7 @@
 {"id": "2597:0EC6", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
 {"id": "2597:0ED2", "box": "dialogue", "jp": "ほっほーう！@nその希望、この私が@n全て打ち砕いてやるわー！", "en": "Oho-ho! I'll smash every last one of those hopes to pieces!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2597:0F36", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},
-{"id": "2597:0F42", "box": "dialogue", "jp": "天下一お嬢様になって@nチョコを山ほど貢がれる計画を@n邪魔をする気か～！", "en": "You'd get in the way of my plan to be the greatest ojousama ever and get showered with mountains of chocolate~?!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
+{"id": "2597:0F42", "box": "dialogue", "jp": "天下一お嬢様になって@nチョコを山ほど貢がれる計画を@n邪魔をする気か～！", "en": "You'd ruin my plan to become the greatest ojousama ever and get showered with mountains of chocolate~?!", "speaker": "Yukiji", "max": 30, "speaker_jp": "雪路"},
 {"id": "2597:0FA8", "box": "speaker", "jp": "泉", "en": "Izumi", "max": 14},
 {"id": "2597:0FBA", "box": "dialogue", "jp": "あの桂ちゃん、@nバレンタインの@n目的間違えてるよ？", "en": "Umm, Katsura-chan, you've got the whole point of Valentine's wrong, y'know?", "speaker": "Izumi", "max": 30, "speaker_jp": "泉"},
 {"id": "2597:1004", "box": "speaker", "jp": "雪路", "en": "Yukiji", "max": 14},

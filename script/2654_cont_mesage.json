@@ -36,7 +36,7 @@
 {"id": "2654:0B4D", "box": "contest", "jp": "さぁ、ファン待望の@n夢の対決！@n対戦プレイの開始です！", "en": "The dream match fans@nhave waited for!@nVersus play begins!", "max": 20},
 {"id": "2654:0B96", "box": "contest", "jp": "@1と@n%1@n執事は、会場右側！", "en": "@1@n%1@n(butler) right side!", "max": 20},
 {"id": "2654:0BC5", "box": "contest", "jp": "@2と@n%2@n執事は、左側に構えた！", "en": "@2@n%2@n(butler) left side!", "max": 20},
-{"id": "2654:0BF5", "box": "contest", "jp": "会場にぞくぞくと観客が@n入場してまいりました！", "en": "The audience is@npouring into the@nvenue!", "max": 20},
+{"id": "2654:0BF5", "box": "contest", "jp": "会場にぞくぞくと観客が@n入場してまいりました！", "en": "Here comes the@naudience, pouring@ninto the venue!", "max": 20},
 {"id": "2654:0C27", "box": "contest", "jp": "さぁ一斉に観客が@n場内におしよせて@nまいりました！", "en": "Now the audience is@nflooding into the@nhall all at once!", "max": 20},
 {"id": "2654:0C5D", "box": "contest", "jp": "会場の門が開いて@n観客がなだれこんで@nまいりました！", "en": "The gates open and@nthe audience comes@nflooding in!", "max": 20},
 {"id": "2654:0C95", "box": "contest", "jp": "さぁ来ました！@n今日最初の観客たち@nの入場です。", "en": "Here they come! The@nday's first audience@nis entering!", "max": 20},

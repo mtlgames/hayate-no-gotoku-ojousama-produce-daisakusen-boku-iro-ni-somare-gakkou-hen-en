@@ -64,14 +64,15 @@
 1101_s1107	outside	room: plate caps / weekday cells repainted 1-2 px past the rect; art intact
 1342_s1344	outside	schedule: title-band edge repainted by the stat rows; art intact
 1350_s1351	outside	schedule: title-band edge repainted by the stat rows; art intact
+1350_raw	outside	schedule: the TYPE label's white outline reaches y147 x19 (one near-white 237 speck beside the coin rim becomes 238); the band rebuild itself stays inside its rect
 246_c10	spill	setup: 1-2 px ink-fix rows beside the button rim; no Japanese left
 246_c12	spill	setup: 1-2 px ink-fix rows beside the button rim; no Japanese left
 246_c42	spill	setup: 1-2 px ink-fix rows beside the button rim; no Japanese left
 246_c43	spill	setup: 1-2 px ink-fix rows beside the button rim; no Japanese left
 246_c44	spill	setup: 1-2 px ink-fix rows beside the button rim; no Japanese left
-246_c47	outside	setup: 1-3 px of plate edge repainted; art intact
-246_c48	outside	setup: 1-3 px of plate edge repainted; art intact
-246_c49	outside	setup: 1-3 px of plate edge repainted; art intact
+246_c47	outside	setup: ~100 px, all in the 8-px rim band round the old glyph (top lobes, left/right rim, the shading bands under the label); every pixel stays inside the original bubble outline; face and body art intact
+246_c48	outside	setup: ~50 px, same rim band as c47 (pressed state); every pixel stays inside the original bubble outline; face and body art intact
+246_c49	outside	setup: ~100 px, same rim band as c47 (dimmed state); every pixel stays inside the original bubble outline; face and body art intact
 242_s245	outside	setup: 1-3 px of plate edge repainted; art intact
 1275_s1276	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
 1275_raw	outside	shops: 1 px of trait-bar lettering ascenders/descenders past the 12-px rects; art intact
@@ -86,9 +87,9 @@
 1293_c26	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
 1293_c27	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
 1293_c28	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
-1293_c29	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps); art intact
-1293_c30	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps); art intact
-1293_c31	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps); art intact
+1293_c29	outside	shops: plate caps restored from the matching Yes cell (gfx_shops restore_caps, CAP_OVERRIDE); art intact
+1293_c30	outside	shops: plate caps restored from the matching Yes cell (gfx_shops restore_caps, CAP_OVERRIDE); art intact
+1293_c31	outside	shops: plate caps restored from the matching Yes cell (gfx_shops restore_caps, CAP_OVERRIDE); art intact
 1293_c64	outside	shops: tilted "RENTED" stamp interior repainted by gfx_shops draw_stamp; frame intact
 1323_c23	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
 1323_c24	outside	shops: plate caps restored from the Back cell (gfx_shops restore_caps) and logo edge; art intact
@@ -108,3 +109,4 @@
 1323_c58	outside	shops: small category tag repainted by gfx_shops paint_circles; border intact
 1971_eff_obj_039	outside	tex: SAKE seal ring drawn 1 px past the rect; art intact
 233_s234	outside	tutorial: location tags ROOM/YARD/HALL repainted past the rect edge; art intact
+1280_c1	outside	shops: grey-brown leftover of the JP logo blade under TsunBuster cleared to the card background (clear_card_smudge); art intact

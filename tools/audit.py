@@ -3,8 +3,9 @@
 Checks a built ROM against rom/hayate.nds without trusting the build's own writers:
   - NDS container: header fields & CRC16 via romdiff, 0x200..0x4000, ARM9 post-data, ARM7, overlay tables,
     FNT, FAT entries/non-overlap/exact lengths, inter-file and tail 0xFF padding.
-  - Fonts (1936-1938): exact 6 CMAP bytes per font via romdiff.
-  - ARM9: exact translated slot targets & crt0 words (head), exact English pool payloads, unchanged original
+  - Fonts (1936-1938): exact 6 CMAP bytes, Latin glyphs and CWDH entries (vwf.font_writes) via romdiff.
+  - ARM9: exact translated slot targets, crt0 words and the two VWF call sites (head), exact English pool
+    payloads and VWF hook, unchanged original
     24-byte autoload table, exact 12-byte new autoload descriptor — all via romdiff.
   - Banner: exact UTF-16LE title fields & CRC16 via romdiff.
   - Script banks (2487-2683): 21 text-free banks byte-identical; 176 changed banks have exact literals,
@@ -46,6 +47,7 @@ import phase6_check  # noqa: E402
 import recon  # noqa: E402
 import romdiff  # noqa: E402
 import textfit  # noqa: E402
+import vwf  # noqa: E402
 from skill import SCRIPTS  # noqa: E402
 
 PY = [sys.executable, "-X", "utf8"]
@@ -194,7 +196,7 @@ def audit_container(orig_bytes, new_bytes, orig_rom, new_rom):
 
 
 def audit_fonts(orig_rom, new_rom):
-    """Verify exact 6 CMAP alias bytes per NFTR font (1936..1938) with romdiff."""
+    """Verify the 6 CMAP alias bytes and the vwf Latin glyph/CWDH writes per NFTR font (1936..1938)."""
     bad, expected = [], {}
     for i in range(1936, 1939):
         orig = bytes(orig_rom.files[i])
@@ -217,6 +219,8 @@ def audit_fonts(orig_rom, new_rom):
         if not writes:
             bad.append(f"font {i}: CMAP range for 0x81AD not found")
             continue
+        for off, data, label in vwf.font_writes(orig, mapping):
+            writes.append((off, orig[off:off + len(data)], data, f"font:{i}:{label}"))
         errs, _ = romdiff.check(orig, new, (), writes)
         bad.extend(f"font {i}: {e}" for e in errs[:10])
         expected[f"font:{i}"] = writes
@@ -265,6 +269,10 @@ def audit_arm9(orig_rom, new_rom, arm_rows, tl):
         struct.pack("<I", insert.POOL + S),
         "arm9:crt0:arena_lo",
     ))
+
+    for site, want, patch, label in vwf.head_patches():
+        head_writes.append((site - insert.BASE, want, patch, label))
+    pool_writes.append((vwf.HOOK_REL, bytes(0x100), vwf.region(), "arm9:pool:vwf_hooks"))
 
     errs, _ = romdiff.check(orig[:T], new[:T], (), head_writes)
     bad.extend(f"ARM9 head: {e}" for e in errs[:10])

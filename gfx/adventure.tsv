@@ -1,49 +1,55 @@
 ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	leading
 202	raw	336,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	336,24,16,110	Sanzenin Estate	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	0.88	90	-	0
+202	raw	336,20,16,118	Sanzenin  Estate	MochiyPopOne-Regular.ttf	10	14	10	-	-	c	1.0	90	-	0
 202	raw	320,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	320,24,16,110	Naginagi Land	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
+202	raw	320,20,16,118	Naginagi  Land	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
 202	raw	304,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	304,24,16,110	Residential Area	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	0.86	90	-	0
+202	raw	304,20,16,118	Residential   Area	MochiyPopOne-Regular.ttf	10	14	10	-	-	c	1.0	90	-	0
 202	raw	288,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	288,24,16,110	Hakuo Courtyard	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	0.85	90	-	0
+202	raw	288,20,16,118	Hakuo  Courtyard	MochiyPopOne-Regular.ttf	10	14	10	-	-	c	1.0	90	-	0
 202	raw	272,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	272,24,16,110	Hakuo Classroom	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	0.81	90	-	0
+202	raw	272,20,16,118	Hakuo  Classroom	MochiyPopOne-Regular.ttf	10	14	10	-	-	c	1.0	90	-	0
 202	raw	256,24,16,128		MochiyPopOne-Regular.ttf	11	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	256,24,16,110	Hakuo Council Room	MochiyPopOne-Regular.ttf	11	14	10	-	-	c	0.77	90	-	0
+202	raw	256,20,16,118	Hakuo   Council  Room	MochiyPopOne-Regular.ttf	9	14	10	-	-	c	1.0	90	-	0
 202	raw	240,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	240,24,16,110	Hakuo Clock Tower	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	0.74	90	-	0
+202	raw	240,20,16,118	Hakuo   Clock   Tower	MochiyPopOne-Regular.ttf	9	14	10	-	-	c	1.0	90	-	0
 202	raw	224,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	224,24,16,110	Hakuo Hall	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
+202	raw	224,20,16,118	Hakuo  Hall	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
 202	raw	208,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	208,24,16,110	Hakuo Main Gate	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	0.85	90	-	0
+202	raw	208,20,16,118	Hakuo  Main  Gate	MochiyPopOne-Regular.ttf	10	14	10	-	-	c	1.0	90	-	0
 202	raw	192,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	192,24,16,110	Hakuo Forest	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
-202	raw	176,24,16,128		MochiyPopOne-Regular.ttf	10	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	176,24,16,110	Rental Shop Tachibana	MochiyPopOne-Regular.ttf	10	14	10	-	-	c	0.72	90	-	0
-202	raw	160,24,16,128		MochiyPopOne-Regular.ttf	10	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	160,24,16,110	Dress Shop Tachibana	MochiyPopOne-Regular.ttf	10	14	10	-	-	c	0.74	90	-	0
+202	raw	192,20,16,118	Hakuo  Forest	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
+202	raw	176,8,16,144		MochiyPopOne-Regular.ttf	10	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
+202	raw	176,8,16,142	Rental  Shop  Tachibana	MochiyPopOne-Regular.ttf	8	14	10	-	-	c	0.95	90	-	0
+202	raw	160,8,16,144		MochiyPopOne-Regular.ttf	10	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
+202	raw	160,8,16,142	Dress  Shop  Tachibana	MochiyPopOne-Regular.ttf	8	14	10	-	-	c	1.0	90	-	0
 202	raw	144,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	144,24,16,110	Underdog Park	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	0.99	90	-	0
+202	raw	144,20,16,118	Underdog  Park	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
 202	raw	128,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	128,24,16,110	Shopping Street	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	0.87	90	-	0
-202	raw	112,24,16,128		MochiyPopOne-Regular.ttf	10	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	112,24,16,110	Shopping St. Item Shop	MochiyPopOne-Regular.ttf	10	14	10	-	-	c	0.75	90	-	0
+202	raw	128,20,16,118	Shopping  Street	MochiyPopOne-Regular.ttf	10	14	10	-	-	c	1.0	90	-	0
+202	raw	112,8,16,144		MochiyPopOne-Regular.ttf	10	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
+202	raw	112,8,16,142	Shopping  St.  Item  Shop	MochiyPopOne-Regular.ttf	8	14	10	-	-	c	0.95	90	-	0
 202	raw	96,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	96,24,16,110	Legendary Tree	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	0.92	90	-	0
+202	raw	96,20,16,118	Legendary  Tree	MochiyPopOne-Regular.ttf	11	14	10	-	-	c	1.0	90	-	0
 202	raw	80,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	80,24,16,110	Waiting Room	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
+202	raw	80,20,16,118	Waiting  Room	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
 202	raw	64,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	64,24,16,110	Hakuo Hall	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
+202	raw	64,20,16,118	Hakuo  Hall	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
 202	raw	48,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	48,24,16,110	Event Stage	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
+202	raw	48,20,16,118	Event  Stage	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	1.0	90	-	0
 202	raw	32,21,16,131		MochiyPopOne-Regular.ttf	11	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	32,24,16,110	Alexan Marco Church	MochiyPopOne-Regular.ttf	11	14	10	-	-	c	0.72	90	-	0
+202	raw	32,21,16,116	Alexan  Marco  Church	MochiyPopOne-Regular.ttf	8	14	10	-	-	c	1.0	90	-	0
 202	raw	16,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	16,24,16,110	Maya's Spaceship	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	0.79	90	-	0
+202	raw	16,20,16,118	Maya's  Spaceship	MochiyPopOne-Regular.ttf	10	14	10	-	-	c	1.0	90	-	0
 202	raw	0,24,16,128		MochiyPopOne-Regular.ttf	12	14	-	-	ink:4,6,7,8,9,10,11,12,13,14,15	c	1	90	-	0
-202	raw	0,24,16,110	Hakuo Grand Hall	MochiyPopOne-Regular.ttf	12	14	10	-	-	c	0.82	90	-	0
-203	s226	223,54,10,82		MochiyPopOne-Regular.ttf	9	62	-	-	255	c	1	90	-	0
-203	s226	223,54,10,82	Please choose	MochiyPopOne-Regular.ttf	9	62	-	-	-	c	0.9	90	-	0
+202	raw	0,20,16,118	Hakuo  Grand  Hall	MochiyPopOne-Regular.ttf	10	14	10	-	-	c	1.0	90	-	0
+203	s226	223,52,10,85		MochiyPopOne-Regular.ttf	9	62	-	-	255	c	1	90	-	0
+203	s226	212,54,6,81		MochiyPopOne-Regular.ttf	9	62	-	-	255	c	1	90	-	0
+203	s226	218,54,1,81		MochiyPopOne-Regular.ttf	9	62	-	-	160	c	1	90	-	0
+203	s226	219,54,1,81		MochiyPopOne-Regular.ttf	9	62	-	-	91	c	1	90	-	0
+203	s226	220,54,1,81		MochiyPopOne-Regular.ttf	9	62	-	-	30	c	1	90	-	0
+203	s226	221,54,1,81		MochiyPopOne-Regular.ttf	9	62	-	-	226	c	1	90	-	0
+203	s226	222,54,1,81		MochiyPopOne-Regular.ttf	9	62	-	-	255	c	1	90	-	0
+203	s226	223,54,10,82	Please choose	MochiyPopOne-Regular.ttf	8	62	-	-	-	c	1.0	90	-	0
 217	c0	24,37,20,27		MochiyPopOne-Regular.ttf	11	149	-	-	ink:147,149,151,152,153,154,155,156,157	c	1	90	-	0
 217	c0	24,37,20,27	Can't\nshow!	MochiyPopOne-Regular.ttf	9	149	-	-	-	c	0.8	90	-	-2

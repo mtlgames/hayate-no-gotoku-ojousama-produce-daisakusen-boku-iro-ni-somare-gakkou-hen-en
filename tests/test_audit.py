@@ -56,8 +56,8 @@ def _clone_rom(rom_bytes):
 def test_clean_build_passes_full_audit(built):
     bad, summary = audit.audit_rom(built["orig_bytes"], built["new_bytes"], built["writes_tsv"])
     assert bad == [], bad
-    assert "176/197 script, 3 font, 449 gfx/tex" in summary
-    assert "628 files changed" in summary
+    assert "176/197 script, 3 font, 452 gfx/tex" in summary
+    assert "631 files changed" in summary
 
 
 def test_zeroing_font_byte0_fails(built):

@@ -2,8 +2,11 @@
 
     python -X utf8 tools/coverage.py [--jobs 4]
 
-Runs are resumable. A ROM or viewer change archives the old run tree, because
-textcover must never count a string merely because an older build displayed it.
+Runs are resumable. A change to the text engine (ARM9, overlays, the three
+NFTR fonts) or the viewer archives the old run tree, because textcover must
+never count a string merely because an older build displayed it. A chunk is
+reused only when its ids and exact string bytes match too, so a graphics-only
+rebuild redraws nothing and a script edit redraws only the chunks it touched.
 The viewer logs stable synthetic ids from build/strings.tsv, not transient RAM
 addresses. Per-string screenshots are disabled here; visual QA uses targeted
 widest-string viewer runs and the scene tour.
@@ -35,8 +38,22 @@ def digest(path):
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
-def version(rom):
-    return "".join(digest(p) for p in (rom, *INPUTS))
+FONTS = ("Font/LC_H.NFTR", "Font/LC_V.NFTR", "Font/LC_VR.NFTR")
+
+
+def version(nds):
+    """Everything that decides how a string is drawn, but not the strings."""
+    h = hashlib.sha256()
+    h.update(nds.arm9)
+    for _, overlay in sorted(nds.loadArm9Overlays().items()):
+        h.update(overlay.data)
+    for name in FONTS:
+        h.update(nds.getFileByName(name))
+    return h.hexdigest() + "".join(digest(p) for p in INPUTS)
+
+
+def text_digest(rows):
+    return hashlib.sha256(block(rows)).hexdigest()
 
 
 def chunks(rows, limit=4000):
@@ -56,14 +73,15 @@ def chunks(rows, limit=4000):
     return out
 
 
-def completed(run, ids):
-    """A resume entry is valid only with its exact id list and complete log."""
+def completed(run, ids, text):
+    """A resume entry is valid only with its exact ids, bytes and complete log."""
     stamp = run / "completed.json"
     log = run / "log.txt"
     if not stamp.is_file() or not log.is_file():
         return False
     try:
-        if json.loads(stamp.read_text("utf8"))["ids"] != ids:
+        saved = json.loads(stamp.read_text("utf8"))
+        if saved["ids"] != ids or saved.get("text") != text:
             return False
         lines = log.read_text("utf8").splitlines()
         seen = [line.split()[1] for line in lines if line.startswith("VIEW ")]
@@ -76,7 +94,8 @@ def run_one(rom, out, number, rows):
     name = f"c{number:04d}"
     run = out / name
     ids = [key for key, _ in rows]
-    if completed(run, ids):
+    text = text_digest(rows)
+    if completed(run, ids, text):
         return name, None
     logs = out / "_logs"
     logs.mkdir(parents=True, exist_ok=True)
@@ -90,7 +109,7 @@ def run_one(rom, out, number, rows):
         with (logs / f"{name}.driver.log").open("w", encoding="utf8") as driver:
             rc = subprocess.run(cmd, cwd=ROOT, stdout=driver, stderr=subprocess.STDOUT).returncode
         if rc == 0 and completed_log(run, ids):
-            (run / "completed.json").write_text(json.dumps({"ids": ids}, indent=2) + "\n", "utf8")
+            (run / "completed.json").write_text(json.dumps({"ids": ids, "text": text}, indent=2) + "\n", "utf8")
             return name, None
         last = f"exit {rc}; see {(logs / (name + '.driver.log')).relative_to(ROOT)}"
     return name, last
@@ -113,9 +132,10 @@ def main(argv=None):
     ap.add_argument("--jobs", type=int, default=4)
     args = ap.parse_args(argv)
     rom, out = args.rom.resolve(), args.out.resolve()
-    rows = write_string_table(NintendoDSRom.fromFile(str(rom)), ROOT / "build/strings.tsv")
+    nds = NintendoDSRom.fromFile(str(rom))
+    rows = write_string_table(nds, ROOT / "build/strings.tsv")
     groups = chunks(rows)
-    key = version(rom)
+    key = version(nds)
     stamp = out / "inputs.json"
     if out.exists() and (not stamp.is_file() or json.loads(stamp.read_text("utf8")).get("version") != key):
         old = out.with_name(out.name + "_old_" + time.strftime("%Y%m%d_%H%M%S"))

@@ -12,7 +12,7 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...' (titles: plain), …… / … -> "...", ！？ -> ?!, ～ -> ~ (sparingly), ♪ ★ ☆ kept (they cost 2 cells).
-- お嬢様 after a name: "-ojousama" (Nagi-ojousama, @j-ojousama). Bare お嬢様 as a form of address (Hayate, butlers, maids): "Ojousama". お嬢様 as a common noun (the heroine you produce, "a young lady"): "young lady" or "ojousama" when it is the game's title term, e.g. "the Ojousama Contest".
+- お嬢様 after a name: "-ojousama" (Nagi-ojousama, @j-ojousama). Bare お嬢様 as a form of address (Hayate, butlers, maids): "Ojousama". お嬢様 as a common noun: "ojousama" when it names the game's concept, the status the heroine is trained into or a butler serves ("a genuine ojousama", "quite the ojousama", "the greatest ojousama", "my ojousama", "the Ojousama Contest"); "young lady" / "ladylike" where the Japanese only describes manners or a girl in general (D18).
 - Only ASCII plus ♪ ★ ☆. No literal @ { } % & in English: those are game codes.
 - Voices: see docs/style-reference.md.
 
@@ -131,11 +131,12 @@ Names follow the official English release (Viz Media, "Hayate the Combat Butler"
 - Room menu: Next Day, Town, Shops, Arcade, Duty Room, Attic Room, Actions left:, Hakuo Campus
 - Moods: Happy, Fair, Normal, Grumpy, Upset
 - Contest stances: All-Out, Defense, Balance, Flair; counters: Current Fans; rounds: Rd. N
-- Shop episode banners: Episode N, Finale; ending: THE END
-- Buttons: OK (決定), Back (戻る), Yes/No (はい/いいえ), Done (完了), Next (進む), Prev/Next (前ページ/次ページ), Rent (借りる), Buy (買う), Restore Defaults (デフォルトに戻す)
+- Shop episode banners and rental lists (第N章): Episode N, Finale; ending: THE END
+- Contest swap button (切替): Swap on move-select; a ⇄ arrow pair on the audience two-stone toast 612 (D13; "Switch" does not fit)
+- Buttons: OK (決定), Back (戻る), Yes/No (はい/いいえ), Done (完了), Next (進む; "GO", one letter per stone, on the audience two-stone toast 612, where a split NEXT reads as "NE x XT"), Prev/Next (前ページ/次ページ), Rent (借りる), Buy (買う), Restore Defaults (デフォルトに戻す)
 - Move animation button: Skip (スキップ)
 - Purchase prompts: How many to buy? (いくつ買いますか？), Is this correct? (これでよろしいですか？)
-- Labels: Name (名前), Date (日付), Current Fans (現在ファン数), To Contest (大会まで), Profile (プロフィール), Age/yr/Ht./Wt. (年齢/歳/身長/体重), Skip Scenes (演出スキップ), Details (詳細), Stats (能力), Appeal Skill (アピール技), Owned (所持数), Outfit (着ている服), Rented (レンタル中), Rules (ルール説明), Rewards (入手アイテム), Scores (結果発表)
+- Labels: Name (名前), Date (日付), Current Fans (現在ファン数), To Contest (大会まで), Profile (プロフィール), Age/yr/Ht./Wt. (年齢/歳/身長/体重), Skip Scenes (演出スキップ), Details (詳細; "Info" on the 19 px contest-venue tab, where Details cannot fit, D16), Stats (能力), Appeal Skill (アピール技), Owned (所持数), Outfit (着ている服), Rented (レンタル中), Rules (ルール説明), Rewards (入手アイテム), Scores (結果発表)
 - Shops: Equipped Appeal Video, Rent this video?, Buy this item?, How many to buy?, Use this item?; series logos use the chapter titles in script/arm.json (Ojousama Rangers TsunBuster, The Ojousama Ace, Afternoon Ojousama, Ojousama? Maid Corps, The Strangest Legend)
 - Move videos (vtr): Normal / Special V / Unique (通常/必殺V/固有), Move (ワザ); titles = each move's `en` in script/arm.json
 - Minigames: Tsundere Bell (ツンデレベル), canopy bike (屋形自転車), After All Garden Quest (けっきょく難局庭冒険)

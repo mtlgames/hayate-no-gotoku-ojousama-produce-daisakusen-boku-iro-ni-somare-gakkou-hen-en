@@ -2,25 +2,31 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1108	s1109	110,131,12,52		MochiyPopOne-Regular.ttf	10	1	-	-	15	c	1	90	-	0
 1108	s1109	218,146,15,35	Hira	MochiyPopOne-Regular.ttf	10	15	6	-	9	c	0.9	90	-	0
 1108	s1109	193,128,15,38	Kata	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.9	90	-	0
-1108	s1109	112,144,10,40	Delete	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.8	90	-	0
+1108	s1109	112,136,10,40	Delete	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.8	90	-	0
 1108	s1109	84,131,12,52	Space	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.9	90	-	0
 1113	s1114	110,131,12,52		MochiyPopOne-Regular.ttf	10	1	-	-	15	c	1	90	-	0
 1113	s1114	218,146,15,35	Hira	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.9	90	-	0
 1113	s1114	193,128,15,38	Kata	MochiyPopOne-Regular.ttf	10	15	6	-	9	c	0.9	90	-	0
-1113	s1114	112,144,10,40	Delete	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.8	90	-	0
+1113	s1114	112,136,10,40	Delete	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.8	90	-	0
 1113	s1114	84,131,12,52	Space	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.9	90	-	0
 1115	s1116	110,131,12,52		MochiyPopOne-Regular.ttf	10	1	-	-	15	c	1	90	-	0
 1115	s1116	218,146,15,35	Hira	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.9	90	-	0
 1115	s1116	193,128,15,38	Kata	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.9	90	-	0
-1115	s1116	112,144,10,40	Delete	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.8	90	-	0
+1115	s1116	112,136,10,40	Delete	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.8	90	-	0
 1115	s1116	84,131,12,52	Space	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.9	90	-	0
 1117	s1118	110,131,12,52		MochiyPopOne-Regular.ttf	10	1	-	-	15	c	1	90	-	0
 1117	s1118	218,146,15,35	Hira	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.9	90	-	0
 1117	s1118	193,128,15,38	Kata	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.9	90	-	0
-1117	s1118	112,144,10,40	Delete	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.8	90	-	0
+1117	s1118	112,136,10,40	Delete	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.8	90	-	0
 1117	s1118	84,131,12,52	Space	MochiyPopOne-Regular.ttf	10	1	-	-	15	c	0.9	90	-	0
-1133	c2	35,14,19,108	Your Name	MochiyPopOne-Regular.ttf	14	8	1	12	0	c	1	90	-	0
-1133	c1	1,34,14,94	Enter Name	MochiyPopOne-Regular.ttf	10	4	1	12	0	c	1	90	-	0
+1133	c2	35,14,19,108	Your   Name	MochiyPopOne-Regular.ttf	14	8	1	12	0	c	1	90	-	0
+1133	c2	34,17,1,99		MochiyPopOne-Regular.ttf	11	0	-	-	1	c	1	90	-	0
+1133	c2	33,17,1,99		MochiyPopOne-Regular.ttf	11	0	-	-	12	c	1	90	-	0
+1133	c2	32,17,1,99		MochiyPopOne-Regular.ttf	11	0	-	-	13	c	1	90	-	0
+1133	c2	31,17,1,99		MochiyPopOne-Regular.ttf	11	0	-	-	13	c	1	90	-	0
+1133	c2	30,17,1,99		MochiyPopOne-Regular.ttf	11	0	-	-	9	c	1	90	-	0
+1133	c2	29,17,1,99		MochiyPopOne-Regular.ttf	11	0	-	-	1	c	1	90	-	0
+1133	c1	1,34,14,94	Enter   Name	MochiyPopOne-Regular.ttf	11	4	1	12	0	c	1	90	-	0
 1135	c1	0,0,29,48		MochiyPopOne-Regular.ttf	12	8	-	-	-	c	1	90	clean:c3:0	0
 1135	c1	9,6,18,36	OK	MochiyPopOne-Regular.ttf	12	8	1	12	-	c	1	90	-	0
 1135	c3	0,0,27,48		MochiyPopOne-Regular.ttf	12	8	-	-	-	c	1	90	under	0

@@ -5,6 +5,7 @@ import struct
 
 from ndspy import _common
 from recon import cmap, label_slots, literals, u32
+import vwf
 
 BASE = 0x2000000
 POOL = 0x214f420
@@ -42,6 +43,8 @@ def fonts(rom, writes=None):
                 break
             pos = nxt
         assert pos
+        for off, data, label in vwf.font_writes(orig, mapping):
+            put(font, off, data, f"font:{i}:{label}", orig, log)
         if writes is not None:
             writes[f"font:{i}"] = log
         rom.files[i] = bytes(font)
@@ -154,9 +157,18 @@ def menus(data, rows, writes=None):
             pool_log.append((rel, bytes(len(payload)), payload, f"arm9:pool:{row['id']}"))
         out.extend(payload)
         out.extend(bytes(-len(out) % 4))
-    assert len(out) <= TABLE+SIZE, "ARM9 English pool overflow"
+    assert (POOL, SIZE) == (vwf.POOL, vwf.POOL_SIZE)
+    assert len(out) <= TABLE+vwf.HOOK_REL, "ARM9 English pool overflow (into the VWF hook)"
     # crt0 copies ITCM and DTCM first. Keep the BSS clear range untouched.
+    out.extend(bytes(TABLE+vwf.HOOK_REL-len(out)))
+    code = vwf.region()
+    if pool_log is not None:
+        pool_log.append((vwf.HOOK_REL, bytes(len(code)), code, "arm9:pool:vwf_hooks"))
+    out.extend(code)
     out.extend(bytes(TABLE+SIZE-len(out)))
+    for site, want, new, label in vwf.head_patches():
+        assert orig[site-BASE:site-BASE+len(want)] == want
+        put(out, site-BASE, new, label, orig, head_log)
     put(out, 0xb9c, struct.pack("<II", BASE+len(out), BASE+len(out)+36), "arm9:crt0:autoload_tbl", orig, head_log)
     put(out, 0x9d20, struct.pack("<I", POOL+SIZE), "arm9:crt0:arena_lo", orig, head_log)
     out.extend(orig[TABLE:])

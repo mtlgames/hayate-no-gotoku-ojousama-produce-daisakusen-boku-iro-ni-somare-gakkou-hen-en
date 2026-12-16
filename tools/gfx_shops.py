@@ -11,8 +11,38 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gfx  # noqa: E402
 import gfx_plate  # noqa: E402  (fill "ink:..." inpaint erase, for the rental video covers 1280-1285 c1)
+import gfx_setup  # noqa: E402  (paint_tab: the "Details" chip stretched to the English label)
 
 gfx.draw_rows = gfx_plate._draw_rows  # the erase only: gfx_plate's BG palette-row remap would recolour 1275_s1276
+
+# Hand-made 4-5 px wide, 7 px tall lowercase for the "Tsundere" type badge (1293 c58, font column "pix5x7", size and
+# xscale ignored, 1 px between letters): a squeezed MochiyPopOne lost the strokes of the u, a 5 px Silkscreen read as
+# "TSUNDEAE". Only the letters that word needs; the x-height is 5 rows, T and d take all 7.
+_P57 = {
+    "T": ["#####", "..#..", "..#..", "..#..", "..#..", "..#..", "..#.."],
+    "s": ["....", "....", ".###", "#...", ".##.", "...#", "###."],
+    "u": ["....", "....", "#..#", "#..#", "#..#", "#..#", ".###"],
+    "n": ["....", "....", "###.", "#..#", "#..#", "#..#", "#..#"],
+    "d": ["...#", "...#", ".###", "#..#", "#..#", "#..#", ".###"],
+    "e": ["....", "....", ".##.", "#..#", "####", "#...", ".###"],
+    "r": ["....", "....", "#.##", "##..", "#...", "#...", "#..."],
+}
+_prev_text_mask = gfx.text_mask
+
+
+def _text_mask(r):
+    if r["font"] != "pix5x7":
+        return _prev_text_mask(r)
+    import numpy as np
+    cols = []
+    for ch in r["text"]:
+        cols += [np.array([[c == "#" for c in row] for row in _P57[ch]]), np.zeros((7, 1), bool)]
+    m = np.hstack(cols[:-1])
+    rot = int(r.get("rot") or 0)
+    return np.rot90(m, -(rot // 90)) if rot else m
+
+
+gfx.text_mask = _text_mask
 
 PALETTES = {
     1275: "Bg/rentalshop_bg.NCLR", 1277: "Bg/rentalshop_bg.NCLR",
@@ -29,6 +59,9 @@ gfx.PALETTES.update(PALETTES)
 # are copied from the shortest label of the same state (c23/c24/c25 "Back"), whose plate ends are untouched.
 CAP_RESTORE = {1293: range(26, 32)}  # 1323 uses the unmodified plate under its label sprites
 CAP_TEMPLATE = {0: 23, 1: 24, 2: 25}   # state (cell - first cell of its trio) -> template cell
+# "No" (c29-c31) is short: Back's ends carry the top of Back's own lettering outline (a stray white stroke beside
+# the N), so it takes the clean ends of the Yes pill of the same state instead.
+CAP_OVERRIDE = {(1293, 29): 32, (1293, 30): 33, (1293, 31): 34}
 
 
 def restore_caps():
@@ -38,7 +71,7 @@ def restore_caps():
     for ncgr, cells in CAP_RESTORE.items():
         for c in cells:
             target = out / f"{ncgr}_c{c}.png"
-            template = out / f"{ncgr}_c{CAP_TEMPLATE[(c - 23) % 3]}.png"
+            template = out / f"{ncgr}_c{CAP_OVERRIDE.get((ncgr, c), CAP_TEMPLATE[(c - 23) % 3])}.png"
             if not (target.is_file() and template.is_file()):
                 continue
             im = Image.open(target)
@@ -119,6 +152,54 @@ def paint_circles():
         np.save(path.with_suffix(".npy"), a.astype(np.uint16))
 
 
+# "Details" tabs on the shop screens: (ncgr, part, stored x of the tab's first row, ink). The original chip and its drop
+# shadow are stretched to the label (gfx_setup.paint_tab), so the shadow and the margins follow the English width.
+TABS = [(1275, "s1276", 43, 31), (1277, "s1279", 111, 31), (1317, "s1318", 63, 46), (1319, "s1321", 63, 46),
+        (1317, "s1320", 111, 63)]
+# The rental screen's "Appeal Skill" tab (the same 16-row chip, the old アピール技 label is wiped by its tsv row first);
+# two spaces, because a single MochiyPopOne space is no wider than the gap between letters once outlined.
+TABS_TEXT = [(1275, "s1276", 74, 94, "Appeal  Skill")]
+
+
+def paint_tabs():
+    for ncgr, part, x0, ink in TABS:
+        gfx_setup.paint_tab("shops", ncgr, part, x0, "Details", ink)
+    for ncgr, part, x0, ink, text in TABS_TEXT:     # the Japanese chip ends at viewed column 67 (body column 66)
+        gfx_setup.paint_tab("shops", ncgr, part, x0, text, ink, body=66, cap=67)
+
+
+def clear_card_smudge():
+    """1280 c1 (the TsunBuster card, also on the appeal screen): the old logo's lower-left blade left a grey-brown
+    shadow smudge (indices 99/108/116) beside the new lettering. gfx_plate's inpaint only takes neighbours of the same
+    palette row (so it refills the smudge from its own edge); this cell is 8 bpp, so fill it from any neighbour."""
+    import numpy as np
+    from collections import Counter
+    from PIL import Image
+    path = gfx.GFX / "out" / "shops" / "1280_c1.png"
+    if not path.is_file():
+        return
+    im = Image.open(path)
+    a = np.array(im).astype(np.int32)
+    todo = np.zeros(a.shape, bool)
+    todo[6:34, 28:52] = np.isin(a[6:34, 28:52], (99, 108, 116))
+    while todo.any():
+        new, done = a.copy(), np.zeros_like(todo)
+        for y, x in zip(*np.nonzero(todo)):
+            vals = [a[yy, xx] for yy in range(max(0, y - 1), min(a.shape[0], y + 2))
+                    for xx in range(max(0, x - 1), min(a.shape[1], x + 2))
+                    if not todo[yy, xx] and a[yy, xx] not in (96, 142, 24)]    # not the new lettering's outline
+            if vals:
+                new[y, x] = Counter(vals).most_common(1)[0][0]
+                done[y, x] = True
+        if not done.any():
+            break
+        a, todo = new, todo & ~done
+    res = Image.fromarray(a.astype(np.uint8), "P")
+    res.putpalette(im.getpalette())
+    res.save(path)
+    np.save(path.with_suffix(".npy"), a.astype(np.uint16))
+
+
 STAMP = {"cell": 1293, "part": "c64", "text": "Rented", "font": "Silkscreen-Regular.ttf", "size": 8}
 
 
@@ -172,4 +253,6 @@ if __name__ == "__main__":
         restore_caps()
         paint_circles()
         draw_stamp()
+        paint_tabs()
+        clear_card_smudge()
     sys.exit(rc)

@@ -13,13 +13,23 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue and story | Translated |
+| Menus, items, skills, system messages | Translated |
+| Title screen, menus and other graphics with text | Translated; the game's series logo stays Japanese (no official English logo) |
+| Name entry | Latin keyboard added; the kana/katakana keys stay as input symbols |
+| Songs, voiced lines | Left in Japanese |
+| Credits roll | Translated; staff name romanisations are unverified guesses |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: none known in the tested flows; see [Issues](../../issues). Two decorative in-world props (an ofuda talisman and a ring of numerals) stay as art.
+
+## Apply the patch (v{VERSION})
+
+You need your own dump of the Japanese game, `Hayate no Gotoku! Ojousama Produce Daisakusen - Boku Iro ni Somare! Gakkou Hen` (Nintendo DS, game code YHQJ):
+
+- Original ROM: {BASE}
+- Patched ROM: {PATCHED}
+
+Apply the `.xdelta` file with an xdelta3 front end (for example Delta Patcher or xdelta UI) to the Japanese ROM, then play the result in an emulator or on hardware. The game is played with the DS held sideways (book style) and is touch-driven: tap the title screen to start.
 
 ## What's here
 

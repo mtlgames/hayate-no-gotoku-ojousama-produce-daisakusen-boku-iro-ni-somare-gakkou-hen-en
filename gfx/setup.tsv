@@ -1739,7 +1739,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 246	c47	17,39,7,1		MochiyPopOne-Regular.ttf	8	0	-	-	14	c	1	90	-	0
 246	c47	18,40,6,1		MochiyPopOne-Regular.ttf	8	0	-	-	14	c	1	90	-	0
 246	c47	20,41,3,1		MochiyPopOne-Regular.ttf	8	0	-	-	14	c	1	90	-	0
-246	c47	9,9,18,32	Remove	MochiyPopOne-Regular.ttf	9	11	1	1	-	c	0.68	90	-	0
+246	c47	9,9,18,32		MochiyPopOne-Regular.ttf	9	11	1	1	-	c	0.68	90	-	0
 246	c48	14,8,9,1		MochiyPopOne-Regular.ttf	8	0	-	-	14	c	1	90	-	0
 246	c48	9,9,2,1		MochiyPopOne-Regular.ttf	8	0	-	-	14	c	1	90	-	0
 246	c48	13,9,11,1		MochiyPopOne-Regular.ttf	8	0	-	-	14	c	1	90	-	0
@@ -1841,7 +1841,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 246	c48	15,39,7,1		MochiyPopOne-Regular.ttf	8	0	-	-	14	c	1	90	-	0
 246	c48	16,40,6,1		MochiyPopOne-Regular.ttf	8	0	-	-	14	c	1	90	-	0
 246	c48	18,41,3,1		MochiyPopOne-Regular.ttf	8	0	-	-	14	c	1	90	-	0
-246	c48	7,9,18,32	Remove	MochiyPopOne-Regular.ttf	9	12	1	1	-	c	0.68	90	-	0
+246	c48	7,9,18,32		MochiyPopOne-Regular.ttf	9	12	1	1	-	c	0.68	90	-	0
 246	c49	16,8,9,1		MochiyPopOne-Regular.ttf	8	0	-	-	30	c	1	90	-	0
 246	c49	11,9,2,1		MochiyPopOne-Regular.ttf	8	0	-	-	30	c	1	90	-	0
 246	c49	15,9,11,1		MochiyPopOne-Regular.ttf	8	0	-	-	30	c	1	90	-	0
@@ -1954,7 +1954,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 246	c49	17,39,7,1		MochiyPopOne-Regular.ttf	8	0	-	-	30	c	1	90	-	0
 246	c49	18,40,6,1		MochiyPopOne-Regular.ttf	8	0	-	-	30	c	1	90	-	0
 246	c49	20,41,3,1		MochiyPopOne-Regular.ttf	8	0	-	-	30	c	1	90	-	0
-246	c49	9,9,18,32	Remove	MochiyPopOne-Regular.ttf	9	27	17	17	-	c	0.68	90	-	0
+246	c49	9,9,18,32		MochiyPopOne-Regular.ttf	9	27	17	17	-	c	0.68	90	-	0
 843	c23	18,7,4,1		MochiyPopOne-Regular.ttf	8	0	-	-	12	c	1	90	-	0
 843	c23	16,8,6,1		MochiyPopOne-Regular.ttf	8	0	-	-	12	c	1	90	-	0
 843	c23	22,8,1,1		MochiyPopOne-Regular.ttf	8	0	-	-	11	c	1	90	-	0
@@ -2642,13 +2642,13 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 843	c28	18,39,5,1		MochiyPopOne-Regular.ttf	8	0	-	-	28	c	1	90	-	0
 843	c28	12,40,5,1		MochiyPopOne-Regular.ttf	8	0	-	-	28	c	1	90	-	0
 843	c28	8,8,17,32	Wear	MochiyPopOne-Regular.ttf	12	27	17	17	-	c	0.8	90	-	0
-242	s245	190,10,13,143	Equipped  Appeal  Video	MochiyPopOne-Regular.ttf	10	207	114	-	80	c	0.88	90	-	0
+242	s245	190,10,13,145	Equipped   Appeal   Video	MochiyPopOne-Regular.ttf	9	207	114	-	80	c	1	90	-	0
 242	s244	218,45,38,147		MochiyPopOne-Regular.ttf	8	207	-	-	eyt	c	1	90	-	0
-242	s244	226,47,30,143	APPEAL SETUP	MochiyPopOne-Regular.ttf	16	75	207	11	-	c	0.9	90	-	0
+242	s244	226,47,30,143	APPEAL  SETUP	MochiyPopOne-Regular.ttf	16	75	207	11	-	c	0.93	90	-	0
 840	s842	220,6,17,60	Outfit	MochiyPopOne-Regular.ttf	11	238	-	-	110	c	1	90	-	0
 840	s842	221,106,15,86		MochiyPopOne-Regular.ttf	9	238	-	-	238	c	1	90	-	0
 840	s842	79,9,2,50		MochiyPopOne-Regular.ttf	10	238	-	-	176	c	1	90	-	0
-840	s842	64,9,15,50	Details	MochiyPopOne-Regular.ttf	10	238	-	-	110	c	0.95	90	-	0
+840	s842	63,8,16,56		MochiyPopOne-Regular.ttf	9	238	-	-	110	c	1	90	-	0
 840	s842	61,9,3,32		MochiyPopOne-Regular.ttf	10	238	-	-	233	c	1	90	-	0
 1028	s1030	171,5,14,42	Items	MochiyPopOne-Regular.ttf	10	110	-	-	112	c	1	90	-	0
 1028	s1030	218,140,14,50		MochiyPopOne-Regular.ttf	10	110	-	-	110	c	1	90	-	0
@@ -2656,7 +2656,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1028	s1030	122,45,20,105	Use this item?	MochiyPopOne-Regular.ttf	11	87	110	-	17	c	0.9	90	-	0
 1028	s1030	164,133,12,40	Owned	MochiyPopOne-Regular.ttf	9	109	-	-	17	c	1	90	-	0
 1028	s1031	195,5,14,42	Items	MochiyPopOne-Regular.ttf	10	110	-	-	112	c	1	90	-	0
-1028	s1031	79,9,16,50	Details	MochiyPopOne-Regular.ttf	10	110	-	-	112	c	0.95	90	-	0
+1028	s1031	79,8,16,56		MochiyPopOne-Regular.ttf	9	110	-	-	112	c	1	90	-	0
 1028	s1031	218,140,16,50		MochiyPopOne-Regular.ttf	10	110	-	-	110	c	1	90	-	0
 1028	s1031	193,5,2,42		MochiyPopOne-Regular.ttf	10	110	-	-	65	c	1	90	-	0
 1311	s1315	218,82,15,112		MochiyPopOne-Regular.ttf	10	110	-	-	95	c	1	90	-	0

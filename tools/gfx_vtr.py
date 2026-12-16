@@ -44,7 +44,10 @@ TINY = "Silkscreen-Bold.ttf"
 def subtitle_font(ncgr):
     # These strips are one or two tiles short of the bold lettering.
     # Use the regular cut at native resolution to preserve every stroke.
-    return gfx.font("Silkscreen-Regular.ttf" if ncgr in (1384, 1396, 1399) else TINY, 8)
+    # The bold cut's W fills in to a heart-shaped blob at 8 px and its ~ is a flat dash (round 12), so titles
+    # with either use the regular cut too.
+    regular = ncgr in (1384, 1396, 1399) or bool(set("W~") & set(TITLES.get(ncgr, "").upper()))
+    return gfx.font("Silkscreen-Regular.ttf" if regular else TINY, 8)
 
 
 def _colours(rom, ncgr, idx):
@@ -603,6 +606,34 @@ def skip_plate(rom, ncgr, part):
                 colour = 253 if r == bottom - 1 else 245 if r > top + 2 else 244
                 plate[r, left+1:48-left] = colour
     return img, a, extra
+
+
+_draw_rows = gfx.draw_rows
+
+
+def draw_rows(rom, ncgr, part, rows):
+    """The normal Skip button (1437 c0) has the Japanese lettering's 2 px olive drop shadow (the pressed state c1
+    has none): put one under every English letter, on the plate's face only."""
+    img, a = _draw_rows(rom, ncgr, part, rows)
+    if ncgr == 1437 and part == "c0":
+        plate = skip_plate(rom, ncgr, part)[1]
+        out = a.copy()
+        letters = (a != plate) & (a != 0)
+        for y, x in zip(*np.nonzero(letters)):
+            for d in (1, 2):
+                if x - d >= 0 and out[y, x - d] == plate[y, x - d] and plate[y, x - d] in (244, 245):
+                    out[y, x - d] = 253
+        img = Image.fromarray((out % 256).astype(np.uint8), "P")
+        img.putpalette(a_palette(rom, ncgr, part))
+        a = out
+    return img, a
+
+
+def a_palette(rom, ncgr, part):
+    return _render(rom, ncgr, part)[0].getpalette()
+
+
+gfx.draw_rows = draw_rows
 
 
 def draw(group, rom=None, only=None):

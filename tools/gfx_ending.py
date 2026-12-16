@@ -119,6 +119,11 @@ gfx.draw_rows = _one_row_per_tile
 
 INK, BG = 14 * 16 + 2, 14 * 16 + 15
 L, R, C = "l", "r", "c"
+# Pages whose names are indented less than the Japanese (the English names are wider, so a two-column page needs the
+# room for a clear column gap): screen -> max indent of the L names from the left column start.
+INDENT = {937: 6, 954: 0}
+# An item may carry a 4th element, a dict: "start" = first column of the line, "row" = tile row (8 px) the line sits in
+# (instead of the row nearest the Japanese), used to keep a wrapped line and the next block clear of each other.
 # screen -> (left column start, right column start, items). An item is (segment index | (u0, v0, u1, v1), text[, align]);
 # align l = start at the segment's left edge (or the column start), r = start at the right column, c = centre on it.
 # Segment order is the one `segments` prints (reading order, band by band). "" clears a segment.
@@ -128,15 +133,15 @@ ENGLISH = {
     898: (None, None, [((30, 38, 162, 74), "Original Work: Kenjiro Hata\n(Serialized in\nWeekly Shonen Sunday\n'Hayate the Combat Butler!')", C)]),
     900: (None, None, [((30, 38, 162, 74), "Original Work: Kenjiro Hata\n(Serialized in\nWeekly Shonen Sunday\n'Hayate the Combat Butler!')", C)]),
     904: (8, 104, [(0, "Ayumu Nishizawa"), (1, "Mikako Takahashi", R), (2, "Yukiji Katsura"), (3, "Hitomi Nabatame", R), (4, "Izumi Segawa"), (5, "Sayuri Yahagi", R)]),
-    906: (8, 104, [((13, 20, 162, 40), ""), ((8, 20, 100, 28), "Hayate Ayasaki"), ((8, 32, 100, 40), "Hermione Ayasaki"), ((104, 26, 190, 34), "Ryoko Shiraishi"),
+    906: (8, 108, [((13, 20, 162, 40), ""), ((8, 20, 100, 28), "Hayate Ayasaki"), ((8, 32, 100, 40), "Hermione Ayasaki"), ((104, 26, 190, 34), "Ryoko Shiraishi", L, {"start": 108}),
                     (1, "Nagi Sanzenin"), (2, "Rie Kugimiya", R), (3, "Maria"), (4, "Rie Tanaka", R), (5, "Hinagiku Katsura"), (6, "Shizuka Ito", R)]),
-    908: (8, 104, [(0, "Isumi Saginomiya"), (1, "Miyu Matsuki", R), (2, "Sakuya Aizawa"), (3, "Kana Ueda", R), (4, "Wataru Tachibana"), (5, "Marina Inoue", R), (6, "Saki Kijima"), (7, "Saki Nakajima", R)]),
-    910: (8, 104, [(0, "Isumi Saginomiya"), (1, "Miyu Matsuki", R), (2, "Sakuya Aizawa"), (3, "Kana Ueda", R), (4, "Wataru Tachibana"), (5, "Marina Inoue", R), (6, "Saki Kijima"), (7, "Saki Nakajima", R),
+    908: (8, 114, [(0, "Isumi Saginomiya"), (1, "Miyu Matsuki", R), (2, "Sakuya Aizawa"), (3, "Kana Ueda", R), (4, "Wataru Tachibana"), (5, "Marina Inoue", R), (6, "Saki Kijima"), (7, "Saki Nakajima", R)]),
+    910: (8, 114, [(0, "Isumi Saginomiya"), (1, "Miyu Matsuki", R), (2, "Sakuya Aizawa"), (3, "Kana Ueda", R), (4, "Wataru Tachibana"), (5, "Marina Inoue", R), (6, "Saki Kijima"), (7, "Saki Nakajima", R),
                     (8, "Miki Hanabishi"), (9, "Eri Nakao", R), (10, "Risa Asakaze"), (11, "Masumi Asano", R)]),
     911: (8, 104, [(0, "Ayumu Nishizawa"), (1, "Mikako Takahashi", R), (2, "Yukiji Katsura"), (3, "Hitomi Nabatame", R), (4, "Izumi Segawa"), (5, "Sayuri Yahagi", R),
                     (6, "Miki Hanabishi"), (7, "Eri Nakao", R), (8, "Risa Asakaze"), (9, "Masumi Asano", R)]),
     913: (8, 104, [(0, "Klaus"), (1, "Kenta Miyake", R), (2, "Kotetsu"), (3, "Go Shinomiya", R), (4, "Tama"), (5, "Jurota Kosugi", R), (6, "Announcer (NR)"), (7, "Norio Wakamoto", R)]),
-    918: (8, 108, [(0, "Planning Unit"), (1, "Planning"), (2, "Hidenori Abe"), (3, "Hiroe Aoki", R), (4, "Madoka Kusunoki"), (5, "Yuri Tamai", R), (6, "Munehiro Tada")]),
+    918: (8, 118, [(0, "Planning Unit"), (1, "Planning"), (2, "Hidenori Abe"), (3, "Hiroe Aoki", R), (4, "Madoka Kusunoki"), (5, "Yuri Tamai", R), (6, "Munehiro Tada")]),
     920: (None, None, [(0, "Scenario"), (1, "Daisuke Iwasaki"), (2, "Madoka Kusunoki")]),
     922: (22, 108, [(0, "Mai Nakano"), (1, "Utajima", R), (2, "Seiko Takagi"), (3, "Shiki Kamiya", R), (4, "Ayari Morita"), (5, "Rio Izumi", R)]),
     924: (22, 110, [(0, "Kai Kurokawa"), (1, "Kentaro Imai", R), (2, "Tatsuya Ota"), (3, "Rei Kobata", R), (4, "Tsurayuki Ogi")]),
@@ -145,9 +150,9 @@ ENGLISH = {
     930: (None, None, [(0, "Design Unit"), (1, "Designer Management"), (2, "Yoichiro Shimazaki"), (3, "2D Chief Designer"), (4, "Shoji Nakayama")]),
     932: (None, None, [(0, "2D Designer"), (1, "Mai Katagiri"), (2, "Eri Kikuchi"), (3, "Daisuke Nakagawa"), (4, "Yuki Yuura")]),
     934: (None, None, [(0, "Background Designer"), (1, "Chie Nakajima"), (2, "Koji Aoki"), (3, "Masafumi Yamamoto"), (4, "Toshihiko Yamamoto")]),
-    937: (8, 110, [(0, "3D Chief Designer"), (1, "Jun Takano"), (2, "3D Designer"), (3, "Takashi Kiume"), (4, "Chika Yamakawa", R), (5, "Shintaro Hayashi"), (6, "Takahiro Suzuki", R)]),
+    937: (4, 109, [(0, "3D Chief Designer"), (1, "Jun Takano"), (2, "3D Designer"), (3, "Takashi Kiume"), (4, "Chika Yamakawa", R), (5, "Shintaro Hayashi"), (6, "Takahiro Suzuki", R)]),
     938: (None, None, [(0, "Motion Designer"), (1, "Mana Ashida"), (2, "Natsuki Kato")]),
-    940: (8, 112, [(0, "Tsuyoshi Nagai"), (1, "Hiroyuki Honda", R), (2, "Koji Iwase"), (3, "Ryo Anahara", R), (4, "Masahiro Mizobuchi"), (5, "Naoko Ohara", R), (6, "Wataru Murata"), (7, "Manami Ito", R)]),
+    940: (4, 112, [(0, "Tsuyoshi Nagai"), (1, "Hiroyuki Honda", R), (2, "Koji Iwase"), (3, "Ryo Anahara", R), (4, "Masahiro Mizobuchi"), (5, "Naoko Ohara", R), (6, "Wataru Murata"), (7, "Manami Ito", R)]),
     941: (None, None, [(0, "Keiko Furukawa"), (1, "Yuko Murakami"), (2, "Ryosuke Fukuchi")]),
     943: (None, None, [(0, "Motion Capture"), (1, "Kosuke Chiba"), (2, "Yoko Tabata"), (3, "Motohiko Yoshimura"), (4, "Hiroki Inazuka")]),
     944: (None, None, [(0, "Motion Actor"), (1, "Yumiko Okuda"), (2, "Rena Kaibara")]),
@@ -158,17 +163,21 @@ ENGLISH = {
     950: (None, None, [(0, "WEB Production"), (1, "Nobuyuki Sasaki"), (2, "Masayuki Sanada"), (3, "Mariko Kamiya"), (4, "Hiroyuki Watanabe")]),
     951: (None, None, [(0, "Debug"), (1, "KDE-J PSC- Monitoring Center"), (2, "Akiko Utashiro"), (3, "Yuichi Yada")]),
     952: (None, None, [(0, "Production Cooperation"), (1, "Shogakukan Inc."), (2, "Shogakukan Production Co., Ltd."), (3, "SynergySP Ltd."), (4, "81 Produce Co., Ltd."), (5, "HALF H.P STUDIO Inc.")]),
-    953: (None, None, [(0, "REMIC Ltd."), (1, "Edge Works Inc."), (2, "Nippon Create Co., Ltd."), (3, "D.A.G Inc."), (4, "Dynamo Pictures Inc."), (5, "Stardus 21 Ltd.")]),
-    954: (None, 108, [(0, "Special Thanks"), ((19, 27, 190, 46), "Takashi Kumagai (Weekly Shonen\nSunday Editorial Dept.)", L),
+    953: (None, None, [(0, "REMIC Ltd."), (1, "Edge Works Inc."), (2, "Nippon Create Co., Ltd."), (3, "D.A.G Inc."), (4, "Dynamo Pictures Inc.", L, {"row": 10}), (5, "Stardus 21 Ltd.", L, {"row": 12})]),
+    # 954+955 are one four-column page (two 192 px screens side by side): the column gaps are 13 / 12 / 12 px (955 col 3
+    # starts at 4, col 4 at 108), so column 2 starts at 100 and column 1 at 4 (INDENT 0) to keep "Yasuhiro Higuchi" and
+    # "Jyunmu Fukushima" from reading as one name (a word space is 5 px).
+    954: (4, 100, [(0, "Special Thanks"), ((19, 27, 190, 46), "Takashi Kumagai (Weekly Shonen", L, {"start": 4, "row": 3}),
+                    ((19, 27, 190, 46), "Sunday Editorial Dept.)", L, {"start": 4, "row": 4}),
                     (2, "Naohiko Furuichi"), (3, "Yasuhiro Higuchi", R), (4, "Shinya Yatsugi"), (5, "Asako Takano", R), (6, "Tomoki Hasegawa"), (7, "Ayako Minagawa", R), (8, "Kei Kondo"), (9, "Chikako Uemoto", R)]),
-    955: (8, 108, [(0, "Nobuhiro Sawabe"), (1, "Takao Yamagishi", R), (2, "Jyunmu Fukushima"), (3, "Tomoshi Omotani", R), (4, "Taku Hashimoto"), (5, "Tomihiko Arizumi", R), (6, "Kazutoshi Sugai")]),
+    955: (4, 108, [(0, "Nobuhiro Sawabe"), (1, "Takao Yamagishi", R), (2, "Jyunmu Fukushima"), (3, "Tomoshi Omotani", R), (4, "Taku Hashimoto"), (5, "Tomihiko Arizumi", R), (6, "Kazutoshi Sugai")]),
     956: (None, None, [(0, "Supervision"), (1, "Weekly Shonen Sunday\nEditorial Dept.")]),
     957: (None, None, [(0, "Production Manager"), (1, "Tomomi Osawa"), (2, "Director"), (3, "Daisuke Iwasaki"), (4, "Chief Director"), (5, "Takuro Eika")]),
     958: (None, None, [(0, "Assistant Producer"), (1, "Shin Murato"), (2, "Producer"), (3, "Hideki Hayakawa"), (4, "Executive Producer"), (5, "Katsunori Okita")]),
     959: (None, None, [(0, "Production / Copyright", "s"), (1, "Konami Digital Entertainment\nCo., Ltd.", "s")]),
     961: (None, None, [(0, "Animation Planet"), (1, "Studio Gash"), (2, "Taikan Anime"), (3, "Kusara"), (4, "Hunex Inc.")]),
 }
-ENGLISH[960] = (20, 110, [((13, 12, 119, 20), "Event Graphics"), (1, "Yuzo Hirata"), (2, "Shoko Nishigaki", R), (3, "Nozomu Fujii"), (4, "Nozomi Goto", R), (5, "Takashi Igari"), (6, "Miyuki Mizumaki", R),
+ENGLISH[960] = (16, 110, [((13, 12, 119, 20), "Event Graphics"), (1, "Yuzo Hirata"), (2, "Shoko Nishigaki", R), (3, "Nozomu Fujii"), (4, "Nozomi Goto", R), (5, "Takashi Igari"), (6, "Miyuki Mizumaki", R),
                           (7, "Hiroaki Miyata"), (8, "Masahiro Goto", R), (9, "Kikuko Sadakata"), (10, "Takeshi Kikuchi", R)])
 
 
@@ -188,11 +197,14 @@ def tsv_rows(rom):
             clears.append((u0 - pad, v0 - pad, u1 + pad, v1 + pad))
             if not text:
                 continue
+            opts = item[3] if len(item) > 3 else {}
             start = u0
             if align == L and lcol is not None and isinstance(where, int):
-                start = lcol + (u0 - min(segs[i[0]][0] for i in items if isinstance(i[0], int) and segs[i[0]][0] < 80))
+                start = lcol + min(u0 - min(segs[i[0]][0] for i in items if isinstance(i[0], int) and segs[i[0]][0] < 80),
+                                   INDENT.get(screen, 999))
             if align == R:
                 start = rcol
+            start = opts.get("start", start)
             row = {"text": text.replace("\n", "\\n"), "font": FONT, "size": SIZE, "ink": INK, "outline": "-", "outline2": "-",
                    "fill": "-", "align": "c", "xscale": "1", "rot": "90", "base": "-", "leading": "2"}
             n = text.count("\n") + 1
@@ -203,7 +215,7 @@ def tsv_rows(rom):
                 row["leading"] = "-1" if n > 1 else "0"
                 span = 8 * (n - 1) + 5
                 r0 = round(((v0 + v1) / 2 - span / 2 - 2) / 8)
-                tv0 = 8 * r0 + 2
+                tv0 = 8 * opts.get("row", r0) + 2
                 tv1 = tv0 + span - 1
             m = gfx.text_mask(row)
             length, height = m.shape  # rotated: rows run along the text

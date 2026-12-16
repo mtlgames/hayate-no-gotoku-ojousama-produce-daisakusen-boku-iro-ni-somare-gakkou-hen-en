@@ -62,3 +62,13 @@ rom/hayate.nds --out work/qa/fonts --script tools/debug/fonts.lua --route-str "9
 ```
 
 On frame 966 the hook at 02034494 recorded caller LR 0203532C from the per-glyph path (02035308), r1 sequence 8351 815B 8380 82F0 …, FINF 0224D7C8 and CGLP 0224D7E4 flags 02. That matches the full menu sentence and LC_V. The name screen also used flags 02 at frame 1290 with a different font address. Measurement caller 02034570 also hits this lookup. Use caller filtering for draw logs. Other game modes and the other fonts still need probes.
+
+## Variable-width English (tools/vwf.py)
+
+**Verified 2026-12-15.** Glyph storage: LC_H is upright; LC_V (flags 02) stores each glyph rotated 90° clockwise (stored[r][p] = upright[8-p][r]); LC_VR (06) counter-clockwise. CWDH is (left, width, advance). In LC_V the width byte clips the stored bitmap's columns, so it is the glyph's height counted up from the bottom row (retail `.` 2, `m` 7, `A` 9); LC_VR stores 9 everywhere. The draw path honours the left offset in all three.
+
+NitroSystem text canvas: DrawChar 02035308 returns the CWDH advance; DrawString 02035564 (only caller 020355CC) adds it plus the canvas hspace. The measure loop 02034528 sums advance + spacing (speaker centring). The printf wrapper 02028CA0 (26 callers; TextCanvas 02140540, font word 02140544) feeds DrawString, so menus and speaker names drawn as whole strings follow CWDH advances.
+
+The ADV typewriter loop around 0204F7C4 calls the wrapper once per character (from 0204FA24 on the rotated canvas, 0204FAB0 horizontal) and steps the pen itself: full-width advance [obj+0xFAD] (10) for SJIS pairs, ([obj+0xFAD]+1)>>1 = 5 for single bytes, at 0204FA3C and 0204FAC8. Its auto-wrap fires once the pen reaches start + 15 × [0xFAD] = 150 px; a stored break after a row of exactly 150 px does not leave a blank row (viewer, 2494:1F2A). `tools/vwf.py` replaces both 5 px steps with a call that adds the character's CWDH advance. In a measured trace on the unpatched engine, a CWDH advance of 2 for `i` still drew at 5 px steps; with the hook, the dialog is proportional.
+
+Speaker name (0204E750, after the 24-byte clear and @p/@j expansion): x = max(0, (100 - 10 × strlen) / 2) + 20 at 0204E7FC-0204E80C. At 5 px per byte that is 70 - width: the name's right edge stays at x 70 (雪路, ナギ) until it is 50 px wide, then it starts at 20. With proportional glyphs strlen overstates the width, so names drifted left (Yukiji 9 px, Hermione 3 px). `vwf.NAME` replaces `bl strlen ; mov r1,#10 ; mul` with a call that returns r1 = 2 × the 02034528 width (font 02140544, hspace 0). Verified at adv_10_23: Hermione ink now ends at x 69, as the JP names do.

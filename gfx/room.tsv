@@ -52,37 +52,28 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1104	c13	0,0,16,48	Normal	MochiyPopOne-Regular.ttf	9	1	6	7	0	c	1	90	-	0
 1104	c14	0,0,16,80	Grumpy	MochiyPopOne-Regular.ttf	9	1	6	7	0	c	1	90	-	0
 1104	c15	0,0,16,64	Upset	MochiyPopOne-Regular.ttf	9	1	6	7	0	c	1	90	-	0
-1065	c0	0,0,24,72	Hakuo Academy	MochiyPopOne-Regular.ttf	8	3	15	-	0	c	0.82	90	-	0
-1065	c1	0,0,24,56	Shops	MochiyPopOne-Regular.ttf	14	3	15	-	0	c	0.96	90	-	0
-1065	c2	0,0,24,88	Underdog Park	MochiyPopOne-Regular.ttf	11	3	15	-	0	c	0.83	90	-	0
-1065	c3	0,0,32,88	Rental Shop\nTachibana	MochiyPopOne-Regular.ttf	11	3	15	-	0	c	0.99	90	-	0
-1065	c4	0,0,16,104	Arcade	MochiyPopOne-Regular.ttf	9	3	15	-	0	c	1	90	-	0
-1065	c5	0,0,24,40	Gate	MochiyPopOne-Regular.ttf	14	3	15	-	0	c	0.81	90	-	0
-1065	c6	0,0,24,40	Yard	MochiyPopOne-Regular.ttf	14	3	15	-	0	c	0.83	90	-	0
-1065	c7	0,0,24,56	Tower	MochiyPopOne-Regular.ttf	14	3	15	-	0	c	0.93	90	-	0
-1065	c8	0,0,24,40	Class	MochiyPopOne-Regular.ttf	11	3	15	-	0	c	0.85	90	-	0
-1065	c9	0,0,24,40	Hall	MochiyPopOne-Regular.ttf	14	3	15	-	0	c	0.97	90	-	0
-1065	c10	0,0,24,72	Council Room	MochiyPopOne-Regular.ttf	9	3	15	-	0	c	0.89	90	-	0
-1065	c11	0,0,24,24	Wood	MochiyPopOne-Regular.ttf	8	3	15	-	0	c	0.64	90	-	0
-1065	c12	0,0,16,32	Details	MochiyPopOne-Regular.ttf	8	3	15	-	0	c	0.68	90	-	0
-1103	c14	5,6,17,52	 	MochiyPopOne-Regular.ttf	8	0	-	-	23	c	1	90	-	0
-1103	c14	5,6,17,52	Next Day	MochiyPopOne-Regular.ttf	9	24	17	28	-	c	1	90	-	0
-1103	c15	5,6,16,52	 	MochiyPopOne-Regular.ttf	8	0	-	-	23	c	1	90	-	0
-1103	c15	5,6,17,52	Next Day	MochiyPopOne-Regular.ttf	9	24	17	28	-	c	1	90	-	0
-1103	c16	5,6,17,52	 	MochiyPopOne-Regular.ttf	8	0	-	-	39	c	1	90	-	0
-1103	c16	5,6,17,52	Next Day	MochiyPopOne-Regular.ttf	9	40	33	44	-	c	1	90	-	0
-1103	c29	5,6,17,52	 	MochiyPopOne-Regular.ttf	8	0	-	-	23	c	1	90	-	0
-1103	c29	5,6,17,52	Town	MochiyPopOne-Regular.ttf	10	24	17	28	-	c	1	90	-	0
-1103	c30	5,6,16,52	 	MochiyPopOne-Regular.ttf	8	0	-	-	23	c	1	90	-	0
-1103	c30	5,6,17,52	Town	MochiyPopOne-Regular.ttf	10	24	17	28	-	c	1	90	-	0
-1103	c34	5,6,17,52	 	MochiyPopOne-Regular.ttf	8	0	-	-	39	c	1	90	-	0
-1103	c34	5,6,17,52	Town	MochiyPopOne-Regular.ttf	10	40	33	44	-	c	1	90	-	0
-1103	c35	5,6,17,52	 	MochiyPopOne-Regular.ttf	8	0	-	-	23	c	1	90	-	0
-1103	c35	5,6,17,52	Contest	MochiyPopOne-Regular.ttf	10	24	17	28	-	c	1	90	-	0
-1103	c36	5,6,14,52	 	MochiyPopOne-Regular.ttf	8	0	-	-	23	c	1	90	-	0
-1103	c36	5,6,17,52	Contest	MochiyPopOne-Regular.ttf	10	24	17	28	-	c	1	90	-	0
-1103	c37	5,6,17,52	 	MochiyPopOne-Regular.ttf	8	0	-	-	39	c	1	90	-	0
-1103	c37	5,6,17,52	Contest	MochiyPopOne-Regular.ttf	10	40	33	44	-	c	1	90	-	0
+1065	c0	0,0,24,72	Hakuo Academy	MochiyPopOne-Regular.ttf	10	15	3	3	0	cs	0.72	90	-	0
+1065	c1	0,0,24,56	Shops	MochiyPopOne-Regular.ttf	14	15	3	3	0	cs	0.96	90	-	0
+1065	c2	0,0,24,88	Underdog Park	MochiyPopOne-Regular.ttf	11	15	3	3	0	cs	0.83	90	-	0
+1065	c3	0,0,32,88	Rental Shop\nTachibana	MochiyPopOne-Regular.ttf	10	15	3	3	0	c	0.99	90	-	0
+1065	c4	0,0,16,104	Arcade	MochiyPopOne-Regular.ttf	9	15	3	3	0	cs	1	90	-	0
+1065	c5	0,0,24,40	Gate	MochiyPopOne-Regular.ttf	14	15	3	3	0	cs	0.81	90	-	0
+1065	c6	0,0,24,40	Yard	MochiyPopOne-Regular.ttf	14	15	3	3	0	cs	0.83	90	-	0
+1065	c7	0,0,24,56	Tower	MochiyPopOne-Regular.ttf	14	15	3	3	0	cs	0.93	90	-	0
+1065	c8	0,0,24,40	Class	MochiyPopOne-Regular.ttf	11	15	3	3	0	cs	0.85	90	-	0
+1065	c9	0,0,24,40	Hall	MochiyPopOne-Regular.ttf	14	15	3	3	0	cs	0.97	90	-	0
+1065	c10	0,0,24,72	Council Room	MochiyPopOne-Regular.ttf	9	15	3	3	0	cs	0.89	90	-	0
+1065	c11	0,0,24,24	Wood	MochiyPopOne-Regular.ttf	9	15	3	3	0	cs	0.7	90	-	0
+1065	c12	0,0,16,32	Details	Silkscreen-Regular.ttf	7	15	3	3	0	c	1	90	-	0
+1103	c14	5,6,17,52	Next  Day	MochiyPopOne-Regular.ttf	9	24	17	28	-	c	1	90	pill:c29:1+shade	0
+1103	c15	5,6,17,52	Next  Day	MochiyPopOne-Regular.ttf	9	24	17	28	-	c	1	90	pill:c30:1	0
+1103	c16	5,6,17,52	Next  Day	MochiyPopOne-Regular.ttf	9	40	33	44	-	c	1	90	pill:c29:2	0
+1103	c29	5,6,17,52	Town	MochiyPopOne-Regular.ttf	10	24	17	28	-	c	1	90	pill:c29:1	0
+1103	c30	5,6,17,52	Town	MochiyPopOne-Regular.ttf	10	24	17	28	-	c	1	90	pill:c30:1	0
+1103	c34	5,6,17,52	Town	MochiyPopOne-Regular.ttf	10	40	33	44	-	c	1	90	pill:c29:2	0
+1103	c35	5,6,17,52	Contest	MochiyPopOne-Regular.ttf	10	24	17	28	-	c	1	90	pill:c29:1+shade	0
+1103	c36	5,6,17,52	Contest	MochiyPopOne-Regular.ttf	10	24	17	28	-	c	1	90	pill:c30:1	0
+1103	c37	5,6,17,52	Contest	MochiyPopOne-Regular.ttf	10	40	33	44	-	c	1	90	pill:c29:2	0
 1094	c24	9,3,20,42	OK	MochiyPopOne-Regular.ttf	12	136	129	140	-	c	1	90	plate:729:c2:8+own	0
 1094	c26	9,3,20,42	OK	MochiyPopOne-Regular.ttf	12	136	129	140	-	c	1	90	plate:729:c2:8+own	0
 1094	c28	9,3,20,42	OK	MochiyPopOne-Regular.ttf	12	152	145	156	-	c	1	90	plate:729:c2:9+own	0
@@ -91,7 +82,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1094	c29	9,3,20,42	Back	MochiyPopOne-Regular.ttf	12	152	145	156	-	c	1	90	plate:729:c2:9+own	0
 1094	c31	9,3,20,42	Yes	MochiyPopOne-Regular.ttf	12	136	129	140	-	c	1	90	plate:729:c2:8+own	0
 1094	c33	9,3,20,42	Yes	MochiyPopOne-Regular.ttf	12	136	129	140	-	c	1	90	plate:729:c2:8+own	0
-1094	c32	9,3,20,42	No	MochiyPopOne-Regular.ttf	12	136	129	140	-	c	1	90	plate:729:c2:8	0
+1094	c32	9,3,20,42	No	MochiyPopOne-Regular.ttf	12	136	129	140	-	c	1	90	plate:729:c2:8+shade	0
 1094	c34	9,3,20,42	No	MochiyPopOne-Regular.ttf	12	136	129	140	-	c	1	90	plate:729:c2:8	0
 1094	c2	3,10,9,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	13	c	1	90	-	0
 1094	c2	12,10,7,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	9	c	1	90	-	0
@@ -103,17 +94,14 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1094	c3	15,10,4,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	9	c	1	90	-	0
 1094	c3	19,10,1,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	4	c	1	90	-	0
 1094	c3	3,10,17,28	Yard	MochiyPopOne-Regular.ttf	10	6	15	-	-	c	0.77	90	-	0
-1094	c4	3,10,2,36	 	MochiyPopOne-Regular.ttf	8	0	-	-	13	c	1	90	-	0
-1094	c4	5,10,10,36	 	MochiyPopOne-Regular.ttf	8	0	-	-	15	c	1	90	-	0
-1094	c4	15,10,1,36	 	MochiyPopOne-Regular.ttf	8	0	-	-	14	c	1	90	-	0
-1094	c4	16,10,1,36	 	MochiyPopOne-Regular.ttf	8	0	-	-	13	c	1	90	-	0
-1094	c4	17,10,2,36	 	MochiyPopOne-Regular.ttf	8	0	-	-	9	c	1	90	-	0
-1094	c4	19,10,1,36	 	MochiyPopOne-Regular.ttf	8	0	-	-	4	c	1	90	-	0
-1094	c4	3,10,17,36	Tower	MochiyPopOne-Regular.ttf	10	6	15	-	-	c	0.78	90	-	0
+1094	c4	3,8,9,40	 	MochiyPopOne-Regular.ttf	8	0	-	-	13	c	1	90	-	0
+1094	c4	12,8,7,40	 	MochiyPopOne-Regular.ttf	8	0	-	-	9	c	1	90	-	0
+1094	c4	19,8,1,40	 	MochiyPopOne-Regular.ttf	8	0	-	-	4	c	1	90	-	0
+1094	c4	3,10,17,36	Tower	MochiyPopOne-Regular.ttf	10	6	15	-	-	cs	0.88	90	-	0
 1094	c5	3,10,9,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	13	c	1	90	-	0
 1094	c5	12,10,7,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	9	c	1	90	-	0
 1094	c5	19,10,1,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	4	c	1	90	-	0
-1094	c5	3,10,17,28	Class	MochiyPopOne-Regular.ttf	9	6	15	-	-	c	0.73	90	-	0
+1094	c5	3,10,17,28	Class	MochiyPopOne-Regular.ttf	10	6	15	-	-	cs	0.78	90	-	0
 1094	c6	3,10,9,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	13	c	1	90	-	0
 1094	c6	12,10,7,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	9	c	1	90	-	0
 1094	c6	19,10,1,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	4	c	1	90	-	0
@@ -125,7 +113,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1094	c8	3,10,9,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	13	c	1	90	-	0
 1094	c8	12,10,7,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	9	c	1	90	-	0
 1094	c8	19,10,1,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	4	c	1	90	-	0
-1094	c8	3,10,17,28	Woods	MochiyPopOne-Regular.ttf	8	6	15	-	-	c	0.71	90	-	0
+1094	c8	3,10,17,28	Woods	MochiyPopOne-Regular.ttf	10	6	15	-	-	cs	0.72	90	-	0
 1094	c35	3,10,9,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	189	c	1	90	-	0
 1094	c35	12,10,7,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	185	c	1	90	-	0
 1094	c35	19,10,1,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	180	c	1	90	-	0
@@ -136,17 +124,14 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1094	c36	15,10,4,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	185	c	1	90	-	0
 1094	c36	19,10,1,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	180	c	1	90	-	0
 1094	c36	3,10,17,28	Yard	MochiyPopOne-Regular.ttf	10	182	191	-	-	c	0.77	90	-	0
-1094	c37	3,10,2,36	 	MochiyPopOne-Regular.ttf	8	0	-	-	189	c	1	90	-	0
-1094	c37	5,10,10,36	 	MochiyPopOne-Regular.ttf	8	0	-	-	191	c	1	90	-	0
-1094	c37	15,10,1,36	 	MochiyPopOne-Regular.ttf	8	0	-	-	190	c	1	90	-	0
-1094	c37	16,10,1,36	 	MochiyPopOne-Regular.ttf	8	0	-	-	189	c	1	90	-	0
-1094	c37	17,10,2,36	 	MochiyPopOne-Regular.ttf	8	0	-	-	185	c	1	90	-	0
-1094	c37	19,10,1,36	 	MochiyPopOne-Regular.ttf	8	0	-	-	180	c	1	90	-	0
-1094	c37	3,10,17,36	Tower	MochiyPopOne-Regular.ttf	10	182	191	-	-	c	0.78	90	-	0
+1094	c37	3,8,9,40	 	MochiyPopOne-Regular.ttf	8	0	-	-	189	c	1	90	-	0
+1094	c37	12,8,7,40	 	MochiyPopOne-Regular.ttf	8	0	-	-	185	c	1	90	-	0
+1094	c37	19,8,1,40	 	MochiyPopOne-Regular.ttf	8	0	-	-	180	c	1	90	-	0
+1094	c37	3,10,17,36	Tower	MochiyPopOne-Regular.ttf	10	182	191	-	-	cs	0.88	90	-	0
 1094	c38	3,10,9,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	189	c	1	90	-	0
 1094	c38	12,10,7,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	185	c	1	90	-	0
 1094	c38	19,10,1,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	180	c	1	90	-	0
-1094	c38	3,10,17,28	Class	MochiyPopOne-Regular.ttf	9	182	191	-	-	c	0.73	90	-	0
+1094	c38	3,10,17,28	Class	MochiyPopOne-Regular.ttf	10	182	191	-	-	cs	0.78	90	-	0
 1094	c39	3,10,9,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	189	c	1	90	-	0
 1094	c39	12,10,7,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	185	c	1	90	-	0
 1094	c39	19,10,1,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	180	c	1	90	-	0
@@ -158,7 +143,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1094	c41	3,10,9,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	189	c	1	90	-	0
 1094	c41	12,10,7,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	185	c	1	90	-	0
 1094	c41	19,10,1,28	 	MochiyPopOne-Regular.ttf	8	0	-	-	180	c	1	90	-	0
-1094	c41	3,10,17,28	Woods	MochiyPopOne-Regular.ttf	8	182	191	-	-	c	0.71	90	-	0
+1094	c41	3,10,17,28	Woods	MochiyPopOne-Regular.ttf	10	182	191	-	-	cs	0.72	90	-	0
 1094	c1	6,8,1,71	 	MochiyPopOne-Regular.ttf	8	0	-	-	4	c	1	90	-	0
 1094	c1	7,8,1,71	 	MochiyPopOne-Regular.ttf	8	0	-	-	3	c	1	90	-	0
 1094	c1	8,8,1,71	 	MochiyPopOne-Regular.ttf	8	0	-	-	7	c	1	90	-	0
@@ -170,21 +155,21 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1094	c1	23,8,1,71	 	MochiyPopOne-Regular.ttf	8	0	-	-	4	c	1	90	-	0
 1094	c1	24,8,3,71	 	MochiyPopOne-Regular.ttf	8	0	-	-	5	c	1	90	-	0
 1094	c1	6,8,21,71	Hakuo Campus	Silkscreen-Regular.ttf	8	1	-	-	-	c	1.0	90	-	0
-1099	s1105	95,16,12,9	Su	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1099	s1105	95,89,12,12	We	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1099	s1105	95,114,12,12	Th	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1099	s1105	95,139,12,12	Fr	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1099	s1105	95,164,11,12	Sa	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1100	s1106	95,16,12,9	Su	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1100	s1106	95,89,12,12	We	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1100	s1106	95,114,12,12	Th	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1100	s1106	95,139,12,12	Fr	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1100	s1106	95,164,11,12	Sa	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1101	s1107	95,16,12,9	Su	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1101	s1107	95,89,12,12	We	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1101	s1107	95,114,12,12	Th	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1101	s1107	95,139,12,12	Fr	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1101	s1107	95,164,11,12	Sa	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
+1099	s1105	95,16,12,9	Su	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1099	s1105	95,89,12,12	We	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1099	s1105	95,114,12,12	Th	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1099	s1105	95,139,12,12	Fr	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1099	s1105	95,164,11,12	Sa	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1100	s1106	95,16,12,9	Su	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1100	s1106	95,89,12,12	We	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1100	s1106	95,114,12,12	Th	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1100	s1106	95,139,12,12	Fr	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1100	s1106	95,164,11,12	Sa	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1101	s1107	95,16,12,9	Su	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1101	s1107	95,89,12,12	We	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1101	s1107	95,114,12,12	Th	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1101	s1107	95,139,12,12	Fr	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1101	s1107	95,164,11,12	Sa	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
 1060	s1061	245,112,11,80		MochiyPopOne-Regular.ttf	22	21	-	-	24	c	1	90	-	0
 1060	s1061	243,112,2,80		MochiyPopOne-Regular.ttf	22	21	-	-	18	c	1	90	-	0
 1060	s1061	240,112,3,80		MochiyPopOne-Regular.ttf	22	21	-	-	25	c	1	90	-	0
@@ -192,66 +177,48 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1060	s1061	215,154,3,17		MochiyPopOne-Regular.ttf	22	21	-	-	31	c	1	90	-	0
 1060	s1061	215,171,3,11		MochiyPopOne-Regular.ttf	22	21	-	-	29	c	1	90	-	0
 1060	s1061	218,112,36,80	MAP	MochiyPopOne-Regular.ttf	22	21	31	23	-	c	1	90	-	0
-1099	s1105	95,39,12,12	Mo	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1099	s1105	95,63,12,14	Tu	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1100	s1106	95,39,12,12	Mo	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1100	s1106	95,63,12,14	Tu	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1101	s1107	95,39,12,12	Mo	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1101	s1107	95,63,12,14	Tu	MochiyPopOne-Regular.ttf	7	19	255	-	192	c	1	90	-	0
-1099	raw	0,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	215	c	1	90	-	0
-1099	raw	9,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1099	raw	9,156,14,52	Tsundere	MochiyPopOne-Regular.ttf	11	111	-	-	-	c	0.8	90	-	0
-1099	raw	32,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	167	c	1	90	-	0
-1099	raw	41,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1099	raw	41,156,14,52	Lively	MochiyPopOne-Regular.ttf	11	13	-	-	-	c	1.0	90	-	0
-1099	raw	64,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	164	c	1	90	-	0
-1099	raw	73,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1099	raw	73,156,14,52	Lovely	MochiyPopOne-Regular.ttf	11	63	-	-	-	c	1.0	90	-	0
-1099	raw	96,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	137	c	1	90	-	0
-1099	raw	105,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1099	raw	105,156,14,52	Cool	MochiyPopOne-Regular.ttf	11	17	-	-	-	c	1.0	90	-	0
-1099	raw	128,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	213	c	1	90	-	0
-1099	raw	137,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1099	raw	137,156,14,52	Moe	MochiyPopOne-Regular.ttf	11	46	-	-	-	c	1.0	90	-	0
-1099	raw	160,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	165	c	1	90	-	0
-1099	raw	169,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1099	raw	169,156,14,52	Mystic	MochiyPopOne-Regular.ttf	11	22	-	-	-	c	1.0	90	-	0
-1100	raw	0,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	215	c	1	90	-	0
-1100	raw	9,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1100	raw	9,156,14,52	Tsundere	MochiyPopOne-Regular.ttf	11	111	-	-	-	c	0.8	90	-	0
-1100	raw	32,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	167	c	1	90	-	0
-1100	raw	41,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1100	raw	41,156,14,52	Lively	MochiyPopOne-Regular.ttf	11	13	-	-	-	c	1.0	90	-	0
-1100	raw	64,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	164	c	1	90	-	0
-1100	raw	73,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1100	raw	73,156,14,52	Lovely	MochiyPopOne-Regular.ttf	11	63	-	-	-	c	1.0	90	-	0
-1100	raw	96,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	137	c	1	90	-	0
-1100	raw	105,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1100	raw	105,156,14,52	Cool	MochiyPopOne-Regular.ttf	11	17	-	-	-	c	1.0	90	-	0
-1100	raw	128,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	213	c	1	90	-	0
-1100	raw	137,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1100	raw	137,156,14,52	Moe	MochiyPopOne-Regular.ttf	11	46	-	-	-	c	1.0	90	-	0
-1100	raw	160,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	165	c	1	90	-	0
-1100	raw	169,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1100	raw	169,156,14,52	Mystic	MochiyPopOne-Regular.ttf	11	22	-	-	-	c	1.0	90	-	0
-1101	raw	0,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	215	c	1	90	-	0
-1101	raw	9,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1101	raw	9,156,14,52	Tsundere	MochiyPopOne-Regular.ttf	11	111	-	-	-	c	0.8	90	-	0
-1101	raw	32,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	167	c	1	90	-	0
-1101	raw	41,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1101	raw	41,156,14,52	Lively	MochiyPopOne-Regular.ttf	11	13	-	-	-	c	1.0	90	-	0
-1101	raw	64,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	164	c	1	90	-	0
-1101	raw	73,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1101	raw	73,156,14,52	Lovely	MochiyPopOne-Regular.ttf	11	63	-	-	-	c	1.0	90	-	0
-1101	raw	96,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	137	c	1	90	-	0
-1101	raw	105,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1101	raw	105,156,14,52	Cool	MochiyPopOne-Regular.ttf	11	17	-	-	-	c	1.0	90	-	0
-1101	raw	128,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	213	c	1	90	-	0
-1101	raw	137,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1101	raw	137,156,14,52	Moe	MochiyPopOne-Regular.ttf	11	46	-	-	-	c	1.0	90	-	0
-1101	raw	160,156,9,56		MochiyPopOne-Regular.ttf	10	0	-	-	165	c	1	90	-	0
-1101	raw	169,154,14,54		MochiyPopOne-Regular.ttf	10	0	-	-	255	c	1	90	-	0
-1101	raw	169,156,14,52	Mystic	MochiyPopOne-Regular.ttf	11	22	-	-	-	c	1.0	90	-	0
+1099	s1105	95,39,12,12	Mo	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1099	s1105	95,63,12,14	Tu	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1100	s1106	95,39,12,12	Mo	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1100	s1106	95,63,12,14	Tu	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1101	s1107	95,39,12,12	Mo	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1101	s1107	95,63,12,14	Tu	Silkscreen-Regular.ttf	8	19	255	-	192	c	1	90	-	0
+1099	raw	0,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:215:255:42-49	c	1	90	-	0
+1099	raw	9,156,14,52	Tsundere	MochiyTight	10	111	255	-	-	c	1	90	-	0
+1099	raw	32,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:167:255:4-46	c	1	90	-	0
+1099	raw	41,156,14,52	Lively	MochiyPopOne-Regular.ttf	11	13	255	-	-	c	1.0	90	-	0
+1099	raw	64,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:164:255:2-49	c	1	90	-	0
+1099	raw	73,156,14,52	Lovely	MochiyPopOne-Regular.ttf	11	63	255	-	-	c	1.0	90	-	0
+1099	raw	96,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:137:255:9-42	c	1	90	-	0
+1099	raw	105,156,14,52	Cool	MochiyPopOne-Regular.ttf	11	17	255	-	-	c	1.0	90	-	0
+1099	raw	128,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:213:255:11-40	c	1	90	-	0
+1099	raw	137,156,14,52	Moe	MochiyPopOne-Regular.ttf	11	46	255	-	-	c	1.0	90	-	0
+1099	raw	160,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:165:255:2-49	c	1	90	-	0
+1099	raw	169,156,14,52	Mystic	MochiyPopOne-Regular.ttf	11	22	255	-	-	c	1.0	90	-	0
+1100	raw	0,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:215:255:42-49	c	1	90	-	0
+1100	raw	9,156,14,52	Tsundere	MochiyTight	10	111	255	-	-	c	1	90	-	0
+1100	raw	32,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:167:255:4-46	c	1	90	-	0
+1100	raw	41,156,14,52	Lively	MochiyPopOne-Regular.ttf	11	13	255	-	-	c	1.0	90	-	0
+1100	raw	64,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:164:255:2-49	c	1	90	-	0
+1100	raw	73,156,14,52	Lovely	MochiyPopOne-Regular.ttf	11	63	255	-	-	c	1.0	90	-	0
+1100	raw	96,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:137:255:9-42	c	1	90	-	0
+1100	raw	105,156,14,52	Cool	MochiyPopOne-Regular.ttf	11	17	255	-	-	c	1.0	90	-	0
+1100	raw	128,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:213:255:11-40	c	1	90	-	0
+1100	raw	137,156,14,52	Moe	MochiyPopOne-Regular.ttf	11	46	255	-	-	c	1.0	90	-	0
+1100	raw	160,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:165:255:2-49	c	1	90	-	0
+1100	raw	169,156,14,52	Mystic	MochiyPopOne-Regular.ttf	11	22	255	-	-	c	1.0	90	-	0
+1101	raw	0,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:215:255:42-49	c	1	90	-	0
+1101	raw	9,156,14,52	Tsundere	MochiyTight	10	111	255	-	-	c	1	90	-	0
+1101	raw	32,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:167:255:4-46	c	1	90	-	0
+1101	raw	41,156,14,52	Lively	MochiyPopOne-Regular.ttf	11	13	255	-	-	c	1.0	90	-	0
+1101	raw	64,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:164:255:2-49	c	1	90	-	0
+1101	raw	73,156,14,52	Lovely	MochiyPopOne-Regular.ttf	11	63	255	-	-	c	1.0	90	-	0
+1101	raw	96,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:137:255:9-42	c	1	90	-	0
+1101	raw	105,156,14,52	Cool	MochiyPopOne-Regular.ttf	11	17	255	-	-	c	1.0	90	-	0
+1101	raw	128,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:213:255:11-40	c	1	90	-	0
+1101	raw	137,156,14,52	Moe	MochiyPopOne-Regular.ttf	11	46	255	-	-	c	1.0	90	-	0
+1101	raw	160,156,23,54		MochiyPopOne-Regular.ttf	10	0	-	-	ink:band:165:255:2-49	c	1	90	-	0
+1101	raw	169,156,14,52	Mystic	MochiyPopOne-Regular.ttf	11	22	255	-	-	c	1.0	90	-	0
 1099	s1105	209,4,28,36		MochiyPopOne-Regular.ttf	10	0	-	-	ink:10,21,27,35,40,43,57,67,68,91,92,104,112,113,121,123,134,139,148,158,162,170,172,182,203,224,235,245,247,250:d1	c	1	90	-	0
 1099	s1105	211,4,22,36	Name	MochiyPopOne-Regular.ttf	13	255	139	35	-	c	0.82	90	-	0
 1100	s1106	209,4,28,36		MochiyPopOne-Regular.ttf	10	0	-	-	ink:10,21,27,35,40,43,57,67,68,91,92,104,112,113,121,123,134,139,148,158,162,170,172,182,203,224,235,245,247,250:d1	c	1	90	-	0
@@ -280,15 +247,15 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1063	c44	9,2,18,60	 	MochiyPopOne-Regular.ttf	8	0	-	-	0	c	1	90	-	0
 1063	c44	7,5,20,54	Next Day	MochiyPopOne-Regular.ttf	12	120	113	124	-	c	0.81	90	-	0
 1063	c1	8,2,14,84	 	MochiyPopOne-Regular.ttf	10	0	-	-	15	c	1	90	-	0
-1063	c1	7,7,16,78	Actions left:	MochiyPopOne-Regular.ttf	12	1	-	-	-	c	0.85	90	-	0
+1063	c1	8,9,14,72	Actions  left:	MochiyPopOne-Regular.ttf	11	1	-	-	-	cs	0.85	90	-	0
 1063	c12	4,9,11,46	 	MochiyPopOne-Regular.ttf	10	0	-	-	159	c	1	90	-	0
 1063	c12	2,6,16,48	Hakuo\nAcademy	Silkscreen-Regular.ttf	8	149	-	-	-	c	1	90	-	-2
 1063	c13	4,9,11,46	 	MochiyPopOne-Regular.ttf	10	0	-	-	175	c	1	90	-	0
 1063	c13	2,6,16,48	Hakuo\nAcademy	Silkscreen-Regular.ttf	8	165	-	-	-	c	1	90	-	-2
 1063	c14	4,11,11,34	 	MochiyPopOne-Regular.ttf	10	0	-	-	159	c	1	90	-	0
-1063	c14	3,8,13,40	Shops	MochiyPopOne-Regular.ttf	10	149	-	-	-	c	0.91	90	-	0
+1063	c14	3,8,13,40	Shops	MochiyPopOne-Regular.ttf	10	149	-	-	-	cs	0.9	90	-	0
 1063	c15	4,11,11,34	 	MochiyPopOne-Regular.ttf	10	0	-	-	175	c	1	90	-	0
-1063	c15	3,8,13,40	Shops	MochiyPopOne-Regular.ttf	10	165	-	-	-	c	0.91	90	-	0
+1063	c15	3,8,13,40	Shops	MochiyPopOne-Regular.ttf	10	165	-	-	-	cs	0.9	90	-	0
 1063	c16	4,7,11,58	 	MochiyPopOne-Regular.ttf	10	0	-	-	159	c	1	90	-	0
 1063	c16	2,4,16,64	Underdog Park	pix3x5	8	149	-	-	-	c	1	90	-	0
 1063	c17	4,7,11,58	 	MochiyPopOne-Regular.ttf	10	0	-	-	175	c	1	90	-	0

@@ -1105,9 +1105,22 @@ def check(rom, group):
     for ncgr in sorted(obj_banks):  # with every drawn cell of the bank (all groups): they share its tiles
         images = {p.stem.split("_", 1)[1]: np.load(p) for p in (GFX / "out").glob(f"*/{ncgr}_c*.npy")
                   if p.parent.name != "tex"}
-        conflicts, _, _, rep = import_obj_bank(rom, ncgr, images, tiles(rom.files[ncgr]))
+        conflicts, cell, t, rep = import_obj_bank(rom, ncgr, images, tiles(rom.files[ncgr]))
         for c in conflicts[:5]:
             print(f"OBJ bank {ncgr}: tile {c[0]} at {c[1]},{c[2]}: {c[3]}")
+        if not conflicts:  # the build also rewrites the bank's linear twin (1063/1062), which cannot grow
+            cid = cell_file(rom, ncgr) if cell is not None else None
+            old_cell = bytes(rom.files[cid]) if cid is not None else None
+            if cid is not None:
+                rom.files[cid] = cell
+            try:
+                linear_twin(rom, ncgr, t, old_cell)
+            except SystemExit as e:
+                print(f"OBJ bank {ncgr}: {e}")
+                bad += 1
+            finally:
+                if cid is not None:
+                    rom.files[cid] = old_cell
         if rep.get("evicted"):
             print(f"OBJ bank {ncgr}: {rep['evicted']} OAM entries moved to their own tiles "
                   f"({rep['reused_unreferenced']} unreferenced, {rep['appended']} appended)")

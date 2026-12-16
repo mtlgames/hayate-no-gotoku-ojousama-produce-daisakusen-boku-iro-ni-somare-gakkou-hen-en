@@ -17,11 +17,11 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 227	s228	160,6,16,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
 227	s228	177,6,23,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0
 227	s228	47,14,9,135	Pink Face Command	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
-227	s228	47,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+227	s228	47,166,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
 227	s228	31,14,9,143	Green Face Command	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
-227	s228	31,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+227	s228	31,166,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
 227	s228	15,14,9,135	Blue Face Command	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
-227	s228	15,160,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
+227	s228	15,166,9,16	-1	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
 227	s228	181,41,16,110	Produce	PressStart2P-Regular.ttf	16	14	-	-	-	c	1	90	-	0
 227	s228	162,28,10,135	Raising Your Lady	PressStart2P-Regular.ttf	8	14	-	-	-	l	1	90	-	0
 229	s230	8,6,56,180		PressStart2P-Regular.ttf	8	14	-	-	15	c	1	90	-	0

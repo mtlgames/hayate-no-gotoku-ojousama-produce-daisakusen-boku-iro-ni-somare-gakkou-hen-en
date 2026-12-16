@@ -1,6 +1,6 @@
 [
 {"id": "2668:0230", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
-{"id": "2668:0248", "box": "dialogue", "jp": "公園に来てどうしたの？", "en": "What's up, bringing me to the park?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
+{"id": "2668:0248", "box": "dialogue", "jp": "公園に来てどうしたの？", "en": "What brings you to the park?", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2668:02A4", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},
 {"id": "2668:02BC", "box": "dialogue", "jp": "お嬢様コンテストね…", "en": "The Ojousama Contest, huh...", "speaker": "Hinagiku", "max": 30, "speaker_jp": "ヒナギク"},
 {"id": "2668:02E4", "box": "speaker", "jp": "ヒナギク", "en": "Hinagiku", "max": 14},

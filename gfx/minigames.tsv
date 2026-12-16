@@ -3,6 +3,18 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 976	s977	128,8,24,176	Shoot the bells in the clouds\nwith the mystery UFO! Get the\nred Tsundere Bell!	Silkscreen-Regular.ttf	8	187	-	-	191	c	1	90	-	0
 976	s977	40,8,24,176	Touch the UFO to fire. Touch\nthe sides to move left and right!	Silkscreen-Regular.ttf	8	190	-	-	191	c	1	90	-	3
 976	s977	6,46,14,48	1 Play	MochiyPopOne-Regular.ttf	10	15	-	-	10	l	1	90	-	0
+984	s985	238,112,1,3		MochiyPopOne-Regular.ttf	10	0	-	-	172	c	1	90	-	0
+984	s985	235,112,1,3		MochiyPopOne-Regular.ttf	10	0	-	-	172	c	1	90	-	0
+984	s985	232,112,1,3		MochiyPopOne-Regular.ttf	10	0	-	-	172	c	1	90	-	0
+984	s985	229,112,1,3		MochiyPopOne-Regular.ttf	10	0	-	-	172	c	1	90	-	0
+984	s985	226,112,1,3		MochiyPopOne-Regular.ttf	10	0	-	-	172	c	1	90	-	0
+984	s985	237,112,1,2		MochiyPopOne-Regular.ttf	10	0	-	-	169	c	1	90	-	0
+984	s985	236,112,1,3		MochiyPopOne-Regular.ttf	10	0	-	-	167	c	1	90	-	0
+984	s985	234,112,1,2		MochiyPopOne-Regular.ttf	10	0	-	-	169	c	1	90	-	0
+984	s985	233,112,1,2		MochiyPopOne-Regular.ttf	10	0	-	-	167	c	1	90	-	0
+984	s985	231,112,1,2		MochiyPopOne-Regular.ttf	10	0	-	-	169	c	1	90	-	0
+984	s985	228,112,1,2		MochiyPopOne-Regular.ttf	10	0	-	-	169	c	1	90	-	0
+984	s985	227,112,1,2		MochiyPopOne-Regular.ttf	10	0	-	-	167	c	1	90	-	0
 984	s985	216,32,32,80	Sanzenin\nOlympics	MochiyPopOne-Regular.ttf	11	175	162	165	172	c	1	90	-	-2
 984	s985	193,93,20,30	Can't\nshow\nyou!	Silkscreen-Regular.ttf	8	148	-	-	159	c	1	90	-	-2
 984	s985	158,50,22,92	Rules	MochiyPopOne-Regular.ttf	16	15	-	-	10	c	1	90	-	0
@@ -21,7 +33,8 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1004	s1005	40,8,38,176	Touch the bike to speed up, and\nslide to dodge the cars to\nthe left and right!	Silkscreen-Regular.ttf	8	31	-	-	27	c	1	90	-	3
 1004	s1005	6,46,14,48	1 Play	MochiyPopOne-Regular.ttf	10	31	-	-	27	l	1	90	-	0
 1011	s1012	158,50,22,92	Rules	MochiyPopOne-Regular.ttf	16	111	-	-	106	c	1	90	-	0
-1011	s1012	128,8,24,158	Ride a balloon and shoot the\nattacking Tama Legion\nwith your bow!	Silkscreen-Regular.ttf	8	123	-	-	127	c	1	90	-	0
+1011	s1012	128,8,24,158		Silkscreen-Regular.ttf	8	123	-	-	127	c	1	90	-	0
+1011	s1012	128,8,24,176	Ride a balloon and shoot the\nattacking Tama Legion\nwith your bow!	Silkscreen-Regular.ttf	8	123	-	-	-	c	1	90	-	0
 1011	s1012	38,8,36,176	Touch Hermione to build power!\nLift the stylus to fire\nan arrow!	Silkscreen-Regular.ttf	8	126	-	-	127	c	1	90	-	3
 1011	s1012	6,46,14,48	1 Play	MochiyPopOne-Regular.ttf	10	111	-	-	106	l	1	90	-	0
 1019	s1020	158,50,22,92	Rules	MochiyPopOne-Regular.ttf	16	143	-	-	138	c	1	90	-	0
@@ -32,45 +45,100 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 989	s990	166,4,48,80	After All	MochiyPopOne-Regular.ttf	15	10	1	-	12	c	0.8	90	-	0
 989	s990	166,82,28,108	Garden Quest	MochiyPopOne-Regular.ttf	15	11	3	-	12	c	0.8	90	-	0
 1021	c42	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:81,82,83,84,87,88:d1	c	1	90	-	0
-1021	c42	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	88	81	92	85	c	1	90	-	0
+1021	c42	7,0,5,48		MochiyPopOne-Regular.ttf	12	0	-	92	ink:89,90,91,92,93:q3:s93:w2	c	1	90	-	0
+1021	c42	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:92	c	1	90	-	0
+1021	c42	9,8,17,32		MochiyPopOne-Regular.ttf	11	0	-	-	85	c	1	90	-	0
+1021	c42	10,8,10,32	Back	MochiyPopOne-Regular.ttf	9	88	81	92	-	c	1	90	-	0
 1021	c43	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:81,82,83,84,87,88:d1	c	1	90	-	0
-1021	c43	7,8,17,32	Back	MochiyPopOne-Regular.ttf	11	88	81	92	85	c	1	90	-	0
+1021	c43	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:92	c	1	90	-	0
+1021	c43	7,8,19,32		MochiyPopOne-Regular.ttf	11	0	-	-	85	c	1	90	-	0
+1021	c43	8,8,10,32	Back	MochiyPopOne-Regular.ttf	9	88	81	92	-	c	1	90	-	0
 1021	c44	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:97,98,99,100,103,104:d1	c	1	90	-	0
-1021	c44	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	104	97	108	101	c	1	90	-	0
+1021	c44	7,0,5,48		MochiyPopOne-Regular.ttf	12	0	-	108	ink:105,106,107,108,109:q3:s109:w2	c	1	90	-	0
+1021	c44	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:108	c	1	90	-	0
+1021	c44	9,8,17,32		MochiyPopOne-Regular.ttf	11	0	-	-	101	c	1	90	-	0
+1021	c44	10,8,10,32	Back	MochiyPopOne-Regular.ttf	9	104	97	108	-	c	1	90	-	0
 978	c51	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:17,18,19,20,23,24:d1	c	1	90	-	0
-978	c51	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	24	17	28	21	c	1	90	-	0
+978	c51	7,0,5,48		MochiyPopOne-Regular.ttf	12	0	-	28	ink:25,26,27,28,29:q3:s29:w2	c	1	90	-	0
+978	c51	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:28	c	1	90	-	0
+978	c51	9,8,17,32		MochiyPopOne-Regular.ttf	11	0	-	-	21	c	1	90	-	0
+978	c51	10,8,10,32	Back	MochiyPopOne-Regular.ttf	9	24	17	28	-	c	1	90	-	0
 978	c52	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:17,18,19,20,23,24:d1	c	1	90	-	0
-978	c52	7,8,17,32	Back	MochiyPopOne-Regular.ttf	11	24	17	28	21	c	1	90	-	0
+978	c52	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:28	c	1	90	-	0
+978	c52	7,8,19,32		MochiyPopOne-Regular.ttf	11	0	-	-	21	c	1	90	-	0
+978	c52	8,8,10,32	Back	MochiyPopOne-Regular.ttf	9	24	17	28	-	c	1	90	-	0
 978	c53	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:161,162,163,164,167,168:d1	c	1	90	-	0
-978	c53	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	168	161	172	165	c	1	90	-	0
+978	c53	7,0,5,48		MochiyPopOne-Regular.ttf	12	0	-	172	ink:169,170,171,172,173:q3:s173:w2	c	1	90	-	0
+978	c53	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:172	c	1	90	-	0
+978	c53	9,8,17,32		MochiyPopOne-Regular.ttf	11	0	-	-	165	c	1	90	-	0
+978	c53	10,8,10,32	Back	MochiyPopOne-Regular.ttf	9	168	161	172	-	c	1	90	-	0
 987	c42	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:65,66,67,68,71,72:d1	c	1	90	-	0
-987	c42	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	72	65	76	69	c	1	90	-	0
+987	c42	7,0,5,48		MochiyPopOne-Regular.ttf	12	0	-	76	ink:73,74,75,76,77:q3:s77:w2	c	1	90	-	0
+987	c42	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:76	c	1	90	-	0
+987	c42	9,8,17,32		MochiyPopOne-Regular.ttf	11	0	-	-	69	c	1	90	-	0
+987	c42	10,8,10,32	Back	MochiyPopOne-Regular.ttf	9	72	65	76	-	c	1	90	-	0
 987	c43	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:65,66,67,68,71,72:d1	c	1	90	-	0
-987	c43	7,8,17,32	Back	MochiyPopOne-Regular.ttf	11	72	65	76	69	c	1	90	-	0
+987	c43	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:76	c	1	90	-	0
+987	c43	7,8,19,32		MochiyPopOne-Regular.ttf	11	0	-	-	69	c	1	90	-	0
+987	c43	8,8,10,32	Back	MochiyPopOne-Regular.ttf	9	72	65	76	-	c	1	90	-	0
 987	c44	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:81,82,83,84,87,88:d1	c	1	90	-	0
-987	c44	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	88	81	92	85	c	1	90	-	0
+987	c44	7,0,5,48		MochiyPopOne-Regular.ttf	12	0	-	92	ink:89,90,91,92,93:q3:s93:w2	c	1	90	-	0
+987	c44	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:92	c	1	90	-	0
+987	c44	9,8,17,32		MochiyPopOne-Regular.ttf	11	0	-	-	85	c	1	90	-	0
+987	c44	10,8,10,32	Back	MochiyPopOne-Regular.ttf	9	88	81	92	-	c	1	90	-	0
 1006	c50	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:129,130,131,132,135,136:d1	c	1	90	-	0
-1006	c50	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	136	129	140	133	c	1	90	-	0
+1006	c50	7,0,5,48		MochiyPopOne-Regular.ttf	12	0	-	140	ink:137,138,139,140,141:q3:s141:w2	c	1	90	-	0
+1006	c50	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:140	c	1	90	-	0
+1006	c50	9,8,17,32		MochiyPopOne-Regular.ttf	11	0	-	-	133	c	1	90	-	0
+1006	c50	10,8,10,32	Back	MochiyPopOne-Regular.ttf	9	136	129	140	-	c	1	90	-	0
 1006	c51	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:129,130,131,132,135,136:d1	c	1	90	-	0
-1006	c51	7,8,17,32	Back	MochiyPopOne-Regular.ttf	11	136	129	140	133	c	1	90	-	0
+1006	c51	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:140	c	1	90	-	0
+1006	c51	7,8,19,32		MochiyPopOne-Regular.ttf	11	0	-	-	133	c	1	90	-	0
+1006	c51	8,8,10,32	Back	MochiyPopOne-Regular.ttf	9	136	129	140	-	c	1	90	-	0
 1006	c52	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:145,146,147,148,151,152:d1	c	1	90	-	0
-1006	c52	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	152	145	156	149	c	1	90	-	0
+1006	c52	7,0,5,48		MochiyPopOne-Regular.ttf	12	0	-	156	ink:153,154,155,156,157:q3:s157:w2	c	1	90	-	0
+1006	c52	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:156	c	1	90	-	0
+1006	c52	9,8,17,32		MochiyPopOne-Regular.ttf	11	0	-	-	149	c	1	90	-	0
+1006	c52	10,8,10,32	Back	MochiyPopOne-Regular.ttf	9	152	145	156	-	c	1	90	-	0
 1013	c73	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:65,66,67,68,71,72:d1	c	1	90	-	0
-1013	c73	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	72	65	76	69	c	1	90	-	0
+1013	c73	7,0,5,48		MochiyPopOne-Regular.ttf	12	0	-	76	ink:73,74,75,76,77:q3:s77:w2	c	1	90	-	0
+1013	c73	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:76	c	1	90	-	0
+1013	c73	9,8,17,32		MochiyPopOne-Regular.ttf	11	0	-	-	69	c	1	90	-	0
+1013	c73	10,8,10,32	Back	MochiyPopOne-Regular.ttf	9	72	65	76	-	c	1	90	-	0
 1013	c74	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:65,66,67,68,71,72:d1	c	1	90	-	0
-1013	c74	7,8,17,32	Back	MochiyPopOne-Regular.ttf	11	72	65	76	69	c	1	90	-	0
+1013	c74	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:76	c	1	90	-	0
+1013	c74	7,8,19,32		MochiyPopOne-Regular.ttf	11	0	-	-	69	c	1	90	-	0
+1013	c74	8,8,10,32	Back	MochiyPopOne-Regular.ttf	9	72	65	76	-	c	1	90	-	0
 1013	c75	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:81,82,83,84,87,88:d1	c	1	90	-	0
-1013	c75	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	88	81	92	85	c	1	90	-	0
+1013	c75	7,0,5,48		MochiyPopOne-Regular.ttf	12	0	-	92	ink:89,90,91,92,93:q3:s93:w2	c	1	90	-	0
+1013	c75	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:92	c	1	90	-	0
+1013	c75	9,8,17,32		MochiyPopOne-Regular.ttf	11	0	-	-	85	c	1	90	-	0
+1013	c75	10,8,10,32	Back	MochiyPopOne-Regular.ttf	9	88	81	92	-	c	1	90	-	0
 998	c43	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:97,98,99,100,103,104:d1	c	1	90	-	0
-998	c43	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	104	97	108	101	c	1	90	-	0
+998	c43	7,0,5,48		MochiyPopOne-Regular.ttf	12	0	-	108	ink:105,106,107,108,109:q3:s109:w2	c	1	90	-	0
+998	c43	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:108	c	1	90	-	0
+998	c43	9,8,17,32		MochiyPopOne-Regular.ttf	11	0	-	-	101	c	1	90	-	0
+998	c43	10,8,10,32	Back	MochiyPopOne-Regular.ttf	9	104	97	108	-	c	1	90	-	0
 998	c44	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:97,98,99,100,103,104:d1	c	1	90	-	0
-998	c44	7,8,17,32	Back	MochiyPopOne-Regular.ttf	11	104	97	108	101	c	1	90	-	0
+998	c44	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:108	c	1	90	-	0
+998	c44	7,8,19,32		MochiyPopOne-Regular.ttf	11	0	-	-	101	c	1	90	-	0
+998	c44	8,8,10,32	Back	MochiyPopOne-Regular.ttf	9	104	97	108	-	c	1	90	-	0
 998	c45	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	ink:113,114,115,116,119,120:d1	c	1	90	-	0
-998	c45	9,8,17,32	Back	MochiyPopOne-Regular.ttf	11	120	113	124	117	c	1	90	-	0
+998	c45	7,0,5,48		MochiyPopOne-Regular.ttf	12	0	-	124	ink:121,122,123,124,125:q3:s125:w2	c	1	90	-	0
+998	c45	0,0,30,48		MochiyPopOne-Regular.ttf	12	0	-	-	topedge:25:8:39:124	c	1	90	-	0
+998	c45	9,8,17,32		MochiyPopOne-Regular.ttf	11	0	-	-	117	c	1	90	-	0
+998	c45	10,8,10,32	Back	MochiyPopOne-Regular.ttf	9	120	113	124	-	c	1	90	-	0
 1022	s1024	99,14,22,80	Rewards	MochiyPopOne-Regular.ttf	15	79	73	-	-	c	1	90	-	0
 1022	s1025	222,142,13,43	Scores	MochiyPopOne-Regular.ttf	10	36	-	-	46	c	0.92	90	-	0
 980	s981	184,8,40,104	Sanzenin\nOlympics	MochiyPopOne-Regular.ttf	14	175	162	165	172	c	1	90	-	-1
 980	s981	176,8,8,96		MochiyPopOne-Regular.ttf	10	0	-	-	172	c	1	90	-	0
+980	s981	181,104,3,9		MochiyPopOne-Regular.ttf	10	0	-	-	172	c	1	90	-	0
+980	s981	192,112,2,1		MochiyPopOne-Regular.ttf	10	0	-	-	172	c	1	90	-	0
+980	s981	204,112,2,3		MochiyPopOne-Regular.ttf	10	0	-	-	172	c	1	90	-	0
+980	s981	200,112,2,3		MochiyPopOne-Regular.ttf	10	0	-	-	172	c	1	90	-	0
+980	s981	207,112,1,2		MochiyPopOne-Regular.ttf	10	0	-	-	165	c	1	90	-	0
+980	s981	203,112,1,2		MochiyPopOne-Regular.ttf	10	0	-	-	165	c	1	90	-	0
+980	s981	199,112,1,2		MochiyPopOne-Regular.ttf	10	0	-	-	165	c	1	90	-	0
 980	s981	150,87,24,36	Can't\nshow\nyou!	Silkscreen-Regular.ttf	8	148	-	-	159	c	1	90	-	0
 1015	s1017	175,57,16,80		MochiyPopOne-Regular.ttf	10	0	-	-	40	c	1	90	-	0
-1015	s1017	176,57,8,80	BUTLER	Silkscreen-Bold.ttf	8	33	-	-	-	c	1	90	-	0
+1015	s1017	179,57,8,80	BUTLER	Silkscreen-Bold.ttf	8	33	-	-	-	c	1	90	-	0

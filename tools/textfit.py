@@ -1,8 +1,10 @@
 """English layout for YHQJ: one place for widths, wrapping, paging and encoding.
 
 batches.py (checks) and build.py (insertion) both call layout(), so a line that passes the check is
-laid out the same way in the ROM. Widths are in cells: one cell is one 5 px Latin advance
-(docs/re/markers.md). Translators write plain prose; this module wraps it.
+laid out the same way in the ROM. Budgets are in cells: one cell is 5 px, the retail Latin advance
+(docs/re/markers.md). English is proportional (tools/vwf.py), so a row's width is its pixel width / 5
+and may be fractional; byte-pair (contest) groups still draw one byte per cell. Translators write
+plain prose; this module wraps it.
 
 Script text in en:
   @n        forced line break (optional: lines are wrapped for you)
@@ -12,6 +14,8 @@ ARM9 menu text uses {lf} as its forced break; the banner uses @n.
 """
 import re
 from pathlib import Path
+
+import vwf
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -44,6 +48,8 @@ ALSO = {
 # Groups drawn in byte pairs (contest renderer): literal runs are padded to even length.
 PAIRED = {"contest", "lady", "venue", "contest_value"}
 ADV = {"dialogue", "narration", "choice", "speaker"}
+# Groups measured one cell per character: byte-pair renderer, and the banner (DS firmware font).
+FIXED = PAIRED | {"banner"}
 
 
 def _widths():
@@ -81,8 +87,19 @@ def token_width(tok, group):
     return ADV_TOKENS.get(tok, 10)
 
 
-def char_width(c):
-    return 2 if c in WIDE else 1
+ADVANCE = vwf.advances()  # px per printable ASCII glyph (fonts/latin9.txt)
+ESCAPES = "@{}"  # stored as SJIS alias pairs: full-width advance in the ADV typewriter
+
+
+def char_width(c, group=None):
+    """Cells (5 px each). Proportional ASCII is fractional; byte-pair groups draw every byte in a cell."""
+    if c in WIDE:
+        return 2
+    if group in FIXED:
+        return 1
+    if c in ESCAPES:
+        return 2
+    return ADVANCE[c] / 5 if c in ADVANCE else 1
 
 
 def pieces(text):
@@ -98,10 +115,17 @@ def pieces(text):
     return out
 
 
+def _sum(text, group, char_group):
+    return sum(token_width(s, group) if k == "tok" else sum(char_width(c, char_group) for c in s)
+               for k, s in pieces(text))
+
+
 def cells(text, group):
-    n = sum(token_width(s, group) if k == "tok" else sum(map(char_width, s)) for k, s in pieces(text))
+    n = _sum(text, group, group)
     if group in PAIRED:  # every literal run before a token or the end is padded to even
         n += sum(1 for k, s in pieces(text) if k == "txt" and len(s.encode("cp932")) % 2)
+        # The contest hook draws pairs proportionally but still wraps by pair count: both must fit.
+        n = max(n, _sum(text, group, None))
     return n
 
 
@@ -149,12 +173,48 @@ def layout(en, group):
             rows.extend(wrap(line.strip(), width, group) if line.strip() else [""])
         if group in PAGED and len(rows) > nrows:  # even boxes: 4 rows show as 2 + 2, not 3 + 1
             count = -(-len(rows) // nrows)
+            by_sentence = sentence_pages(page.strip(), width, nrows, group)
+            if by_sentence and len(by_sentence) <= count:
+                pages.extend(by_sentence)
+                continue
             per = -(-len(rows) // count)
             while len(rows) > per:
                 pages.append(rows[:per])
                 rows = rows[per:]
         pages.append(rows)
     return pages
+
+
+SENTENCE = re.compile(r"(?<=[.!?~])\s+(?=\S)")
+CLAUSE = re.compile(r"(?<=[.!?~,;:])\s+(?=\S)")
+
+
+def sentence_pages(text, width, nrows, group):
+    """Boxes that each end at a sentence end (else at a clause end: comma, semicolon, colon), packing whole pieces
+    greedily (round 9: an even 2 + 2 split broke "...the butlers / from Segawa-san's house is" | "sneaking
+    around..."). None when the text has its own breaks or a piece overflows a box; layout then falls back to even
+    boxes."""
+    if re.search(r"@n|@N|\{lf\}|\n", text):
+        return None
+    return _pack(SENTENCE.split(text), width, nrows, group) or _pack(CLAUSE.split(text), width, nrows, group)
+
+
+def _pack(units, width, nrows, group):
+    boxes, current = [], ""
+    for sentence in units:
+        joined = f"{current} {sentence}" if current else sentence
+        if len(wrap(joined, width, group)) <= nrows:
+            current = joined
+            continue
+        if not current or len(wrap(sentence, width, group)) > nrows:
+            return None
+        boxes.append(wrap(current, width, group))
+        current = sentence
+    boxes.append(wrap(current, width, group))
+    # a box holding less than half a row before the next ("Oh," | the rest) reads worse than an even split
+    if len(boxes) < 2 or any(sum(cells(r, group) for r in b) < width / 2 for b in boxes[:-1]):
+        return None
+    return boxes
 
 
 def jp_rows(jp):

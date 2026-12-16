@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gfx  # noqa: E402
@@ -102,9 +102,84 @@ def _without_row(rom, ncgr, part, row):
 
 #   base rm:N[:x,y,w,h]  rebuild the cell without the tiles of palette row N (the lettering layer), see
 #                        _without_row; the optional rect keeps its original pixels (an icon in the same row)
+def _drop_cols(m, width):
+    """Squeeze a mask to `width` columns by dropping the columns that differ least from their left neighbour (a
+    stroke drawn 2 px wide shrinks to 1; letter gaps and one-pixel stems stay), not by a nearest-neighbour resize."""
+    cols = [m[:, k].copy() for k in range(m.shape[1])]
+    last = -99
+    while len(cols) > width:
+        best = None
+        for k in range(1, len(cols)):
+            if not cols[k].any():
+                continue
+            if k + 1 < len(cols) and not cols[k - 1].any() and not cols[k + 1].any():
+                continue
+            cost = int((cols[k] != cols[k - 1]).sum()) * 4 + (2 if abs(k - last) < 3 else 0)
+            if best is None or cost < best[0]:
+                best = (cost, k)
+        if best is None:
+            break
+        del cols[best[1]]
+        last = best[1]
+    return np.stack(cols, axis=1)
+
+
+def _gap_mask(r, room, gap, cols=False):
+    """Text (lines split by \\n) with a fixed gap of `gap` px between the words: the words are drawn on a common
+    baseline, squeezed (never wider than 1, one factor for all lines) so the longest line of words + gaps fills `room`,
+    then joined. (A plain squeeze shrinks the word spaces with the letters, and the outline eats what is left.)"""
+    f = gfx.font(r["font"], r["size"])
+    lh = max(f.getbbox("Ag")[3], 1)
+    lead = int(r.get("leading") or 0)
+    lines = []
+    for line in r["text"].replace("\\n", "\n").split("\n"):
+        words = []
+        for wd in line.split():
+            im = Image.new("L", (int(f.getlength(wd)) + 8 + 2 * int(float(r["size"])), lh + 8), 0)
+            d = ImageDraw.Draw(im)
+            d.fontmode = "1"
+            d.text((4, 2), wd, font=f, fill=255)
+            m = np.array(im) > 127
+            xs = np.nonzero(m.any(axis=0))[0]
+            words.append(m[:, xs.min():xs.max() + 1])
+        lines.append(words)
+    # one squeeze for every line, set by the line that needs most
+    scale = min(1.0, max(min((room - (len(ws) - 1) * gap) / sum(w.shape[1] for w in ws) for ws in lines), 0.3))
+    built = []
+    for words in lines:
+        parts = []
+        for k, w in enumerate(words):
+            if scale != 1 and cols:
+                w = _drop_cols(w, max(1, round(w.shape[1] * scale)))
+            elif scale != 1:
+                w = np.array(Image.fromarray(w.astype(np.uint8) * 255).resize(
+                    (max(1, round(w.shape[1] * scale)), w.shape[0]), Image.NEAREST)) > 127
+            if k:
+                parts.append(np.zeros((w.shape[0], gap), bool))
+            parts.append(w)
+        built.append(np.concatenate(parts, axis=1))
+    width = max(b.shape[1] for b in built)
+    pitch = lh + lead
+    m = np.zeros((pitch * (len(built) - 1) + lh + 8, width), bool)
+    for k, b in enumerate(built):  # lines centred on each other
+        x0 = (width - b.shape[1]) // 2
+        m[k * pitch:k * pitch + b.shape[0], x0:x0 + b.shape[1]] |= b
+    ys, xs = m.nonzero()
+    return m[ys.min():ys.max() + 1, :]
+
+
 def _mask(r, rect):
-    """gfx.text_mask with the `fit` squeeze (reading direction = rect height when rot 90, else width)."""
+    """gfx.text_mask with the `fit` squeeze (reading direction = rect height when rot 90, else width).
+    xscale `fitgN` = `fit` with a fixed N px gap between the words (_gap_mask, nearest-neighbour squeeze per word);
+    `colgN` the same but squeezing by dropping the least distinct columns (_drop_cols)."""
     xs = str(r.get("xscale") or "1")
+    if xs.startswith(("fitg", "colg")):
+        rot = int(r.get("rot") or 0)
+        x, y, w, h = rect
+        room = (h if rot else w) - 2 * (1 if r.get("outline") not in (None, "", "-") else 0) \
+            - 2 * (1 if r.get("outline2") not in (None, "", "-") else 0)
+        m = _gap_mask(r, room, int(xs[4:]), cols=xs.startswith("colg"))
+        return np.rot90(m, -(rot // 90)) if rot else m
     rr = dict(r)
     rr["xscale"] = "1" if xs == "fit" else xs
     m = gfx.text_mask(dict(rr, rot=0))

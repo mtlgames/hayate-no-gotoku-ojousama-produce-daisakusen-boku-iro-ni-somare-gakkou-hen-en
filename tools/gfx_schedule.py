@@ -12,12 +12,44 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gfx  # noqa: E402
 import gfx_plate  # noqa: E402,F401
+import gfx_baseline  # noqa: E402
+import gfx_contest  # noqa: E402,F401  (font column "MochiyTight": the TYPE labels share the battle label's face)
+import gfx_typeband  # noqa: E402,F401  (fill "ink:band:F:W": the TYPE band under the status label)
 
 PALETTES = {
     1350: "Bg/status_bg.NCLR", 1352: "Bg/status_bg.NCLR",
     1355: "Bg/status_obj.NCLR", 1356: "Bg/status_obj.NCLR",
 }
 gfx.PALETTES.update(PALETTES)
+
+# Built-in 3x7 pixel capitals (font column "pix3x7", size ignored, 1 px between letters; M and N are 4 wide) for the
+# twelve stat names on pills that leave ~48 px between the icon and the number badge. One hex digit per row.
+_P7 = {
+    "A": "2557555", "B": "6556556", "C": "3444443", "D": "6555556", "E": "7446447", "F": "7446444",
+    "G": "3445553", "H": "5557555", "I": "7222227", "J": "1111152", "K": "5565655", "L": "4444447",
+    "M": "9ff9999", "N": "9ddb999", "O": "2555552", "P": "6556444", "Q": "2555531", "R": "6556555",
+    "S": "3442116", "T": "7222222", "U": "5555557", "V": "5555552", "W": "5555775", "X": "5552555",
+    "Y": "5552222", "Z": "7112447", " ": "0000000",
+}
+_prev_text_mask = gfx.text_mask
+
+
+def text_mask(r):
+    """pix3x7 face (see gfx_baseline for align "cb")."""
+    if r["font"] == "pix3x7":
+        cols = []
+        for ch in r["text"].upper():
+            bits = (8, 4, 2, 1) if ch in "MN" else (4, 2, 1)
+            g = np.array([[bool(int(row, 16) & b) for b in bits] for row in _P7[ch]])
+            cols += [g, np.zeros((7, 1), bool)]
+        m = np.hstack(cols[:-1])
+        rot = int(r.get("rot") or 0)
+        return np.rot90(m, -(rot // 90)) if rot else m
+    return _prev_text_mask(r)
+
+
+gfx.text_mask = text_mask
+gfx_baseline.install()
 
 
 def draw_rows(rom, ncgr, part, rows):
@@ -26,7 +58,12 @@ def draw_rows(rom, ncgr, part, rows):
     The game centres the original large diagonal arrow across the stat name.
     Its up-arrow cells share a bottom edge, down-arrow cells a top edge.
     Draw 1..4 small arrows there, in the original outline and fill colours.
+
+    A base ending in `+shade` (the Yes/No/Next/Back/Start/Clear buttons) adds the olive letter shadow and bottom strip.
     """
+    shaded = gfx_contest.draw_shaded(draw_rows, rom, ncgr, part, rows)
+    if shaded:
+        return shaded
     if ncgr == 1347 and 41 <= int(part[1:]) <= 52:
         # Restore the two-tone plate across the original text and its faint
         # reading. The number starts at 75, leaving 52 px after the icon.

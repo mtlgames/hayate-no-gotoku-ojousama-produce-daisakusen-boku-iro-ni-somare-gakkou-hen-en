@@ -49,8 +49,45 @@ def imported(rom, ncgr, part, a, t):
     return []
 
 
+_text_mask = gfx.text_mask
+
+
+def text_mask(r):
+    """gfx.text_mask with a squeeze that keeps thin glyphs: xscale drops the columns that differ least from their left
+    neighbour (a stem drawn 2 px wide shrinks to 1, a gap or a one-pixel stem like the I of "Item" is kept), instead of
+    gfx's nearest-neighbour resize that can erase an I or make two letters touch. Word gaps are set with extra spaces in
+    the row's text (each space is 2-3 px at the sizes used here)."""
+    xscale = float(r.get("xscale") or 1)
+    if xscale >= 1:
+        return _text_mask(r)
+    m = _text_mask(dict(r, xscale="1", rot="0"))
+    if m is None:
+        return None
+    cols = [m[:, k].copy() for k in range(m.shape[1])]
+    drop = len(cols) - max(1, round(len(cols) * xscale))
+    last = -99
+    for _ in range(drop):
+        best = None
+        for k in range(1, len(cols)):
+            if not cols[k].any():
+                continue  # keep gaps: they separate the letters and the words
+            if k + 1 < len(cols) and cols[k].any() and not cols[k - 1].any() and not cols[k + 1].any():
+                continue  # a one-pixel stem on its own (I, l, i)
+            cost = int((cols[k] != cols[k - 1]).sum()) * 4 + (2 if abs(k - last) < 3 else 0)
+            if best is None or cost < best[0]:
+                best = (cost, k)
+        if best is None:
+            break
+        del cols[best[1]]
+        last = best[1]
+    m = np.stack(cols, axis=1)
+    rot = int(r.get("rot") or 0)
+    return np.rot90(m, -(rot // 90)) if rot else m
+
+
 gfx.layout = layout
 gfx.imported = imported
+gfx.text_mask = text_mask
 
 if __name__ == "__main__":
     argv = sys.argv[1:]

@@ -7,7 +7,7 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1169	s1170	216,126,16,62		MochiyPopOne-Regular.ttf	8	15	-	-	ink:1,2,3,4,5,6,7,8,9,10,11,12,13,14	c	1	90	-	0
 1169	s1175	216,126,16,62		MochiyPopOne-Regular.ttf	8	15	-	-	ink:1,2,3,4,5,6,7,8,9,10,11,12,13,14	c	1	90	-	0
 1171	s1172	212,106,18,82		MochiyPopOne-Regular.ttf	8	15	-	-	ink:1,2,3,4,5,6,7,8,9,10,11,12,13,14	c	1	90	-	0
-1171	s1172	215,110,14,76	Opponent Data	Silkscreen-Bold.ttf	8	4	15	1	-	c	fit	90	-	0
+1171	s1172	215,110,14,76	Opponent Data	pix3x5	8	1	-	-	-	c	fit	90	-	0
 1203	s1205	199,6,22,80		MochiyPopOne-Regular.ttf	8	15	-	-	col:5,7,1,3,2,4,8,10:d1	c	1	90	-	0
 1203	s1205	201,10,17,72	Controls	MochiyPopOne-Regular.ttf	13	15	5	7	-	c	fit	90	-	0
 1203	s1205	204,134,18,56		MochiyPopOne-Regular.ttf	8	15	-	-	15	c	1	90	-	0
@@ -17,46 +17,47 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1163	s1165	171,64,16,56		MochiyPopOne-Regular.ttf	8	32	-	-	col:32,38,49,65,77,85,90,97,105,108,120,121,134,136,146,161,176:d2	c	1	90	-	0
 1163	s1165	176,71,8,44	Pride	pix3x5	8	32	-	-	-	c	fit	90	-	0
 1163	s1165	153,2,16,62		MochiyPopOne-Regular.ttf	8	11	-	-	col:11,16,21,30,35,39,47,57,64,78,80,88,100:d2	c	1	90	-	0
-1163	s1165	160,1,8,46	Stamina	pix3x5	8	11	-	-	-	c	fit	90	-	0
+1163	s1165	158,1,8,46	Stamina	pix3x5	8	11	-	-	-	c	fit	90	-	0
 1163	s1165	153,64,16,56		MochiyPopOne-Regular.ttf	8	11	-	-	col:11,16,21,30,35,39,47,57,64,78,80,88,100:d2	c	1	90	-	0
-1163	s1165	160,71,8,44	Freshness	pix3x5	8	11	-	-	-	c	fit	90	-	0
+1163	s1165	158,71,8,44	Freshness	pix3x5	8	11	-	-	-	c	fit	90	-	0
 1163	s1165	135,2,16,62		MochiyPopOne-Regular.ttf	8	4	-	-	col:4,6,10,14,18,24,28,34,40,42,48,54,61,63,75,76,82,91,94:d2	c	1	90	-	0
-1163	s1165	136,1,8,46	Etiquette	pix3x5	8	4	-	-	-	c	fit	90	-	0
+1163	s1165	141,1,8,46	Etiquette	pix3x5	8	4	-	-	-	c	fit	90	-	0
 1163	s1165	135,64,16,56		MochiyPopOne-Regular.ttf	8	4	-	-	col:4,6,10,14,18,24,28,34,40,42,48,54,61,63,75,76,82,91,94:d2	c	1	90	-	0
-1163	s1165	136,71,8,44	Kindness	pix3x5	8	4	-	-	-	c	fit	90	-	0
+1163	s1165	141,71,8,44	Kindness	pix3x5	8	4	-	-	-	c	fit	90	-	0
 1163	s1165	117,2,16,62		MochiyPopOne-Regular.ttf	8	124	-	-	col:1,2,5,9,15,19,25,36,45,46,59,60,72,124:d2	c	1	90	-	0
-1163	s1165	120,1,8,46	Smarts	pix3x5	8	124	-	-	-	c	fit	90	-	0
+1163	s1165	126,2,4,46		MochiyPopOne-Regular.ttf	8	124	-	-	flat:69:132,140,114,93,79,122	c	1	90	-	0
+1163	s1165	122,1,8,46	Smarts	pix3x5	8	124	-	-	-	c	fit	90	-	0
 1163	s1165	117,64,16,56		MochiyPopOne-Regular.ttf	8	124	-	-	col:1,2,5,9,15,19,25,36,45,46,59,60,72,124:d2	c	1	90	-	0
-1163	s1165	120,71,8,44	Diligence	pix3x5	8	124	-	-	-	c	fit	90	-	0
+1163	s1165	122,71,8,44	Diligence	pix3x5	8	124	-	-	-	c	fit	90	-	0
 1163	s1165	99,2,16,62		MochiyPopOne-Regular.ttf	8	8	-	-	col:8,13,22,29,33,41,44,51,56,68,81,86,96,101,111:d2	c	1	90	-	0
 1163	s1165	104,1,8,46	Expression	pix3x5	8	8	-	-	-	c	fit	90	-	0
 1163	s1165	99,64,16,56		MochiyPopOne-Regular.ttf	8	8	-	-	col:8,13,22,29,33,41,44,51,56,68,81,86,96,101,111:d2	c	1	90	-	0
 1163	s1165	104,71,8,44	Cuddliness	pix3x5	8	8	-	-	-	c	fit	90	-	0
 1163	s1165	80,2,16,62		MochiyPopOne-Regular.ttf	8	3	-	-	col:3,7,12,17,23,31,41,50,58,66,67,74,83,89,104:d2	c	1	90	-	0
-1163	s1165	80,1,8,46	Imagination	pix3x5	8	3	-	-	-	c	fit	90	-	0
+1163	s1165	86,3,8,46	Imagination	pix3x5	8	3	-	-	-	c	fit	90	-	0
 1163	s1165	80,64,16,56		MochiyPopOne-Regular.ttf	8	3	-	-	col:3,7,12,17,23,31,41,50,58,66,67,74,83,89,104:d2	c	1	90	-	0
-1163	s1165	80,71,8,44	Cuteness	pix3x5	8	3	-	-	-	c	fit	90	-	0
+1163	s1165	86,71,8,44	Cuteness	pix3x5	8	3	-	-	-	c	fit	90	-	0
 1163	s1165	38,8,16,86		MochiyPopOne-Regular.ttf	8	85	-	-	ink:85,97,110,121,136,152,166,173,181:d2	c	1	90	-	0
-1163	s1165	58,177,14,13		Silkscreen-Bold.ttf	8	20	-	-	255	c	1	90	-	0
-1163	s1165	40,6,8,54	Tsundere	pix3x5	8	85	-	-	-	c	fit	90	-	0
+1163	s1165	43,6,8,54	Tsundere	pix3x5	8	85	-	-	-	c	fit	90	-	0
 1163	s1165	38,98,16,86		MochiyPopOne-Regular.ttf	8	69	-	-	ink:69,79,93,114,140,163,174,200:d2	c	1	90	-	0
-1163	s1165	40,99,8,54	Cool	pix3x5	8	69	-	-	-	c	fit	90	-	0
+1163	s1165	43,99,8,54	Cool	pix3x5	8	69	-	-	-	c	fit	90	-	0
 1163	s1165	23,8,16,86		MochiyPopOne-Regular.ttf	8	39	-	-	ink:39,80,95,113,155,171,183,193:d2	c	1	90	-	0
-1163	s1165	24,6,8,54	Lively	pix3x5	8	39	-	-	-	c	fit	90	-	0
+1163	s1165	29,6,8,54	Lively	pix3x5	8	39	-	-	-	c	fit	90	-	0
 1163	s1165	23,98,16,86		MochiyPopOne-Regular.ttf	8	127	-	-	ink:127,138,150,168,196,201:d2	c	1	90	-	0
-1163	s1165	24,99,8,54	Moe	pix3x5	8	127	-	-	-	c	fit	90	-	0
+1163	s1165	29,99,8,54	Moe	pix3x5	8	127	-	-	-	c	fit	90	-	0
 1163	s1165	7,8,16,86		MochiyPopOne-Regular.ttf	8	28	-	-	ink:28,34,48,63,75,94,142,185:d2	c	1	90	-	0
-1163	s1165	8,6,8,54	Lovely	pix3x5	8	28	-	-	-	c	fit	90	-	0
+1163	s1165	14,6,8,54	Lovely	pix3x5	8	28	-	-	-	c	fit	90	-	0
 1163	s1165	7,98,16,86		MochiyPopOne-Regular.ttf	8	103	-	-	ink:103,115,125,137,148,157,170,179,182,194:d2	c	1	90	-	0
-1163	s1165	8,99,8,54	Mystic	pix3x5	8	103	-	-	-	c	fit	90	-	0
+1163	s1165	13,99,8,54	Mystic	pix3x5	8	103	-	-	-	c	fit	90	-	0
 1163	s1165	54,2,26,62		MochiyPopOne-Regular.ttf	8	255	-	-	col:27,43,52,53,62,71,73,84,87,92,98,107,112,119,129,135,143,151,156,162,165,175,177,184,186,199,202,218,219,230,234,240,243,247,252,255:d2	c	1	90	-	0
 1163	s1165	58,8,17,54	Fans	MochiyPopOne-Regular.ttf	15	255	107	43	-	c	fit	90	-	0
 1173	s1176	197,6,12,58		MochiyPopOne-Regular.ttf	8	47	-	-	ink:45,46,47	c	1	90	-	0
 1173	s1176	198,8,11,52	Tactics	MochiyPopOne-Regular.ttf	11	47	-	-	-	c	fit	90	-	0
 1173	s1176	174,20,20,148		MochiyPopOne-Regular.ttf	8	47	-	-	ink:33,35,37,40,43,44,45,46,47:d1	c	1	90	-	0
 1173	s1176	176,22,17,144	Which tactic will you use?	MochiyPopOne-Regular.ttf	13	33	47	-	-	c	fit	90	-	0
+968	s970	150,0,30,6		MochiyPopOne-Regular.ttf	8	11	-	-	ink:3,4,5,7,8,11,14:d1	c	1	90	-	0
 968	s970	130,4,60,70		MochiyPopOne-Regular.ttf	8	11	-	-	ink:1,2,3,4,5,7,8,10,11,13:d1	c	1	90	-	0
-968	s970	134,10,52,60	It's an\nerror!	MochiyPopOne-Regular.ttf	19	11	5	-	-	c	fit	90	-	1
+968	s970	134,10,52,60	It's an\nerror!	MochiyPopOne-Regular.ttf	19	11	5	-	-	c	fitg7	90	-	1
 1155	c16	6,6,20,37		MochiyPopOne-Regular.ttf	8	0	-	-	flat:7:1,2,3,4,6,8,9,10,11	c	1	90	-	0
 1155	c16	8,8,18,32	Back	MochiyPopOne-Regular.ttf	14	8	1	12	-	c	fit	90	-	0
 1155	c17	6,6,20,37		MochiyPopOne-Regular.ttf	8	0	-	-	flat:7:1,2,3,4,6,8,9,10,11	c	1	90	-	0
@@ -200,29 +201,29 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1221	c9	0,0,16,48	Yukiji	MochiyPopOne-Regular.ttf	11	97	103	103	0	c	fit	90	-	0
 1221	c10	0,0,16,96	Hermione	MochiyPopOne-Regular.ttf	11	97	103	103	0	c	fit	90	-	0
 1223	c3	0,0,32,96	Versus Mode	MochiyPopOne-Regular.ttf	16	54	63	50	0	c	fit	90	-	0
-1223	c5	0,0,24,88	Manage Data	MochiyPopOne-Regular.ttf	14	51	63	50	0	c	fit	90	-	0
-1223	c7	0,0,24,104	Get Data	MochiyPopOne-Regular.ttf	14	53	63	50	0	c	fit	90	-	0
+1223	c5	0,0,24,88	Manage Data	MochiyPopOne-Regular.ttf	14	51	63	50	0	c	fitg5	90	-	0
+1223	c7	0,0,24,104	Get Data	MochiyPopOne-Regular.ttf	14	53	63	50	0	c	fitg6	90	-	0
 1223	c11	0,0,24,120	Enter Password	MochiyPopOne-Regular.ttf	14	71	79	67	0	c	fit	90	-	0
-1223	c15	0,0,24,88	Receive Data	MochiyPopOne-Regular.ttf	14	75	79	67	0	c	fit	90	-	0
+1223	c15	0,0,24,88	Receive Data	MochiyPopOne-Regular.ttf	14	75	79	67	0	c	fitg5	90	-	0
 1223	c4	0,0,1,1		MochiyPopOne-Regular.ttf	8	0	-	-	-	c	1	90	rm:3:0,0,32,15	0
 1223	c4	5,15,24,96	Versus Mode	MochiyPopOne-Regular.ttf	16	54	63	50	-	c	fit	90	-	0
 1223	c6	0,0,1,1		MochiyPopOne-Regular.ttf	8	0	-	-	-	c	1	90	rm:3:0,0,32,19	0
-1223	c6	5,19,24,88	Manage Data	MochiyPopOne-Regular.ttf	16	51	63	50	-	c	fit	90	-	0
+1223	c6	5,19,24,88	Manage Data	MochiyPopOne-Regular.ttf	16	51	63	50	-	c	fitg5	90	-	0
 1223	c8	0,0,1,1		MochiyPopOne-Regular.ttf	8	0	-	-	-	c	1	90	rm:3	0
-1223	c8	5,11,24,104	Get Data	MochiyPopOne-Regular.ttf	16	53	63	50	-	c	fit	90	-	0
+1223	c8	5,11,24,104	Get Data	MochiyPopOne-Regular.ttf	16	53	63	50	-	c	fitg6	90	-	0
 1223	c12	0,0,1,1		MochiyPopOne-Regular.ttf	8	0	-	-	-	c	1	90	rm:4:0,0,32,14	0
 1223	c12	5,14,24,120	Enter Password	MochiyPopOne-Regular.ttf	16	71	79	67	-	c	fit	90	-	0
 1223	c16	0,0,1,1		MochiyPopOne-Regular.ttf	8	0	-	-	-	c	1	90	rm:4:0,0,32,43	0
-1223	c16	5,43,24,88	Receive Data	MochiyPopOne-Regular.ttf	16	75	79	67	-	c	fit	90	-	0
-1179	c3	0,0,24,88	Manage Data	MochiyPopOne-Regular.ttf	14	90	95	82	0	c	fit	90	-	0
+1223	c16	5,43,24,88	Receive Data	MochiyPopOne-Regular.ttf	16	75	79	67	-	c	fitg5	90	-	0
+1179	c3	0,0,24,88	Manage Data	MochiyPopOne-Regular.ttf	14	90	95	82	0	c	fitg5	90	-	0
 1179	c4	0,0,1,1		MochiyPopOne-Regular.ttf	8	0	-	-	-	c	1	90	rm:5:0,0,32,22	0
-1179	c4	3,22,24,88	Manage Data	MochiyPopOne-Regular.ttf	16	90	95	82	-	c	fit	90	-	0
-1179	c7	0,0,24,88	Send Data	MochiyPopOne-Regular.ttf	14	86	95	82	0	c	fit	90	-	0
+1179	c4	3,22,24,88	Manage Data	MochiyPopOne-Regular.ttf	16	90	95	82	-	c	fitg5	90	-	0
+1179	c7	0,0,24,88	Send Data	MochiyPopOne-Regular.ttf	14	86	95	82	0	c	fitg5	90	-	0
 1179	c8	0,0,1,1		MochiyPopOne-Regular.ttf	8	0	-	-	-	c	1	90	rm:5:0,0,32,36	0
-1179	c8	4,36,24,78	Send Data	MochiyPopOne-Regular.ttf	16	86	95	82	-	c	fit	90	-	0
-1179	c9	0,0,24,88	Receive Data	MochiyPopOne-Regular.ttf	14	84	95	82	0	c	fit	90	-	0
-1179	c10	0,0,1,1		MochiyPopOne-Regular.ttf	8	0	-	-	-	c	1	90	rm:5:0,0,32,36	0
-1179	c10	4,36,24,85	Receive Data	MochiyPopOne-Regular.ttf	16	84	95	82	-	c	fit	90	-	0
+1179	c8	4,36,24,78	Send Data	MochiyPopOne-Regular.ttf	16	86	95	82	-	c	fitg5	90	-	0
+1179	c9	0,0,24,88	Receive Data	MochiyPopOne-Regular.ttf	14	84	95	82	0	c	fitg5	90	-	0
+1179	c10	0,0,1,1		MochiyPopOne-Regular.ttf	8	0	-	-	-	c	1	90	rm:5:0,0,32,32	0
+1179	c10	4,36,24,85	Receive Data	MochiyPopOne-Regular.ttf	16	84	95	82	-	c	fitg5	90	-	0
 1179	c11	3,29,20,65		MochiyPopOne-Regular.ttf	8	0	-	-	flat:62:51,52,55,56,57,58,59,60,61	c	1	90	-	0
 1179	c11	5,31,14,61	Delete	MochiyPopOne-Regular.ttf	12	51	-	-	-	c	fit	90	-	0
 1179	c12	3,29,20,65		MochiyPopOne-Regular.ttf	8	0	-	-	flat:62:51,52,55,56,57,58,59,60,61	c	1	90	-	0
@@ -235,10 +236,14 @@ ncgr	part	rect	text	font	size	ink	outline	outline2	fill	align	xscale	rot	base	le
 1179	c15	5,32,14,60	Send	MochiyPopOne-Regular.ttf	12	51	-	-	-	c	fit	90	-	0
 1179	c16	3,30,20,64		MochiyPopOne-Regular.ttf	8	0	-	-	flat:78:67,68,71,72,73,74,75,76,77	c	1	90	-	0
 1179	c16	5,32,14,60	Send	MochiyPopOne-Regular.ttf	12	67	-	-	-	c	fit	90	-	0
-1179	c19	0,0,24,96	Versus Data List	MochiyPopOne-Regular.ttf	13	100	111	102	0	c	fit	90	-	0
-1179	c20	0,0,24,112	Select Data to Send	MochiyPopOne-Regular.ttf	12	100	111	102	0	c	fit	90	-	0
-1179	c21	0,0,24,120	Select Versus Data	MochiyPopOne-Regular.ttf	12	100	111	102	0	c	fit	90	-	0
-1179	c67	0,0,24,112	Save Versus Data	MochiyPopOne-Regular.ttf	12	100	111	102	0	c	fit	90	-	0
+1179	c19	0,0,24,96		MochiyPopOne-Regular.ttf	8	0	-	-	0	c	1	90	-	0
+1179	c19	0,1,24,94	Versus Data List	MochiyPopOne-Regular.ttf	13	100	111	102	-	c	fitg5	90	-	0
+1179	c20	0,0,24,112		MochiyPopOne-Regular.ttf	8	0	-	-	0	c	1	90	-	0
+1179	c20	0,1,24,110	Select Data to Send	MochiyPopOne-Regular.ttf	12	100	111	102	-	c	fitg6	90	-	0
+1179	c21	0,0,24,120		MochiyPopOne-Regular.ttf	8	0	-	-	0	c	1	90	-	0
+1179	c21	0,1,24,118	Select Versus Data	MochiyPopOne-Regular.ttf	12	100	111	102	-	c	fitg6	90	-	0
+1179	c67	0,0,24,112		MochiyPopOne-Regular.ttf	8	0	-	-	0	c	1	90	-	0
+1179	c67	0,1,24,110	Save Versus Data	MochiyPopOne-Regular.ttf	12	100	111	102	-	c	fitg6	90	-	0
 1179	c68	0,0,16,128	Go all out!	MochiyPopOne-Regular.ttf	12	234	239	232	0	c	fit	90	-	0
 1179	c69	0,0,16,128	Go all out!	MochiyPopOne-Regular.ttf	12	250	255	248	0	c	fit	90	-	0
 1179	c70	0,0,16,112	Defense is key!	MochiyPopOne-Regular.ttf	12	227	239	232	0	c	fit	90	-	0

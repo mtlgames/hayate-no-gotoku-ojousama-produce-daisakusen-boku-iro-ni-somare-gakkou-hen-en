@@ -44,6 +44,10 @@ Standing non-bugs, `ok`:
   STADIUM, GAME CENTER, NOTE BOOKS, and the O / MA / KE character-art bubbles;
 - given names only on character name tags (family names do not fit), and network waiting/error states that require
   a second physical console.
+- the status panel TYPE labels (ADV, battle, schedule: Tsundere, Lively, Lovely, Cool, Moe, Mystic), each in its
+  type's ink colour with a white outline on the white strip, overlapping the top of the coloured band as the
+  original katakana/kanji do (D15). Report a flat cut, stub, spike or gap in the band, or merged letters; the label
+  need not sit wholly inside the band.
 
 Cross-checks for individual sheets
 
