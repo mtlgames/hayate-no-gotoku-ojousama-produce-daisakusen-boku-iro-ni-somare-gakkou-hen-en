@@ -12,7 +12,7 @@ After cloning: `git config core.hooksPath tools/hooks`.
 - States:   `python -X utf8 tools/debug_check.py` (runs `scene_states.py regen` and the viewer; see `docs/re/debug.md`)
 - Viewer:   `python -X utf8 tools/view_strings.py 2487:012E arm:101108 2487:0142` (IDs from `--list`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original ROM: `rom/hayate.nds` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own copy in `tools/desmume/` (DeSmuME QA fork qa-3, https://github.com/mtlgames/desmume/releases/download/qa-3/desmume-qa-09e6f3ec-win64.zip; gitignored; settings in `tools/emu-config/`). Also `tools/xdelta3/` (v3.1.0) and `tools/armips/` (v0.11.0). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
